@@ -75,20 +75,28 @@ from the accepted textures, using integer pixel projections:
 
 | Pack | Icon | Background |
 |---|---|---|
-| Core | Librarian in front, Wandering Trader and Shulker behind | Green |
+| Core | Librarian in front, Wandering Trader and Shulker behind on either side | Green |
 | Resources | Same group photo as Core | Green |
 | Villagers | Librarian machine | Green |
 | Wandering Trader | Wandering Trader machine | Blue |
 | Shulker | Shulker machine | Purple |
+| Loot | End Loot machine | Crimson |
 
-Single-machine icons retain the vanilla emerald beside the machine. Group
-members are projected at their own integer sizes without resampling textures.
-The generator checks opaque 16x16 faces, unclipped machine bounds, matching
-Core/Resources pixels and three distinct feature icons. `--review PATH` creates a labelled sheet at
-256, 64 and 32 pixels; `--preview PATH --pack PACK` writes a single preview
-without changing pack files, with an optional `--head` override.
+Single-machine icons retain the vanilla emerald beside the machine and use a 2:1
+isometric camera (texel steps x (4,2), y (0,-5), z (-4,2)). The generator checks
+opaque 16x16 faces, unclipped machine bounds, matching Core/Resources pixels and
+distinct feature icons. `--review PATH` creates a labelled sheet at 256, 64 and 32
+pixels; `--preview PATH --pack PACK` writes a single preview without changing pack
+files, with an optional `--head` override.
 
-Reviewed all three sizes offline; shared verification passed all packs with
-zero errors/warnings. Deployed for local vanilla reference 1.26.52; the updated
-icons have not yet been checked in Minecraft or accepted by the owner. Review
-scratch remains in `temp/vending-pack-icon/` until acceptance. Implementation commit: `Give vending packs distinct machine icons`.
+Group photo, 2026-11-30 (Bedrock 1.26.65): the owner rejected the first group (Librarian in
+front, the other two behind) because each machine had its own projection and "looked shot with a
+different camera". From one-camera options (a touching row seen from the front, a compact touching V,
+spaced Vs at 2.5-3 px per texel) the owner picked the original V with floor between the machines, at
+the 2:1 angle of the singles (yaw 45, pitch 30) and nearly the size of the old front machine. One
+camera: texel steps x (2.75, 1.375), y (0, -3.5), z (-2.75, 1.375), drawn by pixel-centre sampling;
+the back machines stand 10 texels to either side of the Librarian and 2 texels forward of its back
+edge. 2.75 px per texel is the largest scale at which the front machine does not hide the back
+machines' inner sides (3 px hid the Shulker head). The single-machine icons stayed byte-identical.
+Owner picked it from the offline sheet; not yet seen in Minecraft. Commit: `Pack icon: one camera
+for the Core group photo`.

@@ -2,13 +2,13 @@ r"""Build pack_icon.png for the vending machine packs.
 
 The icon is the real machine, not an illustration of one: the shipped
 vm_machine_body / vm_machine_head_<prof> / vm_machine_top textures are projected
-onto a two-block-tall isometric box, one texel at a time. Each texel becomes a
-parallelogram with integer corners (2:1 pixel-art projection), so the result is
-as crisp as the game's own blocks -- no resampling anywhere.
+onto a two-block-tall box, one texel at a time, with nearest-texel sampling, so
+the result is as crisp as the game's own blocks -- no resampling anywhere.
 
-Each feature pack shows its own machine. Core and Resources share a group
-of all three machine families. A vanilla emerald
-sits beside the single machines for "trading".
+Each feature pack shows its own machine (2:1 isometric camera). Core and
+Resources share a group photo of all three machine families, seen through ONE
+camera (owner, 2026-11-30: machines drawn with different projections looked like
+separate photos). A vanilla emerald sits beside the single machines for "trading".
 
 Run:  python mods\vending\tools\make_pack_icon.py [--review PATH]
 Preview: add --preview PATH --pack PACK [--head PROFESSION]
@@ -37,9 +37,8 @@ BLOCKS = os.path.join(RP, "textures", "blocks")
 EMERALD = r"C:\mcmods\reference\vanilla\current\resource_packs\vanilla\textures\items\emerald.png"
 
 ICON = 256
-A, B, H = 4, 2, 5          # per texel: X/Z step (A right, B down), Y step (H up)
-ORIGIN = (116, 176)        # screen position of the block's back-bottom corner
-SHADE = {"left": 0.82, "right": 0.62, "top": 1.0}
+# Shade per face normal: light from the top-left, so the east face is the shadow side.
+SHADE = {(0, 0, 1): 0.82, (-1, 0, 0): 0.82, (1, 0, 0): 0.62, (0, 0, -1): 0.62, "top": 1.0}
 
 # Background: a stepped radial glow in 8 px cells, so it stays pixel-art too.
 BG_PALETTES = {
@@ -51,9 +50,55 @@ BG_PALETTES = {
 CELL = 8
 
 
-def project(x, y, z, origin=ORIGIN, steps=(A, B, H)):
-    a, b, h = steps
-    return (origin[0] + a * (x - z), origin[1] + b * (x + z) - h * y)
+class Camera:
+    """Parallel projection: one texel step along world x, y, z moves the screen
+    point by ux, uy, uz; origin is world (0, 0, 0) on screen. Every machine in an
+    icon goes through the same camera. Integer steps paint each texel as a polygon
+    with integer corners; other steps sample every pixel centre, like the game's
+    nearest-texel rendering, so texels stay crisp (a few are a pixel narrower)."""
+
+    def __init__(self, ux, uy, uz, origin=(0, 0)):
+        self.ux, self.uy, self.uz, self.origin = ux, uy, uz, origin
+        self.integer = all(isinstance(c, int) for v in (ux, uy, uz, origin) for c in v)
+        r1, r2 = (ux[0], uy[0], uz[0]), (ux[1], uy[1], uz[1])  # screen x and screen y rows
+        # Toward the viewer: r2 x r1 (screen y points down).
+        self.toward = (r2[1] * r1[2] - r2[2] * r1[1], r2[2] * r1[0] - r2[0] * r1[2], r2[0] * r1[1] - r2[1] * r1[0])
+
+    def step(self, x, y, z):
+        return (self.ux[0] * x + self.uy[0] * y + self.uz[0] * z,
+                self.ux[1] * x + self.uy[1] * y + self.uz[1] * z)
+
+    def project(self, x, y, z):
+        dx, dy = self.step(x, y, z)
+        return (self.origin[0] + dx, self.origin[1] + dy)
+
+    def sees(self, normal):
+        return sum(n * t for n, t in zip(normal, self.toward)) > 0
+
+    def depth(self, x, z):
+        return x * self.toward[0] + z * self.toward[2]
+
+    def centred(self, cells, lift=2):
+        """The same camera with an integer origin that centres machines on these
+        footprints (texel x, z) in the icon; lift leaves room for the shadow."""
+        pts = [self.step(x0 + x, y, z0 + z) for x0, z0 in cells
+               for x in (0, 16) for y in (0, 32) for z in (0, 16)]
+        xs, ys = [p[0] for p in pts], [p[1] for p in pts]
+        origin = (round((ICON - min(xs) - max(xs)) / 2), round((ICON - min(ys) - max(ys)) / 2) - lift)
+        return Camera(self.ux, self.uy, self.uz, origin)
+
+
+# Single machines: 2:1 isometric (yaw 45, pitch 30; |rows|^2 = 32 and 33, so near-orthographic).
+ISO = Camera((4, 2), (0, -5), (-4, 2), (116, 176))
+# Group photo (owner, 2026-11-30): the original V -- Librarian in front, the other two families
+# behind on either side, floor between them -- but through one camera: the singles' 2:1 angle
+# (yaw 45, pitch 30) at 2.75 px per texel, the largest scale at which the back machines' inner
+# sides stay in view. Fractional steps are drawn by pixel-centre sampling; 3.5 px per texel of
+# height (orthographic: 3.37) keeps the machines' proportions.
+GROUP_STEPS = ((2.75, 1.375), (0, -3.5), (-2.75, 1.375))
+# (head, footprint x, footprint z) in texels (owner's pick): the back machines stand 10 texels of floor to
+# either side of the Librarian and 2 texels forward of its back edge.
+GROUP = (("wandering_trader", -26, 2), ("shulker", 2, -26), ("librarian", 0, 0))
 
 
 def shade(color, factor):
@@ -61,10 +106,32 @@ def shade(color, factor):
     return (int(r * factor), int(g * factor), int(b * factor), a)
 
 
-def draw_face(draw, texture, corner, du, dv, factor, origin, steps):
+def fill_parallelogram(img, p0, a, b, color_at):
+    """Give every pixel whose centre lies at p0 + s*a + t*b (0 <= s, t < 1) the
+    colour color_at(s, t). Faces sharing an edge split its pixels exactly."""
+    det = a[0] * b[1] - a[1] * b[0]
+    xs = [p0[0], p0[0] + a[0], p0[0] + b[0], p0[0] + a[0] + b[0]]
+    ys = [p0[1], p0[1] + a[1], p0[1] + b[1], p0[1] + a[1] + b[1]]
+    px = img.load()
+    for py in range(max(0, int(min(ys))), min(img.height, int(max(ys)) + 1)):
+        for qx in range(max(0, int(min(xs))), min(img.width, int(max(xs)) + 1)):
+            dx, dy = qx + 0.5 - p0[0], py + 0.5 - p0[1]
+            s = (dx * b[1] - dy * b[0]) / det
+            t = (a[0] * dy - a[1] * dx) / det
+            if 0 <= s < 1 and 0 <= t < 1:
+                px[qx, py] = color_at(s, t)
+
+
+def draw_face(img, camera, texture, corner, du, dv, factor):
     """Paint a 16x16 texture onto the face spanned from `corner` by the texel
     steps du (along u) and dv (along v), both 3D vectors."""
     px = texture.load()
+    if not camera.integer:
+        a, b = camera.step(*[16 * c for c in du]), camera.step(*[16 * c for c in dv])
+        fill_parallelogram(img, camera.project(*corner), a, b,
+                           lambda s, t: shade(px[int(s * 16), int(t * 16)], factor))
+        return
+    draw = ImageDraw.Draw(img)
     for v in range(16):
         for u in range(16):
             color = px[u, v]
@@ -73,7 +140,7 @@ def draw_face(draw, texture, corner, du, dv, factor, origin, steps):
             pts = []
             for cu, cv in ((u, v), (u + 1, v), (u + 1, v + 1), (u, v + 1)):
                 p = [corner[i] + cu * du[i] + cv * dv[i] for i in range(3)]
-                pts.append(project(*p, origin=origin, steps=steps))
+                pts.append(camera.project(*p))
             draw.polygon(pts, fill=shade(color, factor))
 
 
@@ -91,9 +158,20 @@ def background(palette):
     return img
 
 
-def draw_machine(img, head_name, upgraded=False, origin=ORIGIN, steps=(A, B, H)):
-    """Project the shipped faces directly; integer steps retain crisp texels."""
-    assert all(isinstance(n, int) and n > 0 for n in steps)
+def draw_shadow(img, camera, x0=0, z0=0):
+    """Ground shadow: the footprint, darkened, nudged down a touch."""
+    color = (10, 18, 16, 255)
+    if not camera.integer:
+        x, y = camera.project(x0, 0, z0)
+        fill_parallelogram(img, (x, y + 4), camera.step(16, 0, 0), camera.step(0, 0, 16), lambda s, t: color)
+        return
+    foot = [camera.project(x0 + x, 0, z0 + z) for x, z in ((0, 0), (16, 0), (16, 16), (0, 16))]
+    ImageDraw.Draw(img).polygon([(x, y + 4) for x, y in foot], fill=color)
+
+
+def draw_machine(img, camera, head_name, upgraded=False, x0=0, z0=0):
+    """Project the shipped faces of the machine whose footprint starts at texel
+    (x0, z0); only the faces the camera sees are drawn."""
     suffix = "_upgraded" if upgraded else ""
     load = lambda name: Image.open(os.path.join(BLOCKS, name + ".png")).convert("RGBA")
     body, top = load("vm_machine_body" + suffix), load("vm_machine_top" + suffix)
@@ -102,22 +180,20 @@ def draw_machine(img, head_name, upgraded=False, origin=ORIGIN, steps=(A, B, H))
         assert texture.size == (16, 16), "machine face textures must be 16x16"
         assert texture.getchannel("A").getextrema() == (255, 255), "machine faces must be opaque"
 
-    draw = ImageDraw.Draw(img)
-    bounds = [project(x, y, z, origin, steps)
-              for x in (0, 16) for y in (0, 32) for z in (0, 16)]
+    bounds = [camera.project(x0 + x, y, z0 + z) for x in (0, 16) for y in (0, 32) for z in (0, 16)]
     assert all(0 <= x < ICON and 0 <= y < ICON - 4 for x, y in bounds), "machine is clipped"
 
-    # Ground shadow: the footprint diamond, darkened, nudged down a touch.
-    foot = [project(x, 0, z, origin, steps) for x, z in ((0, 0), (16, 0), (16, 16), (0, 16))]
-    draw.polygon([(x, y + 4) for x, y in foot], fill=(10, 18, 16, 255))
-
     for base, tex in ((0, body), (16, head)):
-        # Left face (z = 16): u runs along +x, v runs down from the half's top.
-        draw_face(draw, tex, (0, base + 16, 16), (1, 0, 0), (0, -1, 0), SHADE["left"], origin, steps)
-        # Right face (x = 16): u runs along -z.
-        draw_face(draw, tex, (16, base + 16, 16), (0, 0, -1), (0, -1, 0), SHADE["right"], origin, steps)
-    # Top face (y = 32).
-    draw_face(draw, top, (0, 32, 0), (1, 0, 0), (0, 0, 1), SHADE["top"], origin, steps)
+        top_y = base + 16  # v runs down from the half's top
+        # (normal, corner at u = 0 / v = 0, u step): u runs to the right of a viewer facing the face.
+        for normal, corner, du in (
+                ((0, 0, 1), (x0, top_y, z0 + 16), (1, 0, 0)),         # south
+                ((1, 0, 0), (x0 + 16, top_y, z0 + 16), (0, 0, -1)),   # east
+                ((-1, 0, 0), (x0, top_y, z0), (0, 0, 1)),             # west
+                ((0, 0, -1), (x0 + 16, top_y, z0), (-1, 0, 0))):      # north
+            if camera.sees(normal):
+                draw_face(img, camera, tex, corner, du, (0, -1, 0), SHADE[normal])
+    draw_face(img, camera, top, (x0, 32, z0), (1, 0, 0), (0, 0, 1), SHADE["top"])
 
 
 def build(pack, head_override=None):
@@ -126,12 +202,14 @@ def build(pack, head_override=None):
     if head_override:
         head = head_override
     if head is None:
-        # Back row: feature families. Foreground: the classic villager machine.
-        draw_machine(img, "wandering_trader", origin=(52, 158), steps=(2, 1, 3))
-        draw_machine(img, "shulker", origin=(204, 158), steps=(2, 1, 3))
-        draw_machine(img, "librarian", origin=(128, 202), steps=(3, 1, 4))
+        camera = Camera(*GROUP_STEPS).centred([(x0, z0) for _, x0, z0 in GROUP])
+        for _, x0, z0 in GROUP:  # all shadows first, then far to near
+            draw_shadow(img, camera, x0, z0)
+        for name, x0, z0 in sorted(GROUP, key=lambda m: camera.depth(m[1], m[2])):
+            draw_machine(img, camera, name, x0=x0, z0=z0)
         return img
-    draw_machine(img, head, upgraded)
+    draw_shadow(img, ISO)
+    draw_machine(img, ISO, head, upgraded)
 
     emerald = Image.open(EMERALD).convert("RGBA").crop((0, 0, 16, 16))
     emerald = emerald.resize((48, 48), Image.NEAREST)
