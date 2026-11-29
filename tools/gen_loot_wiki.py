@@ -195,7 +195,7 @@ def build():
         media.append({'id': fid + '/icon', 'featureId': fid,
                       'source': 'vending_rp/textures/blocks/vm_machine_head_loot_%s.png' % suffix,
                       'kind': 'texture', 'alt': name,
-                      'render': {'adapter': 'vending-machine', 'blockId': fid}})
+                      'render': {'blockId': fid} | MACHINE_RENDER})
 
         rows = [e for e in catalog['included'] if e['stage'] == stage]
         sections, discs = [], []
@@ -231,6 +231,13 @@ def build():
         })
         assert count == len([e for e in catalog['included'] if e['stage'] == stage])
     return features, behavior, media, player
+
+
+# Placed and upgraded pictures of a two-block machine (tools/wiki declarative scene render): the lower half
+# body and the upper half head, drawn in each upgrade state.
+MACHINE_RENDER = {'parts': [{'offset': [0, 0, 0], 'states': {'vm:half': 0}}, {'offset': [0, 16, 0], 'states': {'vm:half': 1}}],
+                  'variants': {'placed': {'label': 'Placed machine', 'states': {'vm:upgraded': False}},
+                               'upgraded': {'label': 'Upgraded machine', 'states': {'vm:upgraded': True}}}}
 
 
 def dumps(data):

@@ -20,8 +20,43 @@
     "kind": "texture",
     "alt": "Shulker Machine",
     "render": {
-      "adapter": "vending-machine",
-      "blockId": "vm:machine_shulker"
+      "blockId": "vm:machine_shulker",
+      "parts": [
+        {
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "states": {
+            "vm:half": 0
+          }
+        },
+        {
+          "offset": [
+            0,
+            16,
+            0
+          ],
+          "states": {
+            "vm:half": 1
+          }
+        }
+      ],
+      "variants": {
+        "placed": {
+          "label": "Placed machine",
+          "states": {
+            "vm:upgraded": false
+          }
+        },
+        "upgraded": {
+          "label": "Upgraded machine",
+          "states": {
+            "vm:upgraded": true
+          }
+        }
+      }
     }
   },
   {
@@ -31,8 +66,43 @@
     "kind": "texture",
     "alt": "Armorer Machine",
     "render": {
-      "adapter": "vending-machine",
-      "blockId": "vm:machine_armorer"
+      "blockId": "vm:machine_armorer",
+      "parts": [
+        {
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "states": {
+            "vm:half": 0
+          }
+        },
+        {
+          "offset": [
+            0,
+            16,
+            0
+          ],
+          "states": {
+            "vm:half": 1
+          }
+        }
+      ],
+      "variants": {
+        "placed": {
+          "label": "Placed machine",
+          "states": {
+            "vm:upgraded": false
+          }
+        },
+        "upgraded": {
+          "label": "Upgraded machine",
+          "states": {
+            "vm:upgraded": true
+          }
+        }
+      }
     }
   },
   {
@@ -42,8 +112,43 @@
     "kind": "texture",
     "alt": "Butcher Machine",
     "render": {
-      "adapter": "vending-machine",
-      "blockId": "vm:machine_butcher"
+      "blockId": "vm:machine_butcher",
+      "parts": [
+        {
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "states": {
+            "vm:half": 0
+          }
+        },
+        {
+          "offset": [
+            0,
+            16,
+            0
+          ],
+          "states": {
+            "vm:half": 1
+          }
+        }
+      ],
+      "variants": {
+        "placed": {
+          "label": "Placed machine",
+          "states": {
+            "vm:upgraded": false
+          }
+        },
+        "upgraded": {
+          "label": "Upgraded machine",
+          "states": {
+            "vm:upgraded": true
+          }
+        }
+      }
     }
   },
   {
@@ -53,8 +158,43 @@
     "kind": "texture",
     "alt": "Cartographer Machine",
     "render": {
-      "adapter": "vending-machine",
-      "blockId": "vm:machine_cartographer"
+      "blockId": "vm:machine_cartographer",
+      "parts": [
+        {
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "states": {
+            "vm:half": 0
+          }
+        },
+        {
+          "offset": [
+            0,
+            16,
+            0
+          ],
+          "states": {
+            "vm:half": 1
+          }
+        }
+      ],
+      "variants": {
+        "placed": {
+          "label": "Placed machine",
+          "states": {
+            "vm:upgraded": false
+          }
+        },
+        "upgraded": {
+          "label": "Upgraded machine",
+          "states": {
+            "vm:upgraded": true
+          }
+        }
+      }
     }
   },
   {
@@ -64,8 +204,43 @@
     "kind": "texture",
     "alt": "Cleric Machine",
     "render": {
-      "adapter": "vending-machine",
-      "blockId": "vm:machine_cleric"
+      "blockId": "vm:machine_cleric",
+      "parts": [
+        {
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "states": {
+            "vm:half": 0
+          }
+        },
+        {
+          "offset": [
+            0,
+            16,
+            0
+          ],
+          "states": {
+            "vm:half": 1
+          }
+        }
+      ],
+      "variants": {
+        "placed": {
+          "label": "Placed machine",
+          "states": {
+            "vm:upgraded": false
+          }
+        },
+        "upgraded": {
+          "label": "Upgraded machine",
+          "states": {
+            "vm:upgraded": true
+          }
+        }
+      }
     }
   },
   {
@@ -75,8 +250,43 @@
     "kind": "texture",
     "alt": "Farmer Machine",
     "render": {
-      "adapter": "vending-machine",
-      "blockId": "vm:machine_farmer"
+      "blockId": "vm:machine_farmer",
+      "parts": [
+        {
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "states": {
+            "vm:half": 0
+          }
+        },
+        {
+          "offset": [
+            0,
+            16,
+            0
+          ],
+          "states": {
+            "vm:half": 1
+          }
+        }
+      ],
+      "variants": {
+        "placed": {
+          "label": "Placed machine",
+          "states": {
+            "vm:upgraded": false
+          }
+        },
+        "upgraded": {
+          "label": "Upgraded machine",
+          "states": {
+            "vm:upgraded": true
+          }
+        }
+      }
     }
   },
   {
@@ -86,8 +296,43 @@
     "kind": "texture",
     "alt": "Fisherman Machine",
     "render": {
-      "adapter": "vending-machine",
-      "blockId": "vm:machine_fisherman"
+      "blockId": "vm:machine_fisherman",
+      "parts": [
+        {
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "states": {
+            "vm:half": 0
+          }
+        },
+        {
+          "offset": [
+            0,
+            16,
+            0
+          ],
+          "states": {
+            "vm:half": 1
+          }
+        }
+      ],
+      "variants": {
+        "placed": {
+          "label": "Placed machine",
+          "states": {
+            "vm:upgraded": false
+          }
+        },
+        "upgraded": {
+          "label": "Upgraded machine",
+          "states": {
+            "vm:upgraded": true
+          }
+        }
+      }
     }
   },
   {
@@ -97,8 +342,43 @@
     "kind": "texture",
     "alt": "Fletcher Machine",
     "render": {
-      "adapter": "vending-machine",
-      "blockId": "vm:machine_fletcher"
+      "blockId": "vm:machine_fletcher",
+      "parts": [
+        {
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "states": {
+            "vm:half": 0
+          }
+        },
+        {
+          "offset": [
+            0,
+            16,
+            0
+          ],
+          "states": {
+            "vm:half": 1
+          }
+        }
+      ],
+      "variants": {
+        "placed": {
+          "label": "Placed machine",
+          "states": {
+            "vm:upgraded": false
+          }
+        },
+        "upgraded": {
+          "label": "Upgraded machine",
+          "states": {
+            "vm:upgraded": true
+          }
+        }
+      }
     }
   },
   {
@@ -108,8 +388,43 @@
     "kind": "texture",
     "alt": "Leather Worker Machine",
     "render": {
-      "adapter": "vending-machine",
-      "blockId": "vm:machine_leather_worker"
+      "blockId": "vm:machine_leather_worker",
+      "parts": [
+        {
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "states": {
+            "vm:half": 0
+          }
+        },
+        {
+          "offset": [
+            0,
+            16,
+            0
+          ],
+          "states": {
+            "vm:half": 1
+          }
+        }
+      ],
+      "variants": {
+        "placed": {
+          "label": "Placed machine",
+          "states": {
+            "vm:upgraded": false
+          }
+        },
+        "upgraded": {
+          "label": "Upgraded machine",
+          "states": {
+            "vm:upgraded": true
+          }
+        }
+      }
     }
   },
   {
@@ -119,8 +434,43 @@
     "kind": "texture",
     "alt": "Librarian Machine",
     "render": {
-      "adapter": "vending-machine",
-      "blockId": "vm:machine_librarian"
+      "blockId": "vm:machine_librarian",
+      "parts": [
+        {
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "states": {
+            "vm:half": 0
+          }
+        },
+        {
+          "offset": [
+            0,
+            16,
+            0
+          ],
+          "states": {
+            "vm:half": 1
+          }
+        }
+      ],
+      "variants": {
+        "placed": {
+          "label": "Placed machine",
+          "states": {
+            "vm:upgraded": false
+          }
+        },
+        "upgraded": {
+          "label": "Upgraded machine",
+          "states": {
+            "vm:upgraded": true
+          }
+        }
+      }
     }
   },
   {
@@ -130,8 +480,43 @@
     "kind": "texture",
     "alt": "Shepherd Machine",
     "render": {
-      "adapter": "vending-machine",
-      "blockId": "vm:machine_shepherd"
+      "blockId": "vm:machine_shepherd",
+      "parts": [
+        {
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "states": {
+            "vm:half": 0
+          }
+        },
+        {
+          "offset": [
+            0,
+            16,
+            0
+          ],
+          "states": {
+            "vm:half": 1
+          }
+        }
+      ],
+      "variants": {
+        "placed": {
+          "label": "Placed machine",
+          "states": {
+            "vm:upgraded": false
+          }
+        },
+        "upgraded": {
+          "label": "Upgraded machine",
+          "states": {
+            "vm:upgraded": true
+          }
+        }
+      }
     }
   },
   {
@@ -141,8 +526,43 @@
     "kind": "texture",
     "alt": "Stone Mason Machine",
     "render": {
-      "adapter": "vending-machine",
-      "blockId": "vm:machine_stone_mason"
+      "blockId": "vm:machine_stone_mason",
+      "parts": [
+        {
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "states": {
+            "vm:half": 0
+          }
+        },
+        {
+          "offset": [
+            0,
+            16,
+            0
+          ],
+          "states": {
+            "vm:half": 1
+          }
+        }
+      ],
+      "variants": {
+        "placed": {
+          "label": "Placed machine",
+          "states": {
+            "vm:upgraded": false
+          }
+        },
+        "upgraded": {
+          "label": "Upgraded machine",
+          "states": {
+            "vm:upgraded": true
+          }
+        }
+      }
     }
   },
   {
@@ -152,8 +572,43 @@
     "kind": "texture",
     "alt": "Tool Smith Machine",
     "render": {
-      "adapter": "vending-machine",
-      "blockId": "vm:machine_tool_smith"
+      "blockId": "vm:machine_tool_smith",
+      "parts": [
+        {
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "states": {
+            "vm:half": 0
+          }
+        },
+        {
+          "offset": [
+            0,
+            16,
+            0
+          ],
+          "states": {
+            "vm:half": 1
+          }
+        }
+      ],
+      "variants": {
+        "placed": {
+          "label": "Placed machine",
+          "states": {
+            "vm:upgraded": false
+          }
+        },
+        "upgraded": {
+          "label": "Upgraded machine",
+          "states": {
+            "vm:upgraded": true
+          }
+        }
+      }
     }
   },
   {
@@ -163,8 +618,43 @@
     "kind": "texture",
     "alt": "Weapon Smith Machine",
     "render": {
-      "adapter": "vending-machine",
-      "blockId": "vm:machine_weapon_smith"
+      "blockId": "vm:machine_weapon_smith",
+      "parts": [
+        {
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "states": {
+            "vm:half": 0
+          }
+        },
+        {
+          "offset": [
+            0,
+            16,
+            0
+          ],
+          "states": {
+            "vm:half": 1
+          }
+        }
+      ],
+      "variants": {
+        "placed": {
+          "label": "Placed machine",
+          "states": {
+            "vm:upgraded": false
+          }
+        },
+        "upgraded": {
+          "label": "Upgraded machine",
+          "states": {
+            "vm:upgraded": true
+          }
+        }
+      }
     }
   },
   {
@@ -174,8 +664,43 @@
     "kind": "texture",
     "alt": "Wandering Trader Machine",
     "render": {
-      "adapter": "vending-machine",
-      "blockId": "vm:machine_wandering_trader"
+      "blockId": "vm:machine_wandering_trader",
+      "parts": [
+        {
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "states": {
+            "vm:half": 0
+          }
+        },
+        {
+          "offset": [
+            0,
+            16,
+            0
+          ],
+          "states": {
+            "vm:half": 1
+          }
+        }
+      ],
+      "variants": {
+        "placed": {
+          "label": "Placed machine",
+          "states": {
+            "vm:upgraded": false
+          }
+        },
+        "upgraded": {
+          "label": "Upgraded machine",
+          "states": {
+            "vm:upgraded": true
+          }
+        }
+      }
     }
   },
   {
@@ -185,8 +710,43 @@
     "kind": "texture",
     "alt": "Overworld Loot Machine",
     "render": {
-      "adapter": "vending-machine",
-      "blockId": "vm:machine_loot_overworld"
+      "blockId": "vm:machine_loot_overworld",
+      "parts": [
+        {
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "states": {
+            "vm:half": 0
+          }
+        },
+        {
+          "offset": [
+            0,
+            16,
+            0
+          ],
+          "states": {
+            "vm:half": 1
+          }
+        }
+      ],
+      "variants": {
+        "placed": {
+          "label": "Placed machine",
+          "states": {
+            "vm:upgraded": false
+          }
+        },
+        "upgraded": {
+          "label": "Upgraded machine",
+          "states": {
+            "vm:upgraded": true
+          }
+        }
+      }
     }
   },
   {
@@ -196,8 +756,43 @@
     "kind": "texture",
     "alt": "Nether Loot Machine",
     "render": {
-      "adapter": "vending-machine",
-      "blockId": "vm:machine_loot_nether"
+      "blockId": "vm:machine_loot_nether",
+      "parts": [
+        {
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "states": {
+            "vm:half": 0
+          }
+        },
+        {
+          "offset": [
+            0,
+            16,
+            0
+          ],
+          "states": {
+            "vm:half": 1
+          }
+        }
+      ],
+      "variants": {
+        "placed": {
+          "label": "Placed machine",
+          "states": {
+            "vm:upgraded": false
+          }
+        },
+        "upgraded": {
+          "label": "Upgraded machine",
+          "states": {
+            "vm:upgraded": true
+          }
+        }
+      }
     }
   },
   {
@@ -207,8 +802,43 @@
     "kind": "texture",
     "alt": "Trial Loot Machine",
     "render": {
-      "adapter": "vending-machine",
-      "blockId": "vm:machine_loot_trial"
+      "blockId": "vm:machine_loot_trial",
+      "parts": [
+        {
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "states": {
+            "vm:half": 0
+          }
+        },
+        {
+          "offset": [
+            0,
+            16,
+            0
+          ],
+          "states": {
+            "vm:half": 1
+          }
+        }
+      ],
+      "variants": {
+        "placed": {
+          "label": "Placed machine",
+          "states": {
+            "vm:upgraded": false
+          }
+        },
+        "upgraded": {
+          "label": "Upgraded machine",
+          "states": {
+            "vm:upgraded": true
+          }
+        }
+      }
     }
   },
   {
@@ -218,8 +848,43 @@
     "kind": "texture",
     "alt": "End Loot Machine",
     "render": {
-      "adapter": "vending-machine",
-      "blockId": "vm:machine_loot_end"
+      "blockId": "vm:machine_loot_end",
+      "parts": [
+        {
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "states": {
+            "vm:half": 0
+          }
+        },
+        {
+          "offset": [
+            0,
+            16,
+            0
+          ],
+          "states": {
+            "vm:half": 1
+          }
+        }
+      ],
+      "variants": {
+        "placed": {
+          "label": "Placed machine",
+          "states": {
+            "vm:upgraded": false
+          }
+        },
+        "upgraded": {
+          "label": "Upgraded machine",
+          "states": {
+            "vm:upgraded": true
+          }
+        }
+      }
     }
   }
 ]
