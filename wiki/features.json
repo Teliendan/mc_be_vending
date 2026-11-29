@@ -13,7 +13,7 @@
         {
           "id": "vm:upgrade_kit/obtain",
           "kind": "crafting",
-          "text": "Craft it at a crafting table; the recipe is below.",
+          "text": "Craft it at a crafting table from a Golden Apple, 2 Emeralds, 2 Gold Ingots, 2 Blaze Powder and a Fermented Spider Eye.",
           "related": []
         }
       ],
@@ -92,7 +92,7 @@
         {
           "id": "vm:machine_shulker/obtain",
           "kind": "crafting",
-          "text": "Craft it at a crafting table around a Shulker Core; the recipe is below.",
+          "text": "Craft it at a crafting table from a Shulker Core and a Chest, plus 3 Blocks of Emerald, 2 Blocks of Gold and 2 Blocks of Iron. Craft the Shulker Core from 9 Shulker Shells.",
           "related": []
         }
       ],
@@ -130,7 +130,7 @@
         {
           "id": "vm:machine_armorer/obtain",
           "kind": "crafting",
-          "text": "Craft it at a crafting table; the recipe is below.",
+          "text": "Craft it at a crafting table from a Blast Furnace and an Iron Chestplate, plus 3 Blocks of Emerald, 2 Blocks of Gold and 2 Blocks of Iron.",
           "related": []
         }
       ],
@@ -168,7 +168,7 @@
         {
           "id": "vm:machine_butcher/obtain",
           "kind": "crafting",
-          "text": "Craft it at a crafting table; the recipe is below.",
+          "text": "Craft it at a crafting table from a Smoker and a Cooked Porkchop, plus 3 Blocks of Emerald, 2 Blocks of Gold and 2 Blocks of Iron.",
           "related": []
         }
       ],
@@ -206,7 +206,7 @@
         {
           "id": "vm:machine_cartographer/obtain",
           "kind": "crafting",
-          "text": "Craft it at a crafting table; the recipe is below.",
+          "text": "Craft it at a crafting table from a Cartography Table and an Empty Map, plus 3 Blocks of Emerald, 2 Blocks of Gold and 2 Blocks of Iron.",
           "related": []
         }
       ],
@@ -244,7 +244,7 @@
         {
           "id": "vm:machine_cleric/obtain",
           "kind": "crafting",
-          "text": "Craft it at a crafting table; the recipe is below.",
+          "text": "Craft it at a crafting table from a Brewing Stand and an Ender Pearl, plus 3 Blocks of Emerald, 2 Blocks of Gold and 2 Blocks of Iron.",
           "related": []
         }
       ],
@@ -282,7 +282,7 @@
         {
           "id": "vm:machine_farmer/obtain",
           "kind": "crafting",
-          "text": "Craft it at a crafting table; the recipe is below.",
+          "text": "Craft it at a crafting table from a Composter and 1 Bread, plus 3 Blocks of Emerald, 2 Blocks of Gold and 2 Blocks of Iron.",
           "related": []
         }
       ],
@@ -320,7 +320,7 @@
         {
           "id": "vm:machine_fisherman/obtain",
           "kind": "crafting",
-          "text": "Craft it at a crafting table; the recipe is below.",
+          "text": "Craft it at a crafting table from a Barrel and a Fishing Rod, plus 3 Blocks of Emerald, 2 Blocks of Gold and 2 Blocks of Iron.",
           "related": []
         }
       ],
@@ -358,7 +358,7 @@
         {
           "id": "vm:machine_fletcher/obtain",
           "kind": "crafting",
-          "text": "Craft it at a crafting table; the recipe is below.",
+          "text": "Craft it at a crafting table from a Fletching Table and an Arrow, plus 3 Blocks of Emerald, 2 Blocks of Gold and 2 Blocks of Iron.",
           "related": []
         }
       ],
@@ -396,7 +396,7 @@
         {
           "id": "vm:machine_leather_worker/obtain",
           "kind": "crafting",
-          "text": "Craft it at a crafting table; the recipe is below.",
+          "text": "Craft it at a crafting table from a Cauldron and a Leather Tunic, plus 3 Blocks of Emerald, 2 Blocks of Gold and 2 Blocks of Iron.",
           "related": []
         }
       ],
@@ -434,7 +434,7 @@
         {
           "id": "vm:machine_librarian/obtain",
           "kind": "crafting",
-          "text": "Craft it at a crafting table; the recipe is below.",
+          "text": "Craft it at a crafting table from a Lectern and a Book, plus 3 Blocks of Emerald, 2 Blocks of Gold and 2 Blocks of Iron.",
           "related": []
         }
       ],
@@ -472,7 +472,7 @@
         {
           "id": "vm:machine_shepherd/obtain",
           "kind": "crafting",
-          "text": "Craft it at a crafting table; the recipe is below.",
+          "text": "Craft it at a crafting table from a Loom and 1 White Wool, plus 3 Blocks of Emerald, 2 Blocks of Gold and 2 Blocks of Iron.",
           "related": []
         }
       ],
@@ -510,7 +510,7 @@
         {
           "id": "vm:machine_stone_mason/obtain",
           "kind": "crafting",
-          "text": "Craft it at a crafting table; the recipe is below.",
+          "text": "Craft it at a crafting table from a Stonecutter and a Brick, plus 3 Blocks of Emerald, 2 Blocks of Gold and 2 Blocks of Iron.",
           "related": []
         }
       ],
@@ -548,7 +548,7 @@
         {
           "id": "vm:machine_tool_smith/obtain",
           "kind": "crafting",
-          "text": "Craft it at a crafting table; the recipe is below.",
+          "text": "Craft it at a crafting table from a Smithing Table and an Iron Pickaxe, plus 3 Blocks of Emerald, 2 Blocks of Gold and 2 Blocks of Iron.",
           "related": []
         }
       ],
@@ -586,7 +586,7 @@
         {
           "id": "vm:machine_weapon_smith/obtain",
           "kind": "crafting",
-          "text": "Craft it at a crafting table; the recipe is below.",
+          "text": "Craft it at a crafting table from a Grindstone and an Iron Sword, plus 3 Blocks of Emerald, 2 Blocks of Gold and 2 Blocks of Iron.",
           "related": []
         }
       ],
@@ -624,7 +624,7 @@
         {
           "id": "vm:machine_wandering_trader/obtain",
           "kind": "crafting",
-          "text": "Craft it at a crafting table; the recipe is below.",
+          "text": "Craft it at a crafting table from a Bundle and a Lead, plus 3 Blocks of Emerald, 2 Blocks of Gold and 2 Blocks of Iron.",
           "related": []
         }
       ],
@@ -662,7 +662,7 @@
         {
           "id": "vm:machine_loot_overworld/obtain",
           "kind": "crafting",
-          "text": "Craft it at a crafting table; the recipe is below.",
+          "text": "Craft it at a crafting table from a Bone Block and a Carved Pumpkin, plus 3 Blocks of Emerald, 2 Blocks of Gold and 2 Blocks of Iron.",
           "related": []
         }
       ],
@@ -696,7 +696,7 @@
         {
           "id": "vm:machine_loot_nether/obtain",
           "kind": "crafting",
-          "text": "Craft it at a crafting table; the recipe is below.",
+          "text": "Craft it at a crafting table from 1 Red Nether Bricks and a Magma Block, plus 3 Blocks of Emerald, 2 Blocks of Gold and 2 Blocks of Iron.",
           "related": []
         }
       ],
@@ -730,7 +730,7 @@
         {
           "id": "vm:machine_loot_trial/obtain",
           "kind": "crafting",
-          "text": "Craft it at a crafting table; the recipe is below.",
+          "text": "Craft it at a crafting table from a Trial Key and a Copper Grate, plus 3 Blocks of Emerald, 2 Blocks of Gold and 2 Blocks of Iron.",
           "related": []
         }
       ],
@@ -764,7 +764,7 @@
         {
           "id": "vm:machine_loot_end/obtain",
           "kind": "crafting",
-          "text": "Craft it at a crafting table; the recipe is below.",
+          "text": "Craft it at a crafting table from a Shulker Shell and an End Crystal, plus 3 Blocks of Emerald, 2 Blocks of Gold and 2 Blocks of Iron.",
           "related": []
         }
       ],

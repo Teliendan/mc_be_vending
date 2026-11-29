@@ -51,8 +51,17 @@ MOB_PLURALS = {
 MOB_ALIAS = {'zombie_villager_v2': 'zombie_villager'}
 
 # One wording per mechanic on every machine page (player-wiki skill, rule 8). The hand-owned records in
-# behavior/player-actions.json use these same sentences; keep them equal when you change one.
-OBTAIN_TEXT = 'Craft it at a crafting table; the recipe is below.'
+# behavior/player-actions.json and features.json use these same sentences; keep them equal when you change one.
+# Obtaining names a machine's own two ingredients (recipe keys W and T), then the frame every machine shares.
+OBTAIN_TEXT = 'Craft it at a crafting table from {own}, plus 3 Blocks of Emerald, 2 Blocks of Gold and 2 Blocks of Iron.'
+OBTAIN_FRAME = {'E': 'minecraft:emerald_block', 'G': 'minecraft:gold_block', 'I': 'minecraft:iron_block'}
+OBTAIN_PATTERN = ['GTG', 'IWI', 'EEE']
+OBTAIN_OWN = {  # machine suffix: ((W item, in-game words), (T item, in-game words))
+    'overworld': (('minecraft:bone_block', 'a Bone Block'), ('minecraft:carved_pumpkin', 'a Carved Pumpkin')),
+    'nether': (('minecraft:red_nether_brick', '1 Red Nether Bricks'), ('minecraft:magma', 'a Magma Block')),
+    'trial': (('minecraft:trial_key', 'a Trial Key'), ('minecraft:copper_grate', 'a Copper Grate')),
+    'end': (('minecraft:shulker_shell', 'a Shulker Shell'), ('minecraft:end_crystal', 'an End Crystal')),
+}
 TRADE_LEVELS_TEXT = ('Use the machine to open its trade screen and trade as with a villager. Its stock never runs out. '
                      'Each trade earns the machine trading XP, which unlocks its next level of offers; '
                      'the table below shows how much each trade gives.')
@@ -91,6 +100,16 @@ def item_name(item):
     if short.startswith('music_disc_'):
         return 'Music Disc (' + short[len('music_disc_'):].replace('_', ' ').title() + ')'
     return short.replace('_', ' ').title().replace(' Of ', ' of ')
+
+
+def obtain_text(suffix, recipe):
+    """The obtaining sentence; stops when the shipped recipe no longer matches the words."""
+    shaped = json.loads((MOD / recipe).read_text(encoding='utf-8'))['minecraft:recipe_shaped']
+    (w_item, w_words), (t_item, t_words) = OBTAIN_OWN[suffix]
+    keys = {k: v['item'] for k, v in shaped['key'].items()}
+    if shaped['pattern'] != OBTAIN_PATTERN or keys != OBTAIN_FRAME | {'W': w_item, 'T': t_item}:
+        raise SystemExit('Obtaining words out of date for ' + recipe + ': update OBTAIN_OWN/OBTAIN_FRAME')
+    return OBTAIN_TEXT.format(own=w_words + ' and ' + t_words)
 
 
 def join_words(words):
@@ -178,7 +197,7 @@ def build():
             'id': fid, 'slug': 'machine_loot_' + suffix, 'name': name, 'kind': 'block',
             'aliases': [], 'nativeIds': ['vm:machine_loot_' + suffix, 'vm:trader_loot_' + suffix],
             'obtaining': [{'id': fid + '/obtain', 'kind': 'crafting',
-                           'text': OBTAIN_TEXT, 'related': []}],
+                           'text': obtain_text(suffix, recipe), 'related': []}],
             'relations': [], 'evidence': pin(*shipped, recipe),
         })
         ev = pin(*shipped)
