@@ -58,7 +58,7 @@
         {
           "id": "vm:shulker_core/obtain",
           "kind": "crafting",
-          "text": "Craft it at a crafting table from nine Shulker Shells.",
+          "text": "Craft it at a crafting table from 9 Shulker Shells.",
           "related": []
         }
       ],
