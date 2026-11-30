@@ -38,9 +38,15 @@ def main():
         ignore = shutil.ignore_patterns('__pycache__')
         for name in COPIED + ['tools']:
             shutil.copytree(MOD / name, copy / name, ignore=ignore)
-        # tools/localization_support.py imports the workspace tools/localization.py by relative position.
+        # tools/localization_support.py imports the workspace tools/localization.py by relative position;
+        # localization.py imports the shared readers and writer in tools/formats beside it; tools/trade_sources.py
+        # reads the one vanilla pin through tools/vanilla_pin.py (reference/vanilla-pin.json).
         (SCRATCH / 'tools').mkdir()
+        (SCRATCH / 'reference').mkdir()
         shutil.copy2(WORKSPACE / 'tools/localization.py', SCRATCH / 'tools/localization.py')
+        shutil.copy2(WORKSPACE / 'tools/vanilla_pin.py', SCRATCH / 'tools/vanilla_pin.py')
+        shutil.copy2(WORKSPACE / 'reference/vanilla-pin.json', SCRATCH / 'reference/vanilla-pin.json')
+        shutil.copytree(WORKSPACE / 'tools/formats', SCRATCH / 'tools/formats', ignore=ignore)
         run = subprocess.run([sys.executable, '-B', str(copy / 'tools/build.py')], capture_output=True, text=True)
         if run.returncode:
             print('build.py failed:')
