@@ -12,7 +12,7 @@ sys.path.insert(0, str(MOD / 'tools'))
 import gen_book_trades as books
 import gen_extra_machines as extra
 import gen_trade_tables as trades
-from trade_sources import load_trade_source, fixture_filters, game_enchantments, plain_trades
+from trade_sources import load_trade_source, fixture_filters, game_enchantments, pinned_tag, plain_trades
 
 def read(path):
     return json.loads(path.read_text(encoding='utf-8-sig'))
@@ -129,13 +129,15 @@ class Catalogs(unittest.TestCase):
             same = load()
             self.assertEqual(same.data['item'], 'minecraft:newest')
             self.assertIn('launcher install', same.note)
-            # bedrock-samples (newest tag) wins over launcher installs; its normalised form is folded back.
-            write(f'samples/v1.26.60.1/behavior_pack/{trades_file}', b'{"tiers": [], "item": "minecraft:wrong"}')
+            # bedrock-samples at the pinned tag (reference/vanilla-pin.json) wins over launcher installs; its normalised
+            # form is folded back. Another fetched tag, even a newer one, is ignored.
+            tag = pinned_tag()
+            write(f'samples/v99.0.0.0/behavior_pack/{trades_file}', b'{"tiers": [], "item": "minecraft:newest"}')
             self.assertIn('launcher install', load().note)
-            write(f'samples/v1.26.60.10/behavior_pack/{trades_file}', b'{"tiers": [{"groups": [{"trades": [{ // note\n'
+            write(f'samples/{tag}/behavior_pack/{trades_file}', b'{"tiers": [{"groups": [{"trades": [{ // note\n'
                   b'"wants": [{"choice": [{"quantity": {"min": 3, "max": 3}, "item": "minecraft:newest", "functions": []}]}]}]}]}]}')
             official = load()
-            self.assertIn('bedrock-samples v1.26.60.10', official.note)
+            self.assertIn(f'bedrock-samples {tag}', official.note)
             self.assertEqual(official.data['tiers'][0]['groups'][0]['trades'][0]['wants'],
                              [{'item': 'minecraft:newest', 'quantity': 3}])
         options = {'tiers': [{'trades': [{'gives': [{'choice': [{'item': 'minecraft:a'}, {'item': 'minecraft:b'}]}]}]}]}

@@ -10,7 +10,8 @@ quantity as a min/max pair). It is a build-time packing choice, not a content
 change or a naming problem: each MCB file holds exactly the trades of the old JSON.
 For such a file the resolver reads, in order:
   1. Mojang/bedrock-samples (reference/bedrock-samples/<tag>, fetched by
-     tools/fetch_bedrock_samples.py): the official JSON of the newest release, in a
+     tools/fetch_bedrock_samples.py): the official JSON of the pinned release (the tag in
+     reference/vanilla-pin.json, read through the workspace's tools/vanilla_pin.py), in a
      normalised form (single-option "choice" wrappers, {"min": n, "max": n}
      quantities, empty function lists) that is folded back to the plain form;
   2. the SAME versioned slice as JSON from an older launcher install
@@ -20,6 +21,7 @@ For such a file the resolver reads, in order:
 binary file. Every substitution comes back as a note for the diff report.
 """
 import copy
+import importlib.util
 import json
 import os
 import re
@@ -102,12 +104,19 @@ def plain_trades(data):
     return data
 
 
+def pinned_tag():
+    """The bedrock-samples tag of the workspace's one vanilla pin (reference/vanilla-pin.json, tools/vanilla_pin.py)."""
+    spec = importlib.util.spec_from_file_location('vanilla_pin', Path(__file__).resolve().parents[3] / 'tools' / 'vanilla_pin.py')
+    module = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(module)
+    return module.pin()['tag']
+
+
 def samples_release(samples=None):
-    """Newest bedrock-samples tag folder that holds trade files, or None."""
+    """The pinned bedrock-samples tag folder when it holds trade files, or None (other fetched tags are ignored)."""
     samples = Path(samples) if samples is not None else SAMPLES
-    tags = [p for p in samples.glob('v*') if (p / SAMPLES_TRADES).is_dir()]
-    key = lambda p: tuple(int(x) for x in re.findall(r'\d+', p.name.split('-')[0]))
-    return max(tags, key=key) if tags else None
+    release = samples / pinned_tag()
+    return release if (release / SAMPLES_TRADES).is_dir() else None
 
 
 def _samples_commit(release):
