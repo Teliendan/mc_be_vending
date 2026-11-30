@@ -24,6 +24,10 @@ try:
 except ImportError:
     sys.exit("Pillow is required: python -m pip install Pillow")
 
+# Face corners and texture directions come from the shared model core (website decisions 0059, 0060).
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.dirname(MOD)), "tools", "render"))
+from bedrock_model import model_faces, uv_rect  # noqa: E402
+
 RP = os.path.join(MOD, "vending_rp")
 PACK_DESIGNS = {
     "vending_bp": ("Core", None, False, "green"),
@@ -183,17 +187,29 @@ def draw_machine(img, camera, head_name, upgraded=False, x0=0, z0=0):
     bounds = [camera.project(x0 + x, y, z0 + z) for x in (0, 16) for y in (0, 32) for z in (0, 16)]
     assert all(0 <= x < ICON and 0 <= y < ICON - 4 for x, y in bounds), "machine is clipped"
 
-    for base, tex in ((0, body), (16, head)):
-        top_y = base + 16  # v runs down from the half's top
-        # (normal, corner at u = 0 / v = 0, u step): u runs to the right of a viewer facing the face.
-        for normal, corner, du in (
-                ((0, 0, 1), (x0, top_y, z0 + 16), (1, 0, 0)),         # south
-                ((1, 0, 0), (x0 + 16, top_y, z0 + 16), (0, 0, -1)),   # east
-                ((-1, 0, 0), (x0, top_y, z0), (0, 0, 1)),             # west
-                ((0, 0, -1), (x0 + 16, top_y, z0), (-1, 0, 0))):      # north
+    faces = machine_faces(x0, z0)
+    for part, tex in (("body", body), ("head", head)):
+        for name in ("south", "east", "west", "north"):
+            corner, du, dv, normal = faces[part, name]
             if camera.sees(normal):
-                draw_face(img, camera, tex, corner, du, (0, -1, 0), SHADE[normal])
-    draw_face(img, camera, top, (x0, 32, z0), (1, 0, 0), (0, 0, 1), SHADE["top"])
+                draw_face(img, camera, tex, corner, du, dv, SHADE[normal])
+    corner, du, dv, _ = faces["head", "up"]
+    draw_face(img, camera, top, corner, du, dv, SHADE["top"])
+
+
+def machine_faces(x0, z0):
+    """{(part, face): (corner at u = 0 / v = 0, texel step along u, along v, normal)} of the two stacked 16-texel
+    cubes whose footprint starts at world texel (x0, z0), from the shared model core."""
+    uv = {face: {"uv": [0, 0], "uv_size": [16, 16]} for face in ("north", "south", "east", "west", "up", "down")}
+    geometry = {"description": {"texture_width": 16, "texture_height": 16}, "bones": [{"name": "machine", "cubes": [
+        {"origin": [-(x0 + 16), base, z0], "size": [16, 16, 16], "uv": uv} for base in (0, 16)]}]}
+    out = {}
+    for face in model_faces(geometry, {"*": {"asset": "machine", "renderMethod": "opaque"}}):
+        (tl, tr, bl), _ = uv_rect(face)
+        a, b, c = (face.points[i] for i in (tl, tr, bl))
+        out[("body", "head")[face.box[1]], face.name] = (
+            a, tuple((b[i] - a[i]) / 16 for i in range(3)), tuple((c[i] - a[i]) / 16 for i in range(3)), face.normal)
+    return out
 
 
 def build(pack, head_override=None):
