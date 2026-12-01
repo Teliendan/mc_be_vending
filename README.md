@@ -27,7 +27,7 @@ Craftable machines that trade like villagers and the wandering trader, or sell s
 
 Xbox, PlayStation and Switch can't import add-on files directly, but console players can join a world that already has them.
 
-Requirements: tested on Minecraft Bedrock 1.26.63. No experimental toggles are needed. It works on its own and needs none of my other add-ons.
+Requirements: tested on Minecraft Bedrock 1.26.63. Newer updates usually work too. No experimental toggles are needed. It works on its own and needs none of my other add-ons.
 
 ## Known issues
 
