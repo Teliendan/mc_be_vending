@@ -100,3 +100,9 @@ edge. 2.75 px per texel is the largest scale at which the front machine does not
 machines' inner sides (3 px hid the Shulker head). The single-machine icons stayed byte-identical.
 Owner picked it from the offline sheet; not yet seen in Minecraft. Commit: `Pack icon: one camera
 for the Core group photo`.
+
+House style, 2026-12-03 (owner decision for all mods): background, contact shadow and face shading now come from
+the workspace compositor `tools/render/pack_icon.py` (`.claude/skills/bedrock-art/references/pack-icons.md`): a
+radial glow in 4 px cells from each pack's accent (Green = the mod accent, Blue, Purple, Crimson) to the shared
+near-black corner, the footprint shadow as a 0.45 darkening, side faces 0.8 / 0.6 (were 0.82 / 0.62). Machines,
+camera and layout are unchanged.

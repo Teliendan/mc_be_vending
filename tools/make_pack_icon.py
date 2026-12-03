@@ -27,6 +27,7 @@ except ImportError:
 # Face corners and texture directions come from the shared model core (website decisions 0059, 0060).
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.dirname(MOD)), "tools", "render"))
 from bedrock_model import model_faces, uv_rect  # noqa: E402
+import pack_icon as pi  # noqa: E402  (house style: background, shadow, shading; tools/render/pack_icon.py)
 
 RP = os.path.join(MOD, "vending_rp")
 PACK_DESIGNS = {
@@ -41,17 +42,19 @@ BLOCKS = os.path.join(RP, "textures", "blocks")
 EMERALD = r"C:\mcmods\reference\vanilla\current\resource_packs\vanilla\textures\items\emerald.png"
 
 ICON = 256
-# Shade per face normal: light from the top-left, so the east face is the shadow side.
-SHADE = {(0, 0, 1): 0.82, (-1, 0, 0): 0.82, (1, 0, 0): 0.62, (0, 0, -1): 0.62, "top": 1.0}
+# Shade per face normal: the house-style GUI shading (pack_icon.SHADING), light from the top-left, so the faces
+# turned to the right of the icon (east, north) are the shadow side.
+SHADE = {(0, 0, 1): pi.SHADING.left, (-1, 0, 0): pi.SHADING.left, (1, 0, 0): pi.SHADING.right,
+         (0, 0, -1): pi.SHADING.right, "top": pi.SHADING.top}
 
-# Background: a stepped radial glow in 8 px cells, so it stays pixel-art too.
-BG_PALETTES = {
-    "green": [(38, 64, 58), (31, 53, 48), (25, 43, 39), (20, 34, 31)],
-    "blue": [(36, 60, 83), (29, 49, 69), (23, 40, 56), (18, 31, 44)],
-    "purple": [(65, 45, 75), (54, 36, 63), (44, 29, 51), (34, 23, 40)],
-    "crimson": [(82, 34, 40), (68, 28, 33), (55, 22, 27), (42, 17, 21)],
+# Background accents (house style: one radial glow to the shared corner tone). The core packs use the mod's accent,
+# each feature pack its own hue.
+BG_ACCENTS = {
+    "green": pi.ACCENTS["vending"],
+    "blue": (36, 60, 83),
+    "purple": (65, 45, 75),
+    "crimson": (82, 34, 40),
 }
-CELL = 8
 
 
 class Camera:
@@ -149,28 +152,20 @@ def draw_face(img, camera, texture, corner, du, dv, factor):
 
 
 def background(palette):
-    img = Image.new("RGBA", (ICON, ICON))
-    draw = ImageDraw.Draw(img)
-    cx, cy = ICON * 0.45, ICON * 0.5
-    reach = ICON * 0.72
-    for gy in range(0, ICON, CELL):
-        for gx in range(0, ICON, CELL):
-            d = ((gx + CELL / 2 - cx) ** 2 + (gy + CELL / 2 - cy) ** 2) ** 0.5 / reach
-            ramp = BG_PALETTES[palette]
-            step = ramp[min(len(ramp) - 1, int(d * len(ramp)))]
-            draw.rectangle((gx, gy, gx + CELL - 1, gy + CELL - 1), fill=step + (255,))
-    return img
+    return pi.background(BG_ACCENTS[palette])
 
 
 def draw_shadow(img, camera, x0=0, z0=0):
-    """Ground shadow: the footprint, darkened, nudged down a touch."""
-    color = (10, 18, 16, 255)
-    if not camera.integer:
-        x, y = camera.project(x0, 0, z0)
-        fill_parallelogram(img, (x, y + 4), camera.step(16, 0, 0), camera.step(0, 0, 16), lambda s, t: color)
-        return
-    foot = [camera.project(x0 + x, 0, z0 + z) for x, z in ((0, 0), (16, 0), (16, 16), (0, 16))]
-    ImageDraw.Draw(img).polygon([(x, y + 4) for x, y in foot], fill=color)
+    """Ground shadow: the footprint nudged down a touch, darkened as every house-style contact shadow."""
+    x, y = camera.project(x0, 0, z0)
+    p0, a, b = (x, y + 4), camera.step(16, 0, 0), camera.step(0, 0, 16)
+    det = a[0] * b[1] - a[1] * b[0]
+
+    def inside(px, py):
+        dx, dy = px - p0[0], py - p0[1]
+        s, t = (dx * b[1] - dy * b[0]) / det, (a[0] * dy - a[1] * dx) / det
+        return 0 <= s < 1 and 0 <= t < 1
+    pi.darken(img, inside)
 
 
 def draw_machine(img, camera, head_name, upgraded=False, x0=0, z0=0):
@@ -223,6 +218,7 @@ def build(pack, head_override=None):
             draw_shadow(img, camera, x0, z0)
         for name, x0, z0 in sorted(GROUP, key=lambda m: camera.depth(m[1], m[2])):
             draw_machine(img, camera, name, x0=x0, z0=z0)
+        pi.check(img)
         return img
     draw_shadow(img, ISO)
     draw_machine(img, ISO, head, upgraded)
@@ -230,6 +226,7 @@ def build(pack, head_override=None):
     emerald = Image.open(EMERALD).convert("RGBA").crop((0, 0, 16, 16))
     emerald = emerald.resize((48, 48), Image.NEAREST)
     img.alpha_composite(emerald, (192, 188))
+    pi.check(img)
     return img
 
 
