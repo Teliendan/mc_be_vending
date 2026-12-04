@@ -252,8 +252,15 @@ class Catalogs(unittest.TestCase):
             block = read(path)['minecraft:block']
             self.assertEqual(block['components']['vm:machine'], {})
             self.assertEqual(block['components']['minecraft:instrument_sound'], {'up': 'note.iron_xylophone'})
-            policy = read(path.parents[1]/'block_materials.json')['blocks'][block['description']['identifier']]
-            self.assertEqual(policy['property_checks']['minecraft:instrument_sound']['expected'], {'up': 'note.iron_xylophone'})
+            # Iron sounds come from the BP so no shared RP blocks.json entry names a block of an optional pack.
+            self.assertEqual(block['components']['minecraft:sound'], {'sound': 'iron'})
+            for permutation in block.get('permutations', []):
+                self.assertNotIn('minecraft:sound', permutation['components'])
+            checks = read(path.parents[1]/'block_materials.json')['blocks'][block['description']['identifier']]['property_checks']
+            self.assertEqual(checks['minecraft:instrument_sound']['expected'], {'up': 'note.iron_xylophone'})
+            self.assertEqual(checks['minecraft:sound']['expected'], {'sound': 'iron'})
+            self.assertNotIn('RP:sound', checks)
+        self.assertFalse((MOD/'vending_rp/blocks.json').exists())
         for path in entities:
             description = read(path)['minecraft:entity']['description']
             self.assertFalse(description['is_spawnable']); self.assertTrue(description['is_summonable'])

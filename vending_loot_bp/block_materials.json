@@ -22,17 +22,19 @@
       },
       "harvest": "One native base-owned machine item; upper half has empty loot. Upper-only survivor cleanup uses native support-loss context; Creative cleanup drops nothing. Owner 2026-10-10: collect with any tool or hand; no required tool.",
       "property_checks": {
-        "RP:sound": {
-          "counterpart": "minecraft:iron_block",
-          "expected": "iron",
-          "source": "reference/vanilla/current/resource_packs/vanilla_1.21.60/blocks.json"
-        },
         "minecraft:instrument_sound": {
           "counterpart": "minecraft:iron_block",
           "expected": {
             "up": "note.iron_xylophone"
           },
           "source": "Block of Iron: a note block placed ON this block plays iron xylophone. Vanilla data-driven blocks (vanilla_1.26.50 concrete) key it as \"up\"."
+        },
+        "minecraft:sound": {
+          "counterpart": "minecraft:iron_block",
+          "expected": {
+            "sound": "iron"
+          },
+          "source": "reference/vanilla/current/resource_packs/vanilla_1.21.60/blocks.json (iron_block sound iron); BP minecraft:sound so no shared RP blocks.json entry names a block of an optional pack"
         }
       },
       "loot_checks": {
@@ -70,17 +72,19 @@
       },
       "harvest": "One native base-owned machine item; upper half has empty loot. Upper-only survivor cleanup uses native support-loss context; Creative cleanup drops nothing. Owner 2026-10-10: collect with any tool or hand; no required tool.",
       "property_checks": {
-        "RP:sound": {
-          "counterpart": "minecraft:iron_block",
-          "expected": "iron",
-          "source": "reference/vanilla/current/resource_packs/vanilla_1.21.60/blocks.json"
-        },
         "minecraft:instrument_sound": {
           "counterpart": "minecraft:iron_block",
           "expected": {
             "up": "note.iron_xylophone"
           },
           "source": "Block of Iron: a note block placed ON this block plays iron xylophone. Vanilla data-driven blocks (vanilla_1.26.50 concrete) key it as \"up\"."
+        },
+        "minecraft:sound": {
+          "counterpart": "minecraft:iron_block",
+          "expected": {
+            "sound": "iron"
+          },
+          "source": "reference/vanilla/current/resource_packs/vanilla_1.21.60/blocks.json (iron_block sound iron); BP minecraft:sound so no shared RP blocks.json entry names a block of an optional pack"
         }
       },
       "loot_checks": {
@@ -118,17 +122,19 @@
       },
       "harvest": "One native base-owned machine item; upper half has empty loot. Upper-only survivor cleanup uses native support-loss context; Creative cleanup drops nothing. Owner 2026-10-10: collect with any tool or hand; no required tool.",
       "property_checks": {
-        "RP:sound": {
-          "counterpart": "minecraft:iron_block",
-          "expected": "iron",
-          "source": "reference/vanilla/current/resource_packs/vanilla_1.21.60/blocks.json"
-        },
         "minecraft:instrument_sound": {
           "counterpart": "minecraft:iron_block",
           "expected": {
             "up": "note.iron_xylophone"
           },
           "source": "Block of Iron: a note block placed ON this block plays iron xylophone. Vanilla data-driven blocks (vanilla_1.26.50 concrete) key it as \"up\"."
+        },
+        "minecraft:sound": {
+          "counterpart": "minecraft:iron_block",
+          "expected": {
+            "sound": "iron"
+          },
+          "source": "reference/vanilla/current/resource_packs/vanilla_1.21.60/blocks.json (iron_block sound iron); BP minecraft:sound so no shared RP blocks.json entry names a block of an optional pack"
         }
       },
       "loot_checks": {
@@ -166,17 +172,19 @@
       },
       "harvest": "One native base-owned machine item; upper half has empty loot. Upper-only survivor cleanup uses native support-loss context; Creative cleanup drops nothing. Owner 2026-10-10: collect with any tool or hand; no required tool.",
       "property_checks": {
-        "RP:sound": {
-          "counterpart": "minecraft:iron_block",
-          "expected": "iron",
-          "source": "reference/vanilla/current/resource_packs/vanilla_1.21.60/blocks.json"
-        },
         "minecraft:instrument_sound": {
           "counterpart": "minecraft:iron_block",
           "expected": {
             "up": "note.iron_xylophone"
           },
           "source": "Block of Iron: a note block placed ON this block plays iron xylophone. Vanilla data-driven blocks (vanilla_1.26.50 concrete) key it as \"up\"."
+        },
+        "minecraft:sound": {
+          "counterpart": "minecraft:iron_block",
+          "expected": {
+            "sound": "iron"
+          },
+          "source": "reference/vanilla/current/resource_packs/vanilla_1.21.60/blocks.json (iron_block sound iron); BP minecraft:sound so no shared RP blocks.json entry names a block of an optional pack"
         }
       },
       "loot_checks": {

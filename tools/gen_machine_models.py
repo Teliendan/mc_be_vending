@@ -6,7 +6,6 @@ standing inside it, whose client entity is empty, so this tool writes:
   * RP/models/entity/vm_invisible.geo.json        -- one [0,0,0] cube that renders nothing. A bone
     list with NO cube at all fails the validator, so the zero cube is mandatory, not cosmetic.
   * RP/entity/trader_<prof>.entity.json x13       -- vm:trader_<prof>, points at the empty geo.
-  * RP/blocks.json                                -- 13 entries: sound "iron" + the body texture.
   * RP/textures/terrain_texture.json              -- body, top and the 13 head panels (new file).
   * merge into RP/textures/item_texture.json      -- the upgrade_kit icon (new shortname).
   * RP/texts/en_US.lang                           -- tile.<block>.name, entity.<trader>.name,
@@ -23,7 +22,7 @@ verify_addon.py names the missing file so the entry is fixed, never the art.
 The profession list is imported from gen_trade_tables so the wandering-trader line stays a one-liner
 in exactly one place.
 
-It rewrites blocks.json and atlases with the villager entries; run gen_extra_machines.py
+It rewrites the atlases with the villager entries; run gen_extra_machines.py
 afterwards for feature-pack machines. Language names are declared through the catalog adapter,
 which preserves reviewed wording and rebuilds every locale.
 
@@ -39,7 +38,6 @@ import sys
 from gen_trade_tables import PROFESSIONS
 
 ENTITY_FORMAT_VERSION = "1.10.0"
-BLOCKS_FORMAT_VERSION = "1.21.40"
 
 RP_ROOT = os.path.join(MOD, "vending_rp")
 MODEL_DIR = os.path.join(RP_ROOT, "models", "entity")
@@ -118,22 +116,6 @@ def write_traders(force):
     return written
 
 
-def write_blocks():
-    path = os.path.join(RP_ROOT, "blocks.json")
-    if os.path.exists(path):
-        with open(path, "r", encoding="utf-8-sig") as fh:
-            data = json.load(fh)
-    else:
-        data = {}
-    if not isinstance(data, dict):
-        sys.exit("%s top-level JSON is not an object; refusing to write" % path)
-    data["format_version"] = BLOCKS_FORMAT_VERSION
-    for prof in PROFESSIONS:
-        data["vm:machine_%s" % prof] = {"sound": "iron", "textures": "vm_machine_body"}
-    write_json(path, data)
-    return len(data)
-
-
 def write_terrain():
     path = os.path.join(TEXTURES_DIR, "terrain_texture.json")
     if os.path.exists(path):
@@ -205,7 +187,6 @@ def main():
     verify_textures()
     geo = write_geo(args.force)
     traders = write_traders(args.force)
-    nb = write_blocks()
     nt = write_terrain()
     has_kit = merge_kit()
     nl = write_lang(args.force)
@@ -215,7 +196,6 @@ def main():
     print("traders:   {} written to {}".format(len(traders), ENTITY_DIR))
     for prof in PROFESSIONS:
         print("  trader_{}".format(prof))
-    print("blocks:    {} keys in {}".format(nb, os.path.join(RP_ROOT, "blocks.json")))
     print("terrain:   {} entries in {}".format(nt, os.path.join(TEXTURES_DIR, "terrain_texture.json")))
     print("kit icon:  %s into item_texture.json" % ("added" if has_kit else "already present"))
     print("lang:      {} keys in {}".format(nl, LANG_FILE))

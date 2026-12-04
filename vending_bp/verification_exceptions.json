@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "exceptions": [
+    {
+      "rule": "block.component_unused",
+      "path": "bp",
+      "subject": "vm:machine",
+      "reason": "Core registers the block custom component vm:machine (placement, lifecycle and cleanup of the paired machine blocks) for the data-only machine packs, which are the only blocks that attach it. The Content Log shows this one line only with Core on and no machine pack, a configuration that places nothing. Alternatives rejected 2026-12-04: a hidden anchor block in Core (permanent id, give/setblock reachable, name, wiki, policy surface), world events instead of the component (cannot cancel placement synchronously or see command and explosion destruction), registering the component in each feature pack (feature packs are data-only; two packs cannot both register one id).",
+      "evidence": "docs/DEVELOPMENT.md"
+    }
+  ]
+}

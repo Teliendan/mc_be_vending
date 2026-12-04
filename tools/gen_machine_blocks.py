@@ -113,6 +113,7 @@ def build(profession):
                 "minecraft:geometry": "minecraft:geometry.full_block",
                 "minecraft:redstone_conductivity": {"redstone_conductor": True},
                 "minecraft:instrument_sound": {"up": "note.iron_xylophone"},
+                "minecraft:sound": {"sound": "iron"},
                 "minecraft:material_instances": {
                     "*": {"texture": "vm_machine_body", "render_method": "opaque"},
                 },
@@ -194,9 +195,9 @@ def material_policy(profession):
         "profile": "metal_machine",
         "property_checks": {"minecraft:instrument_sound": {
             "counterpart": "minecraft:iron_block", "expected": {"up": "note.iron_xylophone"},
-            "source": "Block of Iron: a note block placed ON this block plays iron xylophone. Vanilla data-driven blocks (vanilla_1.26.50 concrete) key it as \"up\"."}, "RP:sound": {
-            "counterpart": "minecraft:iron_block", "expected": "iron",
-            "source": "reference/vanilla/current/resource_packs/vanilla_1.21.60/blocks.json"}},
+            "source": "Block of Iron: a note block placed ON this block plays iron xylophone. Vanilla data-driven blocks (vanilla_1.26.50 concrete) key it as \"up\"."}, "minecraft:sound": {
+            "counterpart": "minecraft:iron_block", "expected": {"sound": "iron"},
+            "source": "reference/vanilla/current/resource_packs/vanilla_1.21.60/blocks.json (iron_block sound iron); BP minecraft:sound so no shared RP blocks.json entry names a block of an optional pack"}},
         "harvest": "One native base-owned machine item; explicit empty upper loot. Upper-only loss uses support-collapse context; Creative cleanup drops nothing. Owner 2026-10-10: collect with any tool or hand; no required tool.",
         "loot_checks": {
             "loot_tables/blocks/machine_" + profession + ".json": {
@@ -241,7 +242,10 @@ def main():
         policy = {"schema_version": 1, "blocks": {}}
     for profession in PROFESSIONS:
         entry = policy["blocks"].setdefault("vm:machine_" + profession, material_policy(profession))
-        entry.setdefault("property_checks", {})["minecraft:instrument_sound"] = material_policy(profession)["property_checks"]["minecraft:instrument_sound"]
+        checks = entry.setdefault("property_checks", {})
+        for key in ("minecraft:instrument_sound", "minecraft:sound"):
+            checks[key] = material_policy(profession)["property_checks"][key]
+        checks.pop("RP:sound", None)
     with open(policy_path, "w", encoding="utf-8", newline="\n") as fh:
         json.dump(policy, fh, indent=2)
         fh.write("\n")

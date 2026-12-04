@@ -41,7 +41,7 @@ the shared RP files are wrong until the whole order has run.
 - `gen_machine_blocks.py`, `gen_machine_entities.py`, `gen_machine_recipes.py` - the
   13 villager machines (blocks carry the `vm:upgraded` state for the Upgrade Kit).
 - `gen_machine_models.py` - their RP side: the empty trader model, client entities,
-  `blocks.json`, atlases and lang. It rewrites those shared files with the villager
+  atlases and lang. It rewrites those shared files with the villager
   entries only; `build.py` runs `gen_extra_machines.py` after it.
 - `gen_extra_machines.py` - the non-villager feature packs (wandering trader, shulker),
   built from the villager templates; a new feature is an entry in its MACHINES.
@@ -77,3 +77,22 @@ Design, decisions and open game checks: [VANILLA_PARITY.md](VANILLA_PARITY.md).
 
 Localization: nine locales use a mod-scoped contextual catalog. Read
 [LOCALIZATION.md](LOCALIZATION.md) before adding or changing player-facing text.
+
+## Clean Content Log with machine packs on or off (2026-12-04, game 1.26.65)
+
+Goal: any combination of the four optional machine packs gives no "does not exist in the registry" lines.
+
+- The shared `vending_rp/blocks.json` named all 19 `vm:machine_*` blocks, which only the optional feature packs define.
+  It is gone. The iron sound is now BP `minecraft:sound {"sound": "iron"}` on each machine base (same as vanilla Block of
+  Iron); each pack's `block_materials.json` records it as `property_checks["minecraft:sound"]` (replaces `RP:sound`).
+  The old entry also had `textures: vm_machine_body`; owner probe in game (1.26.65, build 01de89d): break particles
+  already came from the material instances (panel colours, gold specks), so no `minecraft:destruction_particles` is set
+  and nothing visible changes. Generators no longer write `blocks.json`.
+- `vm:machine` stays registered in Core (`main.js`). With Core on and no machine pack the Content Log shows one
+  "Block custom component 'vm:machine' is not being used by a block" line. Documented verifier exception
+  (`vending_bp/verification_exceptions.json`, rule `block.component_unused`). Rejected: a hidden anchor block in Core
+  (a permanent id reachable by /give and /setblock, plus name, wiki and policy surface for a configuration that does
+  nothing); world events (no synchronous placement cancel, no event for command or explosion destruction); the component
+  registered in each feature pack (feature packs are data-only and two packs cannot register one id).
+- Unchanged: block ids, states, pack and module UUIDs, manifests, versions, look, sounds, behaviour.
+- Open in-game checks: [TODO.md](TODO.md).

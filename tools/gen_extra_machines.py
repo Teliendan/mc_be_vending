@@ -25,7 +25,7 @@ without inflating unstackable bucket/bottle inputs. The custom shulker balance
 remains explicit. All native candidates (every trade of every pick-N group) become singleton
 selection groups, with the same deterministic rules as the villager tables.
 
-The RP entries (terrain atlas, blocks.json, item atlas, lang) are MERGED, so
+The RP entries (terrain atlas, item atlas, lang) are MERGED, so
 this is safe to re-run. language names are maintained in localization/catalog.json;
 run this tool again after it.
 
@@ -235,7 +235,10 @@ def from_template(src, dest, machine):
         template_policy = json.loads(json.dumps(template_policy).replace(TEMPLATE, machine))
         policy = read_json(target_policy) if os.path.exists(target_policy) else {"schema_version": 1, "blocks": {}}
         entry = policy["blocks"].setdefault("vm:machine_" + machine, template_policy)
-        entry.setdefault("property_checks", {})["minecraft:instrument_sound"] = template_policy["property_checks"]["minecraft:instrument_sound"]
+        checks = entry.setdefault("property_checks", {})
+        for key in ("minecraft:instrument_sound", "minecraft:sound"):
+            checks[key] = template_policy["property_checks"][key]
+        checks.pop("RP:sound", None)
         write_json(target_policy, policy)
 
 
@@ -264,12 +267,6 @@ def build_rp():
             assert os.path.isfile(os.path.join(RP, "textures", "blocks", short + ".png")), short
             terrain["texture_data"][short] = {"textures": "textures/blocks/" + short}
     write_json(path, terrain)
-
-    path = os.path.join(RP, "blocks.json")
-    blocks = read_json(path)
-    for machine in MACHINES:
-        blocks["vm:machine_%s" % machine] = {"sound": "iron", "textures": "vm_machine_body"}
-    write_json(path, blocks)
 
     path = os.path.join(RP, "textures", "item_texture.json")
     items = read_json(path)

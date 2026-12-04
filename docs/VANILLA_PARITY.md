@@ -15,7 +15,7 @@ ownership, villager for trading. All 15 machines share `gen_machine_blocks.py`;
 
 - Material: pickaxe speed, mining 8, blast resistance 1200 (vanilla iron 5/6),
   head not mineable on its own, nonflammable, immovable, solid conductor, iron
-  RP sounds, `instrument_sound {"up": "note.iron_xylophone"}` (a note block placed
+  sounds (BP `minecraft:sound`), `instrument_sound {"up": "note.iron_xylophone"}` (a note block placed
   on the machine plays iron xylophone, as on Block of Iron; vanilla data uses
   `up`). Policies with reasons: each BP's `block_materials.json`.
 - Water: both halves are solid and block water (`liquid_detection` blocking), no

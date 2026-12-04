@@ -54,6 +54,9 @@
       "minecraft:instrument_sound": {
         "up": "note.iron_xylophone"
       },
+      "minecraft:sound": {
+        "sound": "iron"
+      },
       "minecraft:material_instances": {
         "*": {
           "texture": "vm_machine_body",
