@@ -69,9 +69,10 @@ TRADE_ALL_TEXT = 'Use the machine to open its trade screen. Every offer is there
 BUILD_TEXT = ('To place blocks or torches against the upper block, crouch while aiming at it (hold Sneak while flying in Creative), '
               'then stand up again to trade. If a click right after crouching does nothing, click again.')
 PLACE_TEXT = ('The machine is two blocks tall: place it on a floor with empty air above. Short grass or a snow layer in that space '
-              'blocks it, so clear it first. Machines can stand right next to each other. '
-              'Breaking a machine resets it: it loses its trade progress and its upgrade. In Survival, mine the lower block '
-              '(any tool or your hand) to get the machine back; the upper block cannot be mined.')
+              'blocks it, so clear it first. Machines can stand right next to each other.')
+# Placing and breaking are two topics (owner 2026-12-06, one topic per record); a loot machine has no levels to lose.
+BREAK_TEXT = ('In Survival, mine the lower block (any tool or your hand) to get the machine back; the upper block cannot be mined. '
+              'Breaking it removes its upgrade.')
 UPGRADE_TEXT = ('Use an Upgrade Kit on the lower block to cut its prices by about 30% until the machine is broken. '
                 'Survival uses up the kit; a machine that is already upgraded says so and keeps your kit.')
 UPGRADE_WANDERING_TEXT = ('Use an Upgrade Kit on the lower block to cut its prices by about 30% and make it pay more for the goods it '
@@ -153,8 +154,8 @@ def sentence(entry, absent, decisions):
     if short == 'resin_clump':
         return 'Normally harvested from the heart of a creaking, which a player hits at night; creakings do not appear on Peaceful.'
     if short == 'wither_rose':
-        return ('Normally left behind where the Wither kills a mob or player; the Wither cannot be summoned on Peaceful, '
-                'so this rose is decorative here.')
+        # Only why it cannot be had on Peaceful: the rose works the same there (owner 2026-12-06).
+        return 'Normally left behind where the Wither kills a mob or player; the Wither cannot be summoned on Peaceful.'
     if short == 'wither_skeleton_skull':
         return ('Normally dropped by wither skeletons; they do not appear on Peaceful. '
                 'The skull is sold as a decorative item, since the Wither cannot be summoned there.')
@@ -202,14 +203,15 @@ def build():
         })
         ev = pin(*shipped)
         place_ev = pin(*shipped, 'vending_bp/scripts/main.js')
-        behavior += [  # trade first, then building against it, moving it, upgrading it
+        behavior += [  # what it does, then placing, breaking, upgrading, and building against it (order rule)
             {'evidence': ev, 'featureId': fid, 'id': fid + '/trade', 'text': TRADE_ALL_TEXT},
-            {'evidence': place_ev, 'featureId': fid, 'id': fid + '/build', 'text': BUILD_TEXT},
             {'evidence': place_ev, 'featureId': fid, 'id': fid + '/place', 'text': PLACE_TEXT},
+            {'evidence': place_ev, 'featureId': fid, 'id': fid + '/breaking', 'text': BREAK_TEXT},
             {'evidence': ev, 'featureId': fid, 'id': fid + '/upgrade', 'text': UPGRADE_TEXT},
+            {'evidence': place_ev, 'featureId': fid, 'id': fid + '/build', 'text': BUILD_TEXT},
         ]
         if suffix == 'end':
-            behavior.insert(len(behavior) - 3, {'evidence': ev, 'featureId': fid, 'id': fid + '/nether-star',
+            behavior.insert(len(behavior) - 4, {'evidence': ev, 'featureId': fid, 'id': fid + '/nether-star',
                              'text': 'The Nether Star costs two full stacks of emeralds, so put one stack in each payment slot of the trade screen.'})
         media.append({'id': fid + '/icon', 'featureId': fid,
                       'source': 'vending_rp/textures/blocks/vm_machine_head_loot_%s.png' % suffix,
