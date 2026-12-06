@@ -2,6 +2,18 @@
 
 Player-facing changes of each published release, newest first.
 
+## 0.9.1 (2026-12-06)
+
+### Changed
+
+- The pack icons have a new, darker background shared with our other add-ons, and the Core and Resources icons now show all three vending machines from the same angle and at the same size, with a little space between them.
+- Machines now reach their next level of offers after the same trading XP as a villager today (10, 70, 150 and 250); before, they needed 60, 160 and 310 for the last three levels, as villagers did before Minecraft 1.14.
+- With Vibrant Visuals on, vending machines now have shiny steel, gold trim and glass, and their small emerald status lights glow. Without Vibrant Visuals nothing changes.
+
+### Fixed
+
+- With only some machine packs turned on, the Content Log no longer warns about the machines of the packs that are off.
+
 ## 0.9.0 (2026-11-22)
 
 ### Initial release
