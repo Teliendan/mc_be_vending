@@ -2,17 +2,6 @@
 
 Player-facing changes of each published release, newest first.
 
-## 0.9.1 (2026-12-06)
-
-### Changed
-
-- The pack icons have a new, darker background shared with our other add-ons, and the Core and Resources icons now show all three vending machines from the same angle and at the same size, with a little space between them.
-- With Vibrant Visuals on, vending machines now have shiny steel, gold trim and glass, and their small emerald status lights glow. Without Vibrant Visuals nothing changes.
-
-### Fixed
-
-- With only some machine packs turned on, the Content Log no longer warns about the machines of the packs that are off.
-
 ## 0.9.0 (2026-11-22)
 
 ### Initial release

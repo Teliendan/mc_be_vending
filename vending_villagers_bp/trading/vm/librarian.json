@@ -454,7 +454,7 @@
       ]
     },
     {
-      "total_exp_required": 60,
+      "total_exp_required": 70,
       "groups": [
         {
           "num_to_select": 1,
@@ -973,7 +973,7 @@
       ]
     },
     {
-      "total_exp_required": 160,
+      "total_exp_required": 150,
       "groups": [
         {
           "num_to_select": 1,
@@ -1247,7 +1247,7 @@
       ]
     },
     {
-      "total_exp_required": 310,
+      "total_exp_required": 250,
       "groups": [
         {
           "num_to_select": 1,

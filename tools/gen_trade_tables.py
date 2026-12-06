@@ -51,8 +51,11 @@ PROFESSIONS = [
     "stone_mason",
 ]
 
-# Vanilla's own tier thresholds: the five levels a machine's trader passes through.
-TIER_XP = [0, 10, 60, 160, 310]
+# Five levels, as a villager has. Their XP thresholds come from the vanilla source file itself
+# (total_exp_required, 0/10/70/150/250 in 1.26.60): until 0.9.1 this was a fixed 0/10/60/160/310, the
+# pre-1.14 layer VANILLA_PARITY.md warns about (owner 2026-12-06: match the villagers).
+TIER_COUNT = 5
+VANILLA_TIER_XP = [0, 10, 70, 150, 250]  # 1.26.60, for a source tier that does not say
 
 # The maximum uses stamped on every emitted trade so it never burns out.
 MAX_USES = 9999999
@@ -193,7 +196,8 @@ def build_table(data, cured, stripped=None):
     Every trade of every vanilla group is kept whatever its num_to_select: the machine
     sells all M offers a villager would pick N from."""
     tiers = []
-    for index, xp in enumerate(TIER_XP):
+    for index in range(TIER_COUNT):
+        xp = data["tiers"][index].get("total_exp_required", VANILLA_TIER_XP[index])
         trades = []
         for trade in _tier_trades(data["tiers"][index]):
             for variant in deterministic_variants(trade, stripped):
