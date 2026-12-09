@@ -132,3 +132,11 @@ Source review against the 26.60 changelog and API 2.11.0 / 2.12.0-beta declarati
 - Optional cleanup, owner's call: `vending_bp/manifest.json` declares `@minecraft/server-ui` 2.1.0 but no script imports it.
 - MCPE-167218 (sneaking persists in water) keeps the head selectable in build mode while touching water; desired.
 - Owner checks on 26.60: smoke test (place, trade, upgrade, crouch-place a torch, break); crouch in water while aiming at a head; the pending Creative crouch-build checks in `TODO.md`.
+
+## Trade screen hitch with many offers (2026-12-10, observed by the owner)
+
+Bedrock 1.26.70, PC. Opening a machine's trade screen hitches, and the hitch grows with the offer count. Wandering Trader Machine (102 offers): about 2 s on every opening. Villager machines (Shepherd 86, Librarian 51): longer on the first opening, shorter on later ones. Small machines (End loot machine): basically none. A comparison build with the old 1.13.0 trader entity format hitched the same, so the 1.26.70 format move did not cause it. No script runs on opening: it is the engine's `minecraft:economy_trade_table` screen with `new_screen: true`. Vanilla traders show about 10 offers.
+
+- Owner decision: live with it and report it to Mojang; no design change, no offer cuts.
+- Listed as a known issue in `README.md` and as a limitation on the Wandering Trader Machine wiki record. No release note: change notes have no known-issue type, and `release/known-issues.md` is only for defects new in a release (this one predates 1.26.70).
+- Keep the offer lists of any new machine short; the cost scales with offers.
