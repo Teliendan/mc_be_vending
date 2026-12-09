@@ -43,10 +43,10 @@ def sources():
 class Catalogs(unittest.TestCase):
     def test_current_wandering_catalog_and_buybacks(self):
         native, path, _ = load_trade_source('wandering_trader')
-        self.assertEqual(path.parents[2].name, 'vanilla_1.26.50')
+        self.assertEqual(path.parents[2].name, 'vanilla_1.26.70')
         expected = [variant for t in offers(native) for variant in trades.deterministic_variants(t)]
         upgraded = offers(extra.wandering_table(True))
-        self.assertEqual(len(upgraded), 100)
+        self.assertEqual(len(upgraded), 102)  # 1.26.70 added Ice Crystal and Icicle
         self.assertEqual(len(upgraded), len(expected))
         for actual, source in zip(upgraded, expected):
             self.assertEqual(actual['wants'], source['wants'])

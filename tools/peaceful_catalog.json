@@ -66,7 +66,7 @@
     "minecraft:warped_fungus_on_a_stick": "crafted",
     "minecraft:wet_sponge": "decision"
   },
-  "game_version": "vanilla_1.26.65",
+  "game_version": "vanilla_1.26.70",
   "included": [
     {
       "attempt": "one bogged kill (loot table entities/bogged.json)",
@@ -113,6 +113,29 @@
         }
       ],
       "yield": 1.0
+    },
+    {
+      "attempt": "one frostbite kill (loot table entities/frostbite.json)",
+      "class": "common_mob",
+      "item": "minecraft:ice_ball",
+      "price": 2,
+      "quantity": 2,
+      "replaces": "drop of frostbite",
+      "stage": "overworld",
+      "upgraded_price": 1,
+      "upgraded_wants": [
+        {
+          "item": "minecraft:emerald",
+          "quantity": 1
+        }
+      ],
+      "wants": [
+        {
+          "item": "minecraft:emerald",
+          "quantity": 2
+        }
+      ],
+      "yield": 1.5
     },
     {
       "attempt": "one creeper killed by a skeleton, stray, bogged or parched (gives one of the 12 creeper discs)",
@@ -511,7 +534,7 @@
       "item": "minecraft:rotten_flesh",
       "price": 1,
       "quantity": 4,
-      "replaces": "drop of camel_husk, drowned, husk, zoglin, zombie, zombie_horse, zombie_pigman, zombie_villager, zombie_villager_v2",
+      "replaces": "drop of camel_husk, drowned, frostbite, husk, zoglin, zombie, zombie_horse, zombie_pigman, zombie_villager, zombie_villager_v2",
       "stage": "overworld",
       "upgraded_price": 1,
       "upgraded_wants": [
@@ -1021,7 +1044,7 @@
     }
   ],
   "review": [],
-  "rules_game_version": "1.26.63",
+  "rules_game_version": "1.26.70",
   "stages": [
     "overworld",
     "nether",

@@ -13,6 +13,10 @@
           "text": "Normally dropped by a creeper killed in a charged creeper explosion; creepers do not appear on Peaceful."
         },
         {
+          "title": "Ice Ball",
+          "text": "Normally dropped by frostbites; they do not appear on Peaceful."
+        },
+        {
           "title": "Music Disc (Lava Chicken)",
           "text": "Normally dropped by a baby zombie or husk riding a chicken when a player kills it; zombies and husks do not appear on Peaceful."
         },
@@ -34,7 +38,7 @@
         },
         {
           "title": "Rotten Flesh",
-          "text": "Normally dropped by camel husks, drowned, husks, zoglins, zombies, zombie horses, zombified piglins and zombie villagers; they do not appear on Peaceful."
+          "text": "Normally dropped by camel husks, drowned, frostbites, husks, zoglins, zombies, zombie horses, zombified piglins and zombie villagers; they do not appear on Peaceful."
         },
         {
           "title": "Skeleton Skull",
@@ -73,11 +77,11 @@
     "evidence": [
       {
         "path": "tools/peaceful_catalog.json",
-        "sha256": "827645ffec8230f8f116e94b269c1b076bf4a4e05d27a7a7b84c1420abca7a63"
+        "sha256": "e98acb545876ad024a6259d97e1fefaf84f2212caee9446f3f094b4f4e7975ad"
       },
       {
         "path": "tools/peaceful_rules.json",
-        "sha256": "237732300d1959b385cc2a240467226d4ee147d4e5123a51c80ca8b3dbb65cae"
+        "sha256": "7f5d8ccc7d178b58c0c0f99f61ae0c1ef835e127d8eef5040a5af9654f7b86b3"
       },
       {
         "path": "vending_loot_bp/blocks/machine_loot_overworld.json",
@@ -131,11 +135,11 @@
     "evidence": [
       {
         "path": "tools/peaceful_catalog.json",
-        "sha256": "827645ffec8230f8f116e94b269c1b076bf4a4e05d27a7a7b84c1420abca7a63"
+        "sha256": "e98acb545876ad024a6259d97e1fefaf84f2212caee9446f3f094b4f4e7975ad"
       },
       {
         "path": "tools/peaceful_rules.json",
-        "sha256": "237732300d1959b385cc2a240467226d4ee147d4e5123a51c80ca8b3dbb65cae"
+        "sha256": "7f5d8ccc7d178b58c0c0f99f61ae0c1ef835e127d8eef5040a5af9654f7b86b3"
       },
       {
         "path": "vending_loot_bp/blocks/machine_loot_nether.json",
@@ -181,11 +185,11 @@
     "evidence": [
       {
         "path": "tools/peaceful_catalog.json",
-        "sha256": "827645ffec8230f8f116e94b269c1b076bf4a4e05d27a7a7b84c1420abca7a63"
+        "sha256": "e98acb545876ad024a6259d97e1fefaf84f2212caee9446f3f094b4f4e7975ad"
       },
       {
         "path": "tools/peaceful_rules.json",
-        "sha256": "237732300d1959b385cc2a240467226d4ee147d4e5123a51c80ca8b3dbb65cae"
+        "sha256": "7f5d8ccc7d178b58c0c0f99f61ae0c1ef835e127d8eef5040a5af9654f7b86b3"
       },
       {
         "path": "vending_loot_bp/blocks/machine_loot_trial.json",
@@ -215,11 +219,11 @@
     "evidence": [
       {
         "path": "tools/peaceful_catalog.json",
-        "sha256": "827645ffec8230f8f116e94b269c1b076bf4a4e05d27a7a7b84c1420abca7a63"
+        "sha256": "e98acb545876ad024a6259d97e1fefaf84f2212caee9446f3f094b4f4e7975ad"
       },
       {
         "path": "tools/peaceful_rules.json",
-        "sha256": "237732300d1959b385cc2a240467226d4ee147d4e5123a51c80ca8b3dbb65cae"
+        "sha256": "7f5d8ccc7d178b58c0c0f99f61ae0c1ef835e127d8eef5040a5af9654f7b86b3"
       },
       {
         "path": "vending_loot_bp/blocks/machine_loot_end.json",

@@ -33,6 +33,8 @@ VANILLA_PACKS = REFERENCE / 'behavior_packs'
 LAUNCHER_VERSIONS = Path(os.environ.get('APPDATA', '')) / '.minecraft_bedrock' / 'versions'
 SAMPLES = Path('C:/mcmods/reference/bedrock-samples')
 SAMPLES_TRADES = Path('behavior_pack/trading/economy_trades')
+PIN = Path('C:/mcmods/reference/vanilla-pin.json')
+VANILLA_DATA = Path('C:/mcmods/reference/vanilla-data')
 BINARY_MAGIC = b'\x7fMCB'
 ITEM_ID = re.compile(rb'minecraft:[a-z0-9_.:]+')
 
@@ -168,11 +170,20 @@ def load_trade_source(name, root=None, launchers=None, samples=None):
 
 
 def game_enchantments(root=None):
-    """Enchantment IDs the game knows, from the vanilla-data enum the game ships in its editor script."""
+    """Enchantment IDs the game knows: the vanilla-data enum in the game's editor script (up to 1.26.65), else the
+    @minecraft/vanilla-data package of the tested game version (the 1.26.70 editor script is minified without it;
+    `python -B tools/fetch_vanilla_data.py` caches the package under reference/vanilla-data/<version>)."""
     script = Path(root or VANILLA_PACKS) / 'editor' / 'scripts' / 'Main.js'
     ids = re.findall(r'MinecraftEnchantmentTypes\d*\["\w+"\] = "minecraft:(\w+)";', script.read_text(encoding='utf-8'))
+    if ids:
+        return sorted(set(ids))
+    version = json.loads(PIN.read_text(encoding='utf-8'))['testedGame']
+    enum = VANILLA_DATA / version / 'mojang-enchantment.d.ts'
+    if not enum.exists():
+        raise ValueError(f'No enchantment list in {script} and no {enum}: run python -B tools/fetch_vanilla_data.py')
+    ids = re.findall(r'= "minecraft:(\w+)"', enum.read_text(encoding='utf-8'))
     if not ids:
-        raise ValueError(f'No enchantment list found in {script}')
+        raise ValueError(f'No enchantment list found in {enum}')
     return sorted(set(ids))
 
 

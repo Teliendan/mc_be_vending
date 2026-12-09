@@ -1,6 +1,6 @@
 {
   "_doc": "Hand-maintained knowledge for gen_peaceful_catalog.py. Every entry needs 'reason' and 'ref'. Classes: EASY, LIMITED, UNAVAILABLE. Owner decisions are in docs/peaceful-machine.md and override automatic results via 'decisions'.",
-  "game_version": "1.26.63",
+  "game_version": "1.26.70",
   "peaceful_mobs": {
     "ref": "Minecraft Wiki 'Difficulty' (Peaceful mob table and references MC-304858, MCPE-55270), 'Breeding', 'Sulfur Cube', 'Nautilus', read 2026-11-21; bedrock-mobs references/spawning.md; details and per-mob reasons in docs/peaceful-research.md section 'Mobs on Peaceful'",
     "absent": [
@@ -16,6 +16,7 @@
       "enderman",
       "endermite",
       "evocation_illager",
+      "frostbite",
       "ghast",
       "guardian",
       "husk",
@@ -522,6 +523,11 @@
       "reason": "ordinary hostile overworld mob kill",
       "ref": "Minecraft Wiki (mob page Drops); docs/peaceful-research.md 'Pricing'"
     },
+    "frostbite": {
+      "class": "common_mob",
+      "reason": "ordinary hostile overworld mob kill (zombie variant of cold biomes and Ice Caves, 1.26.70)",
+      "ref": "Bedrock 26.70 changelog 'Frostbite'; data loot_tables/entities/frostbite.json; docs/peaceful-research.md 'Pricing'"
+    },
     "zombie_villager": {
       "class": "common_mob",
       "reason": "ordinary hostile overworld mob kill",
@@ -848,6 +854,11 @@
       "stage": "overworld",
       "reason": "overworld mob (incl. ocean monument / drowned) drop",
       "ref": "docs/peaceful-research.md 'Stages'; mob pages on the Minecraft Wiki (Spawning)"
+    },
+    "minecraft:ice_ball": {
+      "stage": "overworld",
+      "reason": "overworld mob drop (Frostbite: cold biomes and Ice Caves)",
+      "ref": "Bedrock 26.70 changelog 'Frostbite', 'Ice Caves'; docs/peaceful-research.md 'Stages'"
     },
     "minecraft:phantom_membrane": {
       "stage": "overworld",

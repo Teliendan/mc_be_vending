@@ -40,7 +40,7 @@ ITEM_NAMES = {
 MOB_PLURALS = {
     'blaze': 'blazes', 'bogged': 'bogged', 'breeze': 'breezes', 'camel_husk': 'camel husks',
     'cave_spider': 'cave spiders', 'creeper': 'creepers', 'drowned': 'drowned',
-    'elder_guardian': 'elder guardians', 'evocation_illager': 'evokers', 'ghast': 'ghasts',
+    'elder_guardian': 'elder guardians', 'evocation_illager': 'evokers', 'frostbite': 'frostbites', 'ghast': 'ghasts',
     'guardian': 'guardians', 'husk': 'husks', 'parched': 'parched', 'phantom': 'phantoms',
     'pillager': 'pillagers', 'skeleton': 'skeletons', 'skeleton_horse': 'skeleton horses',
     'spider': 'spiders', 'stray': 'strays', 'vindicator': 'vindicators', 'witch': 'witches',
