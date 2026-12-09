@@ -25,11 +25,11 @@
         },
         {
           "path": "docs/VANILLA_PARITY.md",
-          "sha256": "e51d15bd54f0b1dc3460be263e3b6e9b800e71c2ac6cd9271796e7474164dfac"
+          "sha256": "8f27da0e45171498adffd409d713cedd00558f7886bdd3aa5101748edf725309"
         },
         {
           "path": "vending_bp/items/upgrade_kit.json",
-          "sha256": "7ba845082e913e717e116b4f2cf211090ee3d3373b9d06aaec5bc80792a7fba2"
+          "sha256": "0a7885f08664bcf24b4fda90fef98336edb5738911dc43f0ab4232e317a4d43d"
         },
         {
           "path": "vending_bp/scripts/build_mode.js",
@@ -70,11 +70,11 @@
         },
         {
           "path": "docs/VANILLA_PARITY.md",
-          "sha256": "e51d15bd54f0b1dc3460be263e3b6e9b800e71c2ac6cd9271796e7474164dfac"
+          "sha256": "8f27da0e45171498adffd409d713cedd00558f7886bdd3aa5101748edf725309"
         },
         {
           "path": "vending_shulker_bp/items/shulker_core.json",
-          "sha256": "04a573cbe001b54d380d791df04b2ba5d9a05ce0a2476537ffc0c1c0a7f7eb74"
+          "sha256": "99d42b32ce8c3633b5b84c6b58bb9181f8dcb145df35100708899148509e81b0"
         }
       ]
     },
@@ -104,15 +104,15 @@
         },
         {
           "path": "docs/VANILLA_PARITY.md",
-          "sha256": "e51d15bd54f0b1dc3460be263e3b6e9b800e71c2ac6cd9271796e7474164dfac"
+          "sha256": "8f27da0e45171498adffd409d713cedd00558f7886bdd3aa5101748edf725309"
         },
         {
           "path": "vending_shulker_bp/blocks/machine_shulker.json",
-          "sha256": "54325ed9d0bfca42f1000def5a95fbb4cd478b75cf6e7fab6742db169635cd48"
+          "sha256": "145fe1d47f8b19975af861ef19992365e5630682e369c8dc1efdedb949191a4c"
         },
         {
           "path": "vending_shulker_bp/entities/trader_shulker.json",
-          "sha256": "55bedaebc317d58d553fd50f8febc81638020e699cb873bf46b7065b83c7b5cc"
+          "sha256": "d496a387bf6cffbce7e95f3d491942c0f0262188751a2c96c8af0f51c69efcd0"
         }
       ]
     },
@@ -142,15 +142,15 @@
         },
         {
           "path": "docs/VANILLA_PARITY.md",
-          "sha256": "e51d15bd54f0b1dc3460be263e3b6e9b800e71c2ac6cd9271796e7474164dfac"
+          "sha256": "8f27da0e45171498adffd409d713cedd00558f7886bdd3aa5101748edf725309"
         },
         {
           "path": "vending_villagers_bp/blocks/machine_armorer.json",
-          "sha256": "069ebafd7794a52d2d2a6b3441d64fc55b141815cc07c2ebb3a1ed7e81281c68"
+          "sha256": "a1be4eefcc47d1ab2ee4d9b3e2ed6c814e2f2569af1d4b79058ea15157b864ea"
         },
         {
           "path": "vending_villagers_bp/entities/trader_armorer.json",
-          "sha256": "b28895399526a6b7e5f0b5242cca13a83a32bd0a23de43ed96f05bba9f685152"
+          "sha256": "81a4b5a6ea333fc759a1969c9096d2dc5657d9ea1f7f659ca3b049f956c70264"
         }
       ]
     },
@@ -180,15 +180,15 @@
         },
         {
           "path": "docs/VANILLA_PARITY.md",
-          "sha256": "e51d15bd54f0b1dc3460be263e3b6e9b800e71c2ac6cd9271796e7474164dfac"
+          "sha256": "8f27da0e45171498adffd409d713cedd00558f7886bdd3aa5101748edf725309"
         },
         {
           "path": "vending_villagers_bp/blocks/machine_butcher.json",
-          "sha256": "dcc253e786607f066baaf64db4fa1229d626d3cca37e170f3984f1c27935e72c"
+          "sha256": "a757623b6762b6db5f5628381e8d74335ba10c3a97634d851044242bd53e207e"
         },
         {
           "path": "vending_villagers_bp/entities/trader_butcher.json",
-          "sha256": "ef3e4bc6b01e408c4463ed3d99933bc505c2eba03af3fdf25097bb5373b05297"
+          "sha256": "cb1eb5a834bf3c601593fc9a06874128bebe0cf885539202569751b5e7e31f8d"
         }
       ]
     },
@@ -218,15 +218,15 @@
         },
         {
           "path": "docs/VANILLA_PARITY.md",
-          "sha256": "e51d15bd54f0b1dc3460be263e3b6e9b800e71c2ac6cd9271796e7474164dfac"
+          "sha256": "8f27da0e45171498adffd409d713cedd00558f7886bdd3aa5101748edf725309"
         },
         {
           "path": "vending_villagers_bp/blocks/machine_cartographer.json",
-          "sha256": "26981d3c9bc4662fb0415bca354fa22339a26a378849a15ce732b8ca82d2b7b1"
+          "sha256": "82688dc59160bd17d1fe6034f6c9057dbec392d61c611d083039d0670e29c7c7"
         },
         {
           "path": "vending_villagers_bp/entities/trader_cartographer.json",
-          "sha256": "a8e4e77a33b9c044573d9ba15e3651050f304a0ea740a5b9d18da6bbb6529019"
+          "sha256": "8aa74e4734e7bddd2807f4306bc63d972ab7c2c723ae86f99ef832c26d5cd4ae"
         }
       ]
     },
@@ -256,15 +256,15 @@
         },
         {
           "path": "docs/VANILLA_PARITY.md",
-          "sha256": "e51d15bd54f0b1dc3460be263e3b6e9b800e71c2ac6cd9271796e7474164dfac"
+          "sha256": "8f27da0e45171498adffd409d713cedd00558f7886bdd3aa5101748edf725309"
         },
         {
           "path": "vending_villagers_bp/blocks/machine_cleric.json",
-          "sha256": "4236067ae1ff1ca6e2dd50c85d2cca18fb04843e708a9072b83dff3d8e0bb3db"
+          "sha256": "6125e744d1c575e2f66c8f6db98108ecb46b65a026ad134019d2fe185c28d074"
         },
         {
           "path": "vending_villagers_bp/entities/trader_cleric.json",
-          "sha256": "675b932899fe46c3cbd21a1285d21f66b26f933dde4b5b19cd4f2958684cebd5"
+          "sha256": "6e6b3676e5508458f51b0a79f07662db5db8d9ca3dd9b629e2e53d8e34a2338f"
         }
       ]
     },
@@ -294,15 +294,15 @@
         },
         {
           "path": "docs/VANILLA_PARITY.md",
-          "sha256": "e51d15bd54f0b1dc3460be263e3b6e9b800e71c2ac6cd9271796e7474164dfac"
+          "sha256": "8f27da0e45171498adffd409d713cedd00558f7886bdd3aa5101748edf725309"
         },
         {
           "path": "vending_villagers_bp/blocks/machine_farmer.json",
-          "sha256": "1d7cec8afc73509b8f6aced0a984879f1493b3761ff11f878e270eff997f6e4b"
+          "sha256": "7056fd5a767950851126e6cd8e03ec35c88fc058b68391555e1038e4180aa563"
         },
         {
           "path": "vending_villagers_bp/entities/trader_farmer.json",
-          "sha256": "b282d2d031af50ce92508a0396b00967ac9f881dc24e29112e03cb6d6af44911"
+          "sha256": "e662b911044b88fd59ce7261a60cdc552fd0ce02717952d4ee2f7536b290ae74"
         }
       ]
     },
@@ -332,15 +332,15 @@
         },
         {
           "path": "docs/VANILLA_PARITY.md",
-          "sha256": "e51d15bd54f0b1dc3460be263e3b6e9b800e71c2ac6cd9271796e7474164dfac"
+          "sha256": "8f27da0e45171498adffd409d713cedd00558f7886bdd3aa5101748edf725309"
         },
         {
           "path": "vending_villagers_bp/blocks/machine_fisherman.json",
-          "sha256": "ddc3e02f150d1679b2858a044fb7859b9cfb7fac78de86e1c4311e09b2b315dd"
+          "sha256": "9f318c204bf163b75071dd400c9442bbc35b063795f268616109ee85677cfcac"
         },
         {
           "path": "vending_villagers_bp/entities/trader_fisherman.json",
-          "sha256": "3ba57ccfd11e973053c6921af3e7da0475c671eb959ab62bd46b47ad734e22ef"
+          "sha256": "4ff9f61b556d2c47426dafb7d95ce3b6890c375c0046942f03ec933c02541ce5"
         }
       ]
     },
@@ -370,15 +370,15 @@
         },
         {
           "path": "docs/VANILLA_PARITY.md",
-          "sha256": "e51d15bd54f0b1dc3460be263e3b6e9b800e71c2ac6cd9271796e7474164dfac"
+          "sha256": "8f27da0e45171498adffd409d713cedd00558f7886bdd3aa5101748edf725309"
         },
         {
           "path": "vending_villagers_bp/blocks/machine_fletcher.json",
-          "sha256": "c68f61ac758f16850081a3f4dd2638cccb943da9ef8ffccf961a62afe26c4506"
+          "sha256": "1fe4e3b0949c72ccc2523e9d5e5e55f70e26647b2a035056d56e2f27f4934461"
         },
         {
           "path": "vending_villagers_bp/entities/trader_fletcher.json",
-          "sha256": "4666ae405734e474f361248b7d7e43537857b92e54e32a82e753b587b5ff11a6"
+          "sha256": "48c08eb7506ad05154662651d2c4b167220c5f80ceebd8f51c452a2a61bb51ad"
         }
       ]
     },
@@ -408,15 +408,15 @@
         },
         {
           "path": "docs/VANILLA_PARITY.md",
-          "sha256": "e51d15bd54f0b1dc3460be263e3b6e9b800e71c2ac6cd9271796e7474164dfac"
+          "sha256": "8f27da0e45171498adffd409d713cedd00558f7886bdd3aa5101748edf725309"
         },
         {
           "path": "vending_villagers_bp/blocks/machine_leather_worker.json",
-          "sha256": "604e819cc5c07ffecda6b059a1c98f2218e1316a0a52b85617756969fb654f74"
+          "sha256": "25773db11732b5e497fdae7995352544c56144d61c1ccbf33178338ca72e44fe"
         },
         {
           "path": "vending_villagers_bp/entities/trader_leather_worker.json",
-          "sha256": "83a9d8002a59dfe0e719bd1d59ac7aadf8a39b375813ed851029d59e63651e5f"
+          "sha256": "b4acd0ed2a368d5a40438f1c323588321ae225e8ebb9b52cf155fb372d71b628"
         }
       ]
     },
@@ -446,15 +446,15 @@
         },
         {
           "path": "docs/VANILLA_PARITY.md",
-          "sha256": "e51d15bd54f0b1dc3460be263e3b6e9b800e71c2ac6cd9271796e7474164dfac"
+          "sha256": "8f27da0e45171498adffd409d713cedd00558f7886bdd3aa5101748edf725309"
         },
         {
           "path": "vending_villagers_bp/blocks/machine_librarian.json",
-          "sha256": "9c3b79a54a2147873bf5e3a00c1cb8dac46f271ec7548a0aebfcff11386e8ff9"
+          "sha256": "a322facf4c8572816d4acc27ff40644813b6fad73ad6032cf09aea9da82e4909"
         },
         {
           "path": "vending_villagers_bp/entities/trader_librarian.json",
-          "sha256": "295847afb1ef5878c9d99e7177151165fd144f3e321d970eb7731d2dc2b834f4"
+          "sha256": "1dfd5bc2e0c0161264841ed59fc942eeac0bd93c9ee013ce0027870c24c612b1"
         }
       ]
     },
@@ -484,15 +484,15 @@
         },
         {
           "path": "docs/VANILLA_PARITY.md",
-          "sha256": "e51d15bd54f0b1dc3460be263e3b6e9b800e71c2ac6cd9271796e7474164dfac"
+          "sha256": "8f27da0e45171498adffd409d713cedd00558f7886bdd3aa5101748edf725309"
         },
         {
           "path": "vending_villagers_bp/blocks/machine_shepherd.json",
-          "sha256": "d4ea680c4c40acf1524e3f61a5d9455e0c8f9318b6c981e8542bacfe1152477a"
+          "sha256": "c524e91a94adad6a859327d10fcbebcb47d6817fa037f74d1be2aaaeea1e8177"
         },
         {
           "path": "vending_villagers_bp/entities/trader_shepherd.json",
-          "sha256": "0ebb5a4409bcc6d39c296a37d9816c0b04bdccef414687ae9c30e44251adc006"
+          "sha256": "f34b0be09545fa1bf4ed3d44b7be2f332ac4dcdc1e0ebdf14c4ac262946e9634"
         }
       ]
     },
@@ -522,15 +522,15 @@
         },
         {
           "path": "docs/VANILLA_PARITY.md",
-          "sha256": "e51d15bd54f0b1dc3460be263e3b6e9b800e71c2ac6cd9271796e7474164dfac"
+          "sha256": "8f27da0e45171498adffd409d713cedd00558f7886bdd3aa5101748edf725309"
         },
         {
           "path": "vending_villagers_bp/blocks/machine_stone_mason.json",
-          "sha256": "703379e0db2c2dff25ac35d12738a57e2b46506db1beff2960ba043b3c8352c0"
+          "sha256": "d83fdee83cc538945e86db1a12d2846f9a9db90fd7523d70cd72fba084ab1e93"
         },
         {
           "path": "vending_villagers_bp/entities/trader_stone_mason.json",
-          "sha256": "48d0545f48961adde038230b79504b1d4a89925bd5e89b70c244fa61a1f56299"
+          "sha256": "7a6a80a1b740665d11856c3ee62828a524c56c770deefa4d7761bd7289d303fa"
         }
       ]
     },
@@ -560,15 +560,15 @@
         },
         {
           "path": "docs/VANILLA_PARITY.md",
-          "sha256": "e51d15bd54f0b1dc3460be263e3b6e9b800e71c2ac6cd9271796e7474164dfac"
+          "sha256": "8f27da0e45171498adffd409d713cedd00558f7886bdd3aa5101748edf725309"
         },
         {
           "path": "vending_villagers_bp/blocks/machine_tool_smith.json",
-          "sha256": "085e446b20358886f6a750ad393ae9b7b5627f5b2adddef7395b000922573864"
+          "sha256": "d225db580207f2c71d366f62b521cd35125c850532118842e25642a5d365687e"
         },
         {
           "path": "vending_villagers_bp/entities/trader_tool_smith.json",
-          "sha256": "f9ee636795f47a214ed30caba39be109fe307052fe4141921563ee5a25a01152"
+          "sha256": "9c95ecd35c35521f479c8dc3677f90bec49c6dd0bbe1764ea44f9c69c460ce34"
         }
       ]
     },
@@ -598,15 +598,15 @@
         },
         {
           "path": "docs/VANILLA_PARITY.md",
-          "sha256": "e51d15bd54f0b1dc3460be263e3b6e9b800e71c2ac6cd9271796e7474164dfac"
+          "sha256": "8f27da0e45171498adffd409d713cedd00558f7886bdd3aa5101748edf725309"
         },
         {
           "path": "vending_villagers_bp/blocks/machine_weapon_smith.json",
-          "sha256": "d688ad552b5287e4a41fcf7dd9ebe8e2c1ea16592ff072e4ca0d5eee7085cbea"
+          "sha256": "455b27d85e843ddb6e2f9978496077686c292850c81ff8c9aa51deb876fce891"
         },
         {
           "path": "vending_villagers_bp/entities/trader_weapon_smith.json",
-          "sha256": "2b88af4935d4f02fbafb4f4d7c98ce8d2489ff436cc586ba2dd36c2ab0431561"
+          "sha256": "31c1cd62f72013b556f133f5f2eb1c3ed837340fc434ef5aef1e0ee498f12406"
         }
       ]
     },
@@ -636,15 +636,15 @@
         },
         {
           "path": "docs/VANILLA_PARITY.md",
-          "sha256": "e51d15bd54f0b1dc3460be263e3b6e9b800e71c2ac6cd9271796e7474164dfac"
+          "sha256": "8f27da0e45171498adffd409d713cedd00558f7886bdd3aa5101748edf725309"
         },
         {
           "path": "vending_wandering_bp/blocks/machine_wandering_trader.json",
-          "sha256": "0505ffcc6bc92db662395b9d3ea1b1ac70964438ed84da8fe4663ea3f8c085a8"
+          "sha256": "e50717c7732ece4c69e13bb2e0868427c83b2035caa71da1513f89a94b3eb52b"
         },
         {
           "path": "vending_wandering_bp/entities/trader_wandering_trader.json",
-          "sha256": "1f2e8c7489c54188830f4953b58e9e3ef05f05ce747959fc5af75a807b4509b4"
+          "sha256": "954fa46973aeca3741eb8864e6947859b943042bd02ec327c6850c288ce0d368"
         }
       ]
     },
@@ -670,11 +670,11 @@
       "evidence": [
         {
           "path": "vending_loot_bp/blocks/machine_loot_overworld.json",
-          "sha256": "4231901a148f93826e954c431889f74a0a0d6f5eaf89a3305e712d986a188eac"
+          "sha256": "2a9144988a5f2297435e718dfcc422814325d822f9efb2d98c5d81a5c3442266"
         },
         {
           "path": "vending_loot_bp/entities/trader_loot_overworld.json",
-          "sha256": "cc2404619cc3ab4041af31bbc69b32455a0015c16d7be571b0f5fd0ea0ea5260"
+          "sha256": "62a530afef6741c2c32bf00cf2d287cc2a6d21856f17922f2c02df212bb97946"
         },
         {
           "path": "vending_loot_bp/recipes/machine_loot_overworld.json",
@@ -704,11 +704,11 @@
       "evidence": [
         {
           "path": "vending_loot_bp/blocks/machine_loot_nether.json",
-          "sha256": "52c12326e4c7790e5bd16cd9ee1fa59d94d36889c3b405ccadc41a915ca4b740"
+          "sha256": "bddf6a2cbd75c4b15a3e1ef1b58c18d79efc0a1260c72458120fd0eee136e4b0"
         },
         {
           "path": "vending_loot_bp/entities/trader_loot_nether.json",
-          "sha256": "7a9893c987e98ee628894ee10f5a52e3d0fd9667b0e7af1c4d6866c1b5e1e8a9"
+          "sha256": "40962c48e9c4cfc9549282b7b606b8e50abe2a5b90c83c764a2a9578da51d0b4"
         },
         {
           "path": "vending_loot_bp/recipes/machine_loot_nether.json",
@@ -738,11 +738,11 @@
       "evidence": [
         {
           "path": "vending_loot_bp/blocks/machine_loot_trial.json",
-          "sha256": "d6b88f8b7dbb4cb3638de00c7e0de500a8e2b9186b3094118ec73a692942044b"
+          "sha256": "20199a32cc81b4a26fc7029a97b5e9c80ad6c7289efc397c46e421eb5893d20c"
         },
         {
           "path": "vending_loot_bp/entities/trader_loot_trial.json",
-          "sha256": "b47f2349bc91a8119ea66e349da0bafc1fa6e28c57e34cfd010502424ac0b45e"
+          "sha256": "bbf8945b257e2c7fdb35b64fcb2793ade9c292774106e5ec0f135f7c88049e84"
         },
         {
           "path": "vending_loot_bp/recipes/machine_loot_trial.json",
@@ -772,11 +772,11 @@
       "evidence": [
         {
           "path": "vending_loot_bp/blocks/machine_loot_end.json",
-          "sha256": "ee5b9cfb707ac338a28da41ba084faad44c7a07253e61b49b4179cbf6d2865c4"
+          "sha256": "0a7da2ac0861885677d0d087f5ad0bee589e30d498cca0b4d37ab8cf126ba6a4"
         },
         {
           "path": "vending_loot_bp/entities/trader_loot_end.json",
-          "sha256": "2f7ff712d593914edd26655198c2c80363574118407f628c9a849609d315500b"
+          "sha256": "11f9f943f6bee8bbd5f0198788dcba748aaeac01f0ae25cf3c608f440487459f"
         },
         {
           "path": "vending_loot_bp/recipes/machine_loot_end.json",

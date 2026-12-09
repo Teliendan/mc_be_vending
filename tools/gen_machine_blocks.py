@@ -91,7 +91,7 @@ def build(profession):
     machines reads as the profession rather than a plain body cube.
     """
     return {
-        "format_version": "1.26.50",
+        "format_version": "1.26.70",
         "minecraft:block": {
             "description": {
                 "identifier": "vm:machine_{}".format(profession),
@@ -105,7 +105,7 @@ def build(profession):
                 "minecraft:flammable": False,
                 "minecraft:liquid_detection": {"detection_rules": [{
                     "liquid_type": "water", "can_contain_liquid": False, "on_liquid_touches": "blocking"}]},
-                "minecraft:destructible_by_mining": {"seconds_to_destroy": 8},
+                "minecraft:destructible_by_mining": {"base_time_to_destroy": 8},
                 "minecraft:destructible_by_explosion": {"explosion_resistance": 1200},
                 "minecraft:movable": {"movement_type": "immovable"},
                 "minecraft:loot": "loot_tables/blocks/machine_{}.json".format(profession),
@@ -209,7 +209,7 @@ def material_policy(profession):
                 "reason": "Manually paired machines: only the base owns loot; upper-only loss destroys a surviving base natively."},
         },
         "reason": "Preserve deliberate protected trader lifecycle: mining 8, resistance 1200, upper half cannot be mined independently.",
-        "overrides": {"minecraft:destructible_by_mining": {"seconds_to_destroy": 8},
+        "overrides": {"minecraft:destructible_by_mining": {"base_time_to_destroy": 8},
                       "minecraft:destructible_by_explosion": {"explosion_resistance": 1200}},
         "permutations": {"q.block_state('vm:half') == 1": {
             "reason": "Only the base owns loot; the upper half is not independently mineable.",

@@ -58,13 +58,10 @@ def build_entity(profession):
     # Small collision box, no physics (it hangs motionless inside the block), immovable by
     # attacks and pistons, immune to damage. Private type_family vm_trader (owner 2026-11-11): lets entity
     # queries filter in the engine; vanilla mobs target only named families.
+    # Not pushable = neither pushable_by_entity nor pushable_by_block (format 1.26.50+ rejects minecraft:pushable).
     components = {
         "minecraft:type_family": {"family": ["vm_trader"]},
         "minecraft:collision_box": {"width": 0.9, "height": 0.9},
-        "minecraft:pushable": {
-            "is_pushable": False,
-            "is_pushable_by_piston": False,
-        },
         "minecraft:knockback_resistance": {
             "value": 100,
             "max": 100,
@@ -72,7 +69,7 @@ def build_entity(profession):
         "minecraft:damage_sensor": {
             "triggers": {
                 "cause": "all",
-                "deals_damage": False,
+                "deals_damage": "no",
             }
         },
         "minecraft:persistent": {},
@@ -96,7 +93,7 @@ def build_entity(profession):
     }
 
     return {
-        "format_version": "1.13.0",
+        "format_version": "1.26.70",
         "minecraft:entity": {
             "description": description,
             "components": components,

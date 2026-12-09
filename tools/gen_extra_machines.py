@@ -189,7 +189,7 @@ def machine_recipe(machine, spec):
     }}
 
 
-SHULKER_CORE_ITEM = {"format_version": "1.21.120", "minecraft:item": {
+SHULKER_CORE_ITEM = {"format_version": "1.26.70", "minecraft:item": {
     "description": {"identifier": "vm:shulker_core", "menu_category": {"category": "items"}},
     "components": {
         "minecraft:display_name": {"value": "item.vm:shulker_core"},

@@ -6,7 +6,7 @@
       "reason": "Preserve deliberate protected trader lifecycle: mining 8, resistance 1200, upper half cannot be mined independently.",
       "overrides": {
         "minecraft:destructible_by_mining": {
-          "seconds_to_destroy": 8
+          "base_time_to_destroy": 8
         },
         "minecraft:destructible_by_explosion": {
           "explosion_resistance": 1200
@@ -56,7 +56,7 @@
       "reason": "Preserve deliberate protected trader lifecycle: mining 8, resistance 1200, upper half cannot be mined independently.",
       "overrides": {
         "minecraft:destructible_by_mining": {
-          "seconds_to_destroy": 8
+          "base_time_to_destroy": 8
         },
         "minecraft:destructible_by_explosion": {
           "explosion_resistance": 1200
@@ -106,7 +106,7 @@
       "reason": "Preserve deliberate protected trader lifecycle: mining 8, resistance 1200, upper half cannot be mined independently.",
       "overrides": {
         "minecraft:destructible_by_mining": {
-          "seconds_to_destroy": 8
+          "base_time_to_destroy": 8
         },
         "minecraft:destructible_by_explosion": {
           "explosion_resistance": 1200
@@ -156,7 +156,7 @@
       "reason": "Preserve deliberate protected trader lifecycle: mining 8, resistance 1200, upper half cannot be mined independently.",
       "overrides": {
         "minecraft:destructible_by_mining": {
-          "seconds_to_destroy": 8
+          "base_time_to_destroy": 8
         },
         "minecraft:destructible_by_explosion": {
           "explosion_resistance": 1200
@@ -206,7 +206,7 @@
       "reason": "Preserve deliberate protected trader lifecycle: mining 8, resistance 1200, upper half cannot be mined independently.",
       "overrides": {
         "minecraft:destructible_by_mining": {
-          "seconds_to_destroy": 8
+          "base_time_to_destroy": 8
         },
         "minecraft:destructible_by_explosion": {
           "explosion_resistance": 1200
@@ -256,7 +256,7 @@
       "reason": "Preserve deliberate protected trader lifecycle: mining 8, resistance 1200, upper half cannot be mined independently.",
       "overrides": {
         "minecraft:destructible_by_mining": {
-          "seconds_to_destroy": 8
+          "base_time_to_destroy": 8
         },
         "minecraft:destructible_by_explosion": {
           "explosion_resistance": 1200
@@ -306,7 +306,7 @@
       "reason": "Preserve deliberate protected trader lifecycle: mining 8, resistance 1200, upper half cannot be mined independently.",
       "overrides": {
         "minecraft:destructible_by_mining": {
-          "seconds_to_destroy": 8
+          "base_time_to_destroy": 8
         },
         "minecraft:destructible_by_explosion": {
           "explosion_resistance": 1200
@@ -356,7 +356,7 @@
       "reason": "Preserve deliberate protected trader lifecycle: mining 8, resistance 1200, upper half cannot be mined independently.",
       "overrides": {
         "minecraft:destructible_by_mining": {
-          "seconds_to_destroy": 8
+          "base_time_to_destroy": 8
         },
         "minecraft:destructible_by_explosion": {
           "explosion_resistance": 1200
@@ -406,7 +406,7 @@
       "reason": "Preserve deliberate protected trader lifecycle: mining 8, resistance 1200, upper half cannot be mined independently.",
       "overrides": {
         "minecraft:destructible_by_mining": {
-          "seconds_to_destroy": 8
+          "base_time_to_destroy": 8
         },
         "minecraft:destructible_by_explosion": {
           "explosion_resistance": 1200
@@ -456,7 +456,7 @@
       "reason": "Preserve deliberate protected trader lifecycle: mining 8, resistance 1200, upper half cannot be mined independently.",
       "overrides": {
         "minecraft:destructible_by_mining": {
-          "seconds_to_destroy": 8
+          "base_time_to_destroy": 8
         },
         "minecraft:destructible_by_explosion": {
           "explosion_resistance": 1200
@@ -506,7 +506,7 @@
       "reason": "Preserve deliberate protected trader lifecycle: mining 8, resistance 1200, upper half cannot be mined independently.",
       "overrides": {
         "minecraft:destructible_by_mining": {
-          "seconds_to_destroy": 8
+          "base_time_to_destroy": 8
         },
         "minecraft:destructible_by_explosion": {
           "explosion_resistance": 1200
@@ -556,7 +556,7 @@
       "reason": "Preserve deliberate protected trader lifecycle: mining 8, resistance 1200, upper half cannot be mined independently.",
       "overrides": {
         "minecraft:destructible_by_mining": {
-          "seconds_to_destroy": 8
+          "base_time_to_destroy": 8
         },
         "minecraft:destructible_by_explosion": {
           "explosion_resistance": 1200
@@ -606,7 +606,7 @@
       "reason": "Preserve deliberate protected trader lifecycle: mining 8, resistance 1200, upper half cannot be mined independently.",
       "overrides": {
         "minecraft:destructible_by_mining": {
-          "seconds_to_destroy": 8
+          "base_time_to_destroy": 8
         },
         "minecraft:destructible_by_explosion": {
           "explosion_resistance": 1200

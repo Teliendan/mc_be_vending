@@ -1,5 +1,5 @@
 {
-  "format_version": "1.26.50",
+  "format_version": "1.26.70",
   "minecraft:block": {
     "description": {
       "identifier": "vm:machine_loot_trial",
@@ -37,7 +37,7 @@
         ]
       },
       "minecraft:destructible_by_mining": {
-        "seconds_to_destroy": 8
+        "base_time_to_destroy": 8
       },
       "minecraft:destructible_by_explosion": {
         "explosion_resistance": 1200
