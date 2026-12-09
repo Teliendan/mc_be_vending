@@ -67,7 +67,9 @@ as a copy of the last banner offer (same tier, prices, XP, stock), next to the o
 
 ### How to update trades
 
-After a game update, run `tools\refresh_vanilla_ref.ps1`, then
+After a game update, run `tools\refresh_vanilla_ref.ps1` and `python -B tools/fetch_vanilla_data.py` (the
+enchantment list: the 1.26.70 editor script no longer embeds it, so `trade_sources.game_enchantments` reads
+`@minecraft/vanilla-data`), then
 `python mods\vending\tools\gen_trade_tables.py` (report only) and
 `... --write --report temp\vending-trade-diff.md` to regenerate. It reads each
 profession's newest vanilla trade file and the game's enchantment list, rebuilds
@@ -93,6 +95,9 @@ equal the generator output; `--suite generated` does the same for every generate
 - 2026-10-23: orphan traders are removed on load (minimal check, no scanning).
 - 2026-10-23: trades follow current vanilla via the regenerating generator, new enchantments included.
 - 2026-10-23: fixed catalogue; leather undyed; vanilla random enchanting (`enchant_with_levels`) kept as the one exception.
+- 2026-12-09: regenerated for 1.26.70 (commit `b550f3f`): the Wandering Trader machine sells Ice Crystal and Icicle;
+  Frostbite counts as absent on Peaceful, so the Overworld Loot Machine sells Ice Balls (class common_mob, stage
+  overworld, by the existing rules).
 - 2026-11-23: Cartographer sells all 16 banner colours, including Light Gray, which no vanilla village type sells; kept on regeneration (`OWNER_COLOUR_SETS`, test `test_cartographer_sells_all_16_banner_colours`).
 
 ## Known limits
