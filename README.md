@@ -34,7 +34,7 @@ Requirements: needs Minecraft Bedrock 1.26.70 or newer (tested on 1.26.70). No e
 - A machine needs empty air above it. Unlike a door, it cannot be placed where the upper block holds grass or a snow layer.
 - Leather armour is sold undyed.
 - If you crouch and click the upper block at once, the click may need repeating.
-- Machines with many offers open their trade screen slowly: the Wandering Trader Machine freezes for about two seconds on a PC. I have reported it to Mojang.
+- Machines with many offers open their trade screen slowly: the Wandering Trader Machine freezes for about two seconds on a PC. The slowdown is in the game's trade screen itself.
 
 ## Feedback
 
