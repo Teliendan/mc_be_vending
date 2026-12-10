@@ -46,6 +46,7 @@ Made by [Teliendan](https://teliendan.com/?utm_source=github&utm_medium=referral
 - Code written with AI coding agents, directed and tested by Teliendan.
 - The machine textures are drawn by scripts written for this mod. The goods in each display window are Minecraft's own item sprites.
 - Trades are generated from Minecraft's own villager and wandering trader trade data.
+- **Translations** into Czech, German, French, Spanish, Portuguese and Polish are made with AI and are not word for word. Anything Minecraft already names keeps the game's own word in your language, and new names follow vanilla patterns: Fletcher Machine becomes *Automat výrobce šípů* in Czech, after the game's own *Výrobce šípů* (Fletcher). The rest is written to read naturally. Corrections from native speakers are welcome through the [report form](https://teliendan.com/contact/?project=vending&type=translation&utm_source=github&utm_medium=referral&utm_campaign=profile&utm_content=readme#report).
 
 ## Disclaimer
 
