@@ -10,7 +10,7 @@
       },
       {
         "path": "docs/VANILLA_PARITY.md",
-        "sha256": "8bc218f7e74d3423e5f8428e15eb1deec01a9f1c8af5a0e30be1f911afd79699"
+        "sha256": "63ae9f65909d21caf7f2e99a10d747e93dce2a8381c7fe65bd0f7b6e5af28064"
       },
       {
         "path": "vending_villagers_bp/blocks/machine_leather_worker.json",
@@ -33,7 +33,7 @@
       },
       {
         "path": "docs/VANILLA_PARITY.md",
-        "sha256": "8bc218f7e74d3423e5f8428e15eb1deec01a9f1c8af5a0e30be1f911afd79699"
+        "sha256": "63ae9f65909d21caf7f2e99a10d747e93dce2a8381c7fe65bd0f7b6e5af28064"
       },
       {
         "path": "vending_wandering_bp/blocks/machine_wandering_trader.json",
@@ -48,11 +48,11 @@
   {
     "featureId": "vm:machine_wandering_trader",
     "id": "vm:machine_wandering_trader/slow-trade-screen",
-    "text": "Opening the Wandering Trader Machine's trade screen freezes the game for about two seconds on a PC, because it lists over a hundred offers. It happens on every opening, and the game does not allow a shorter list here. Villager machines with many offers freeze less, mostly on the first opening.",
+    "text": "Opening the Wandering Trader Machine's trade screen freezes the game for about two seconds on a PC, because it lists over a hundred offers. The first opening is the slowest. Villager machines with many offers freeze less, mostly on the first opening.",
     "evidence": [
       {
         "path": "docs/VANILLA_PARITY.md",
-        "sha256": "8bc218f7e74d3423e5f8428e15eb1deec01a9f1c8af5a0e30be1f911afd79699"
+        "sha256": "63ae9f65909d21caf7f2e99a10d747e93dce2a8381c7fe65bd0f7b6e5af28064"
       },
       {
         "path": "vending_wandering_bp/entities/trader_wandering_trader.json",

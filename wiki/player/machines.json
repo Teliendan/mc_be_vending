@@ -11,7 +11,7 @@
       },
       {
         "path": "docs/VANILLA_PARITY.md",
-        "sha256": "8bc218f7e74d3423e5f8428e15eb1deec01a9f1c8af5a0e30be1f911afd79699"
+        "sha256": "63ae9f65909d21caf7f2e99a10d747e93dce2a8381c7fe65bd0f7b6e5af28064"
       },
       {
         "path": "vending_villagers_bp/blocks/machine_armorer.json",
@@ -35,7 +35,7 @@
       },
       {
         "path": "docs/VANILLA_PARITY.md",
-        "sha256": "8bc218f7e74d3423e5f8428e15eb1deec01a9f1c8af5a0e30be1f911afd79699"
+        "sha256": "63ae9f65909d21caf7f2e99a10d747e93dce2a8381c7fe65bd0f7b6e5af28064"
       },
       {
         "path": "vending_villagers_bp/blocks/machine_butcher.json",
@@ -59,7 +59,7 @@
       },
       {
         "path": "docs/VANILLA_PARITY.md",
-        "sha256": "8bc218f7e74d3423e5f8428e15eb1deec01a9f1c8af5a0e30be1f911afd79699"
+        "sha256": "63ae9f65909d21caf7f2e99a10d747e93dce2a8381c7fe65bd0f7b6e5af28064"
       },
       {
         "path": "vending_villagers_bp/blocks/machine_cartographer.json",
@@ -83,7 +83,7 @@
       },
       {
         "path": "docs/VANILLA_PARITY.md",
-        "sha256": "8bc218f7e74d3423e5f8428e15eb1deec01a9f1c8af5a0e30be1f911afd79699"
+        "sha256": "63ae9f65909d21caf7f2e99a10d747e93dce2a8381c7fe65bd0f7b6e5af28064"
       },
       {
         "path": "vending_villagers_bp/blocks/machine_cleric.json",
@@ -107,7 +107,7 @@
       },
       {
         "path": "docs/VANILLA_PARITY.md",
-        "sha256": "8bc218f7e74d3423e5f8428e15eb1deec01a9f1c8af5a0e30be1f911afd79699"
+        "sha256": "63ae9f65909d21caf7f2e99a10d747e93dce2a8381c7fe65bd0f7b6e5af28064"
       },
       {
         "path": "vending_villagers_bp/blocks/machine_farmer.json",
@@ -131,7 +131,7 @@
       },
       {
         "path": "docs/VANILLA_PARITY.md",
-        "sha256": "8bc218f7e74d3423e5f8428e15eb1deec01a9f1c8af5a0e30be1f911afd79699"
+        "sha256": "63ae9f65909d21caf7f2e99a10d747e93dce2a8381c7fe65bd0f7b6e5af28064"
       },
       {
         "path": "vending_villagers_bp/blocks/machine_fisherman.json",
@@ -155,7 +155,7 @@
       },
       {
         "path": "docs/VANILLA_PARITY.md",
-        "sha256": "8bc218f7e74d3423e5f8428e15eb1deec01a9f1c8af5a0e30be1f911afd79699"
+        "sha256": "63ae9f65909d21caf7f2e99a10d747e93dce2a8381c7fe65bd0f7b6e5af28064"
       },
       {
         "path": "vending_villagers_bp/blocks/machine_fletcher.json",
@@ -179,7 +179,7 @@
       },
       {
         "path": "docs/VANILLA_PARITY.md",
-        "sha256": "8bc218f7e74d3423e5f8428e15eb1deec01a9f1c8af5a0e30be1f911afd79699"
+        "sha256": "63ae9f65909d21caf7f2e99a10d747e93dce2a8381c7fe65bd0f7b6e5af28064"
       },
       {
         "path": "vending_villagers_bp/blocks/machine_leather_worker.json",
@@ -203,7 +203,7 @@
       },
       {
         "path": "docs/VANILLA_PARITY.md",
-        "sha256": "8bc218f7e74d3423e5f8428e15eb1deec01a9f1c8af5a0e30be1f911afd79699"
+        "sha256": "63ae9f65909d21caf7f2e99a10d747e93dce2a8381c7fe65bd0f7b6e5af28064"
       },
       {
         "path": "vending_villagers_bp/blocks/machine_librarian.json",
@@ -227,7 +227,7 @@
       },
       {
         "path": "docs/VANILLA_PARITY.md",
-        "sha256": "8bc218f7e74d3423e5f8428e15eb1deec01a9f1c8af5a0e30be1f911afd79699"
+        "sha256": "63ae9f65909d21caf7f2e99a10d747e93dce2a8381c7fe65bd0f7b6e5af28064"
       },
       {
         "path": "vending_villagers_bp/blocks/machine_shepherd.json",
@@ -251,7 +251,7 @@
       },
       {
         "path": "docs/VANILLA_PARITY.md",
-        "sha256": "8bc218f7e74d3423e5f8428e15eb1deec01a9f1c8af5a0e30be1f911afd79699"
+        "sha256": "63ae9f65909d21caf7f2e99a10d747e93dce2a8381c7fe65bd0f7b6e5af28064"
       },
       {
         "path": "vending_villagers_bp/blocks/machine_stone_mason.json",
@@ -275,7 +275,7 @@
       },
       {
         "path": "docs/VANILLA_PARITY.md",
-        "sha256": "8bc218f7e74d3423e5f8428e15eb1deec01a9f1c8af5a0e30be1f911afd79699"
+        "sha256": "63ae9f65909d21caf7f2e99a10d747e93dce2a8381c7fe65bd0f7b6e5af28064"
       },
       {
         "path": "vending_villagers_bp/blocks/machine_tool_smith.json",
@@ -299,7 +299,7 @@
       },
       {
         "path": "docs/VANILLA_PARITY.md",
-        "sha256": "8bc218f7e74d3423e5f8428e15eb1deec01a9f1c8af5a0e30be1f911afd79699"
+        "sha256": "63ae9f65909d21caf7f2e99a10d747e93dce2a8381c7fe65bd0f7b6e5af28064"
       },
       {
         "path": "vending_villagers_bp/blocks/machine_weapon_smith.json",
@@ -323,7 +323,7 @@
       },
       {
         "path": "docs/VANILLA_PARITY.md",
-        "sha256": "8bc218f7e74d3423e5f8428e15eb1deec01a9f1c8af5a0e30be1f911afd79699"
+        "sha256": "63ae9f65909d21caf7f2e99a10d747e93dce2a8381c7fe65bd0f7b6e5af28064"
       },
       {
         "path": "vending_wandering_bp/blocks/machine_wandering_trader.json",
@@ -347,7 +347,7 @@
       },
       {
         "path": "docs/VANILLA_PARITY.md",
-        "sha256": "8bc218f7e74d3423e5f8428e15eb1deec01a9f1c8af5a0e30be1f911afd79699"
+        "sha256": "63ae9f65909d21caf7f2e99a10d747e93dce2a8381c7fe65bd0f7b6e5af28064"
       },
       {
         "path": "vending_shulker_bp/blocks/machine_shulker.json",
