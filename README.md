@@ -17,7 +17,7 @@ Craftable machines that trade like villagers and the wandering trader, or sell s
 - **Building around it:** a machine is two blocks tall. Crouch and aim at the upper block to place blocks or attach torches to it; stand up to trade. In Survival, any tool or your hand breaks it and gives the machine back.
 - **Pick your packs:** Core plus one small pack per machine family (Villagers, Wandering Trader, Shulker, Loot). Turn on only the ones you want.
 - **Vibrant Visuals:** with Vibrant Visuals on, the machines have shiny steel, gold trim and glass, and their small emerald lights glow.
-- **Languages:** English, Czech, German, French, Polish, Spanish (Spain and Mexico) and Portuguese (Portugal and Brazil). The translations are AI drafts; corrections are welcome.
+- **Languages:** English, Czech, German, French, Polish, Spanish (Spain and Mexico) and Portuguese (Portugal and Brazil). It follows your game's language.
 
 ## Install
 
@@ -47,6 +47,7 @@ Made by [Teliendan](https://teliendan.com/?utm_source=github&utm_medium=referral
 - Code written with AI coding agents, directed and tested by Teliendan.
 - The machine textures are drawn by scripts written for this mod. The goods in each display window are Minecraft's own item sprites.
 - Trades are generated from Minecraft's own villager and wandering trader trade data.
+- **Translations** into Czech, German, French, Polish, Spanish and Portuguese are made with AI and are not word for word. Anything Minecraft already names keeps the game's own word in your language, and new names follow vanilla patterns: the Fletcher Machine is *Automat výrobce šípů* in Czech, after the villager's own job name, *výrobce šípů*. The rest is written to read naturally. Corrections from native speakers are welcome through the [report form](https://teliendan.com/contact/?project=vending&type=translation&utm_source=github&utm_medium=referral&utm_campaign=profile&utm_content=readme#report).
 
 ## Disclaimer
 
