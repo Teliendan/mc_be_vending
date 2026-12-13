@@ -2,6 +2,17 @@
 
 Player-facing changes of each published release, newest first.
 
+## 0.9.2 (2026-12-14)
+
+### New
+
+- **Overworld Loot Machine**: Now sells Ice Balls, the Frostbite drop added in Minecraft 1.26.70.
+
+### Changed
+
+- **Wandering Trader Machine**: Now also sells Ice Crystals and Icicles, like the Wandering Trader in Minecraft 1.26.70.
+- Now needs Minecraft Bedrock 1.26.70 or newer.
+
 ## 0.9.1 (2026-12-06)
 
 ### Changed
