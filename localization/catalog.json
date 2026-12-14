@@ -71,9 +71,9 @@
           }
         },
         "pack.description": {
-          "source": "Vending Machines core: shared scripts and Upgrade Kit. Add feature packs for the machines you want.",
+          "source": "Updates & wiki: teliendan.com · Vending Machines core: shared scripts and Upgrade Kit. Add feature packs for the machines you want.",
           "context": {
-            "meaning": "Pack title or description for vending_bp. BP means behavior pack; RP means resource pack. Keep mod brands unchanged.",
+            "meaning": "Pack title or description for vending_bp. BP means behavior pack; RP means resource pack. Keep mod brands unchanged. Starts with where to find updates and the wiki: keep the domain teliendan.com exactly as written, translate only the words before it.",
             "location": "vending_bp: pack selection screen",
             "trigger": "Shown when the player views or uses this content.",
             "tone": "Clear Minecraft UI",
@@ -83,43 +83,43 @@
           "placeholders": [],
           "translations": {
             "cs_CZ": {
-              "text": "Základní balíček Vending Machines: společné skripty a vylepšovací sada. Automaty, které chcete, přidáte dalšími balíčky.",
-              "based_on": "612d9884e0cff27d852affcecce341aff7c06f2d265a4b7f9f4f8031ac8d1723",
+              "text": "Aktualizace a wiki: teliendan.com · Základní balíček Vending Machines: společné skripty a vylepšovací sada. Automaty, které chcete, přidáte dalšími balíčky.",
+              "based_on": "e06fea4bb24145a5dfb4e2a6a3dbd832d63ca5f6803b5aa3be61593c1eb3fb30",
               "status": "ai-draft"
             },
             "es_ES": {
-              "text": "Núcleo de Vending Machines: scripts comunes y kit de mejora. Añade los packs de las máquinas que quieras.",
-              "based_on": "612d9884e0cff27d852affcecce341aff7c06f2d265a4b7f9f4f8031ac8d1723",
+              "text": "Actualizaciones y wiki: teliendan.com · Núcleo de Vending Machines: scripts comunes y kit de mejora. Añade los packs de las máquinas que quieras.",
+              "based_on": "e06fea4bb24145a5dfb4e2a6a3dbd832d63ca5f6803b5aa3be61593c1eb3fb30",
               "status": "ai-draft"
             },
             "es_MX": {
-              "text": "Núcleo de Vending Machines: scripts compartidos y el kit de mejora. Agrega los packs de las máquinas que quieras.",
-              "based_on": "612d9884e0cff27d852affcecce341aff7c06f2d265a4b7f9f4f8031ac8d1723",
+              "text": "Actualizaciones y wiki: teliendan.com · Núcleo de Vending Machines: scripts compartidos y el kit de mejora. Agrega los packs de las máquinas que quieras.",
+              "based_on": "e06fea4bb24145a5dfb4e2a6a3dbd832d63ca5f6803b5aa3be61593c1eb3fb30",
               "status": "ai-draft"
             },
             "pt_PT": {
-              "text": "Base de Vending Machines: scripts partilhados e Kit de Melhoria. Adiciona os packs das máquinas que quiseres.",
-              "based_on": "612d9884e0cff27d852affcecce341aff7c06f2d265a4b7f9f4f8031ac8d1723",
+              "text": "Atualizações e wiki: teliendan.com · Base de Vending Machines: scripts partilhados e Kit de Melhoria. Adiciona os packs das máquinas que quiseres.",
+              "based_on": "e06fea4bb24145a5dfb4e2a6a3dbd832d63ca5f6803b5aa3be61593c1eb3fb30",
               "status": "ai-draft"
             },
             "pt_BR": {
-              "text": "Base de Vending Machines: scripts compartilhados e o Kit de Melhoria. Adicione os pacotes das máquinas que você quiser.",
-              "based_on": "612d9884e0cff27d852affcecce341aff7c06f2d265a4b7f9f4f8031ac8d1723",
+              "text": "Atualizações e wiki: teliendan.com · Base de Vending Machines: scripts compartilhados e o Kit de Melhoria. Adicione os pacotes das máquinas que você quiser.",
+              "based_on": "e06fea4bb24145a5dfb4e2a6a3dbd832d63ca5f6803b5aa3be61593c1eb3fb30",
               "status": "ai-draft"
             },
             "de_DE": {
-              "text": "Vending Machines – Basis: gemeinsame Skripte und Aufrüstungsset. Aktiviere zusätzlich die Pakete der Automaten, die du nutzen willst.",
-              "based_on": "612d9884e0cff27d852affcecce341aff7c06f2d265a4b7f9f4f8031ac8d1723",
+              "text": "Updates und Wiki: teliendan.com · Vending Machines – Basis: gemeinsame Skripte und Aufrüstungsset. Aktiviere zusätzlich die Pakete der Automaten, die du nutzen willst.",
+              "based_on": "e06fea4bb24145a5dfb4e2a6a3dbd832d63ca5f6803b5aa3be61593c1eb3fb30",
               "status": "ai-draft"
             },
             "fr_FR": {
-              "text": "Base de Vending Machines : scripts communs et kit d’amélioration. Ajoutez les packs des distributeurs qui vous intéressent.",
-              "based_on": "612d9884e0cff27d852affcecce341aff7c06f2d265a4b7f9f4f8031ac8d1723",
+              "text": "Mises à jour et wiki : teliendan.com · Base de Vending Machines : scripts communs et kit d’amélioration. Ajoutez les packs des distributeurs qui vous intéressent.",
+              "based_on": "e06fea4bb24145a5dfb4e2a6a3dbd832d63ca5f6803b5aa3be61593c1eb3fb30",
               "status": "ai-draft"
             },
             "pl_PL": {
-              "text": "Podstawa Vending Machines: wspólne skrypty i zestaw ulepszeń. Dodaj paczki z automatami, których potrzebujesz.",
-              "based_on": "612d9884e0cff27d852affcecce341aff7c06f2d265a4b7f9f4f8031ac8d1723",
+              "text": "Aktualizacje i wiki: teliendan.com · Podstawa Vending Machines: wspólne skrypty i zestaw ulepszeń. Dodaj paczki z automatami, których potrzebujesz.",
+              "based_on": "e06fea4bb24145a5dfb4e2a6a3dbd832d63ca5f6803b5aa3be61593c1eb3fb30",
               "status": "ai-draft"
             }
           }
@@ -184,9 +184,9 @@
           }
         },
         "pack.description": {
-          "source": "Four Loot Machines (Overworld, Nether, Trial, End) selling the mob loot a Peaceful world cannot produce. Requires Vending Machines core.",
+          "source": "Updates & wiki: teliendan.com · Four Loot Machines (Overworld, Nether, Trial, End) selling the mob loot a Peaceful world cannot produce. Requires Vending Machines core.",
           "context": {
-            "meaning": "Pack title or description for vending_loot_bp. BP means behavior pack; RP means resource pack. Keep mod brands unchanged.",
+            "meaning": "Pack title or description for vending_loot_bp. BP means behavior pack; RP means resource pack. Keep mod brands unchanged. Starts with where to find updates and the wiki: keep the domain teliendan.com exactly as written, translate only the words before it.",
             "location": "vending_loot_bp: pack selection screen",
             "trigger": "Shown when the player views or uses this content.",
             "tone": "Clear Minecraft UI",
@@ -196,43 +196,43 @@
           "placeholders": [],
           "translations": {
             "cs_CZ": {
-              "text": "Čtyři automaty na kořist (běžný svět, Nether, zkušební komory, End) prodávají kořist ze stvoření, kterou při mírumilovné obtížnosti nezískáte. Vyžaduje základní balíček Vending Machines.",
-              "based_on": "5a789dbaee3d1fa41c782751cd03c765232d2534198e1c5891957b3e6560dacf",
+              "text": "Aktualizace a wiki: teliendan.com · Čtyři automaty na kořist (běžný svět, Nether, zkušební komory, End) prodávají kořist ze stvoření, kterou při mírumilovné obtížnosti nezískáte. Vyžaduje základní balíček Vending Machines.",
+              "based_on": "f5ddb19ec188ac505c6bd0a89f9e1237cabf6916a6d66115e5e7749904b6291b",
               "status": "ai-draft"
             },
             "es_ES": {
-              "text": "Cuatro máquinas de botín (mundo superior, Inframundo, cámaras de prueba y End) que venden el botín de criaturas que no se consigue en dificultad Pacífico. Requiere el núcleo de Vending Machines.",
-              "based_on": "5a789dbaee3d1fa41c782751cd03c765232d2534198e1c5891957b3e6560dacf",
+              "text": "Actualizaciones y wiki: teliendan.com · Cuatro máquinas de botín (mundo superior, Inframundo, cámaras de prueba y End) que venden el botín de criaturas que no se consigue en dificultad Pacífico. Requiere el núcleo de Vending Machines.",
+              "based_on": "f5ddb19ec188ac505c6bd0a89f9e1237cabf6916a6d66115e5e7749904b6291b",
               "status": "ai-draft"
             },
             "es_MX": {
-              "text": "Cuatro máquinas de botín (Mundo principal, Nether, cámara de desafíos, End) que venden el botín de criaturas que no se consigue en dificultad pacífica. Requiere el núcleo de Vending Machines.",
-              "based_on": "5a789dbaee3d1fa41c782751cd03c765232d2534198e1c5891957b3e6560dacf",
+              "text": "Actualizaciones y wiki: teliendan.com · Cuatro máquinas de botín (Mundo principal, Nether, cámara de desafíos, End) que venden el botín de criaturas que no se consigue en dificultad pacífica. Requiere el núcleo de Vending Machines.",
+              "based_on": "f5ddb19ec188ac505c6bd0a89f9e1237cabf6916a6d66115e5e7749904b6291b",
               "status": "ai-draft"
             },
             "pt_PT": {
-              "text": "Quatro Máquinas de Saques (Superfície, Nether, Câmaras da Provação, End) que vendem os saques de criaturas impossíveis de obter na dificuldade Pacífico. Requer a base de Vending Machines.",
-              "based_on": "5a789dbaee3d1fa41c782751cd03c765232d2534198e1c5891957b3e6560dacf",
+              "text": "Atualizações e wiki: teliendan.com · Quatro Máquinas de Saques (Superfície, Nether, Câmaras da Provação, End) que vendem os saques de criaturas impossíveis de obter na dificuldade Pacífico. Requer a base de Vending Machines.",
+              "based_on": "f5ddb19ec188ac505c6bd0a89f9e1237cabf6916a6d66115e5e7749904b6291b",
               "status": "ai-draft"
             },
             "pt_BR": {
-              "text": "Quatro Máquinas de Saque (Mundo Superior, Nether, Desafio, End) que vendem o saque de criaturas impossível de obter na dificuldade Pacífico. Requer a base de Vending Machines.",
-              "based_on": "5a789dbaee3d1fa41c782751cd03c765232d2534198e1c5891957b3e6560dacf",
+              "text": "Atualizações e wiki: teliendan.com · Quatro Máquinas de Saque (Mundo Superior, Nether, Desafio, End) que vendem o saque de criaturas impossível de obter na dificuldade Pacífico. Requer a base de Vending Machines.",
+              "based_on": "f5ddb19ec188ac505c6bd0a89f9e1237cabf6916a6d66115e5e7749904b6291b",
               "status": "ai-draft"
             },
             "de_DE": {
-              "text": "Vier Beuteautomaten (Oberwelt, Nether, Prüfungskammern, Ende) verkaufen Kreaturenbeute, die eine Welt auf „Friedlich“ nicht liefert. Benötigt Vending Machines – Basis.",
-              "based_on": "5a789dbaee3d1fa41c782751cd03c765232d2534198e1c5891957b3e6560dacf",
+              "text": "Updates und Wiki: teliendan.com · Vier Beuteautomaten (Oberwelt, Nether, Prüfungskammern, Ende) verkaufen Kreaturenbeute, die eine Welt auf „Friedlich“ nicht liefert. Benötigt Vending Machines – Basis.",
+              "based_on": "f5ddb19ec188ac505c6bd0a89f9e1237cabf6916a6d66115e5e7749904b6291b",
               "status": "ai-draft"
             },
             "fr_FR": {
-              "text": "Quatre distributeurs de butin (Surface, Nether, salles d'épreuve, End) qui vendent le butin de créatures impossible à obtenir en difficulté Paisible. Nécessite Vending Machines — Base.",
-              "based_on": "5a789dbaee3d1fa41c782751cd03c765232d2534198e1c5891957b3e6560dacf",
+              "text": "Mises à jour et wiki : teliendan.com · Quatre distributeurs de butin (Surface, Nether, salles d'épreuve, End) qui vendent le butin de créatures impossible à obtenir en difficulté Paisible. Nécessite Vending Machines — Base.",
+              "based_on": "f5ddb19ec188ac505c6bd0a89f9e1237cabf6916a6d66115e5e7749904b6291b",
               "status": "ai-draft"
             },
             "pl_PL": {
-              "text": "Cztery automaty z łupami (Nadziemie, Nether, komnaty prób, Kres) sprzedają łupy z mobów, których nie zdobędziesz na pokojowym poziomie trudności. Wymaga paczki Vending Machines — Podstawa.",
-              "based_on": "5a789dbaee3d1fa41c782751cd03c765232d2534198e1c5891957b3e6560dacf",
+              "text": "Aktualizacje i wiki: teliendan.com · Cztery automaty z łupami (Nadziemie, Nether, komnaty prób, Kres) sprzedają łupy z mobów, których nie zdobędziesz na pokojowym poziomie trudności. Wymaga paczki Vending Machines — Podstawa.",
+              "based_on": "f5ddb19ec188ac505c6bd0a89f9e1237cabf6916a6d66115e5e7749904b6291b",
               "status": "ai-draft"
             }
           }
@@ -2139,9 +2139,9 @@
           }
         },
         "pack.description": {
-          "source": "Vending Machines resource pack: textures, models and text for every machine.",
+          "source": "Updates & wiki: teliendan.com · Vending Machines resource pack: textures, models and text for every machine.",
           "context": {
-            "meaning": "Pack title or description for vending_rp. BP means behavior pack; RP means resource pack. Keep mod brands unchanged.",
+            "meaning": "Pack title or description for vending_rp. BP means behavior pack; RP means resource pack. Keep mod brands unchanged. Starts with where to find updates and the wiki: keep the domain teliendan.com exactly as written, translate only the words before it.",
             "location": "vending_rp: pack selection screen",
             "trigger": "Shown when the player views or uses this content.",
             "tone": "Clear Minecraft UI",
@@ -2151,43 +2151,43 @@
           "placeholders": [],
           "translations": {
             "cs_CZ": {
-              "text": "Balíček zdrojů Vending Machines: textury, modely a texty všech automatů.",
-              "based_on": "d7db653f7106f4220a0fdf0e53740832da4fd30ec075502afd86d48c9cec3664",
+              "text": "Aktualizace a wiki: teliendan.com · Balíček zdrojů Vending Machines: textury, modely a texty všech automatů.",
+              "based_on": "2c49675de5f920994ff14b75163c85b053a54d11096e13e7ba564f0aab152bf2",
               "status": "ai-draft"
             },
             "es_ES": {
-              "text": "Paquete de recursos de Vending Machines: texturas, modelos y textos de todas las máquinas.",
-              "based_on": "d7db653f7106f4220a0fdf0e53740832da4fd30ec075502afd86d48c9cec3664",
+              "text": "Actualizaciones y wiki: teliendan.com · Paquete de recursos de Vending Machines: texturas, modelos y textos de todas las máquinas.",
+              "based_on": "2c49675de5f920994ff14b75163c85b053a54d11096e13e7ba564f0aab152bf2",
               "status": "ai-draft"
             },
             "es_MX": {
-              "text": "Pack de recursos de Vending Machines: texturas, modelos y textos de todas las máquinas.",
-              "based_on": "d7db653f7106f4220a0fdf0e53740832da4fd30ec075502afd86d48c9cec3664",
+              "text": "Actualizaciones y wiki: teliendan.com · Pack de recursos de Vending Machines: texturas, modelos y textos de todas las máquinas.",
+              "based_on": "2c49675de5f920994ff14b75163c85b053a54d11096e13e7ba564f0aab152bf2",
               "status": "ai-draft"
             },
             "pt_PT": {
-              "text": "Pack de recursos de Vending Machines: texturas, modelos e textos de todas as máquinas.",
-              "based_on": "d7db653f7106f4220a0fdf0e53740832da4fd30ec075502afd86d48c9cec3664",
+              "text": "Atualizações e wiki: teliendan.com · Pack de recursos de Vending Machines: texturas, modelos e textos de todas as máquinas.",
+              "based_on": "2c49675de5f920994ff14b75163c85b053a54d11096e13e7ba564f0aab152bf2",
               "status": "ai-draft"
             },
             "pt_BR": {
-              "text": "Pacote de recursos de Vending Machines: texturas, modelos e textos de todas as máquinas.",
-              "based_on": "d7db653f7106f4220a0fdf0e53740832da4fd30ec075502afd86d48c9cec3664",
+              "text": "Atualizações e wiki: teliendan.com · Pacote de recursos de Vending Machines: texturas, modelos e textos de todas as máquinas.",
+              "based_on": "2c49675de5f920994ff14b75163c85b053a54d11096e13e7ba564f0aab152bf2",
               "status": "ai-draft"
             },
             "de_DE": {
-              "text": "Ressourcenpaket für Vending Machines: Texturen, Modelle und Texte aller Automaten.",
-              "based_on": "d7db653f7106f4220a0fdf0e53740832da4fd30ec075502afd86d48c9cec3664",
+              "text": "Updates und Wiki: teliendan.com · Ressourcenpaket für Vending Machines: Texturen, Modelle und Texte aller Automaten.",
+              "based_on": "2c49675de5f920994ff14b75163c85b053a54d11096e13e7ba564f0aab152bf2",
               "status": "ai-draft"
             },
             "fr_FR": {
-              "text": "Pack de ressources de Vending Machines : textures, modèles et textes de tous les distributeurs.",
-              "based_on": "d7db653f7106f4220a0fdf0e53740832da4fd30ec075502afd86d48c9cec3664",
+              "text": "Mises à jour et wiki : teliendan.com · Pack de ressources de Vending Machines : textures, modèles et textes de tous les distributeurs.",
+              "based_on": "2c49675de5f920994ff14b75163c85b053a54d11096e13e7ba564f0aab152bf2",
               "status": "ai-draft"
             },
             "pl_PL": {
-              "text": "Paczka zasobów Vending Machines: tekstury, modele i teksty wszystkich automatów.",
-              "based_on": "d7db653f7106f4220a0fdf0e53740832da4fd30ec075502afd86d48c9cec3664",
+              "text": "Aktualizacje i wiki: teliendan.com · Paczka zasobów Vending Machines: tekstury, modele i teksty wszystkich automatów.",
+              "based_on": "2c49675de5f920994ff14b75163c85b053a54d11096e13e7ba564f0aab152bf2",
               "status": "ai-draft"
             }
           }
@@ -2684,9 +2684,9 @@
           }
         },
         "pack.description": {
-          "source": "Shulker machine selling shells and boxes. Requires Vending Machines core.",
+          "source": "Updates & wiki: teliendan.com · Shulker machine selling shells and boxes. Requires Vending Machines core.",
           "context": {
-            "meaning": "Pack title or description for vending_shulker_bp. BP means behavior pack; RP means resource pack. Keep mod brands unchanged.",
+            "meaning": "Pack title or description for vending_shulker_bp. BP means behavior pack; RP means resource pack. Keep mod brands unchanged. Starts with where to find updates and the wiki: keep the domain teliendan.com exactly as written, translate only the words before it.",
             "location": "vending_shulker_bp: pack selection screen",
             "trigger": "Shown when the player views or uses this content.",
             "tone": "Clear Minecraft UI",
@@ -2696,43 +2696,43 @@
           "placeholders": [],
           "translations": {
             "cs_CZ": {
-              "text": "Automat, který prodává krunýře krabicovců a krabice z krabicovce. Vyžaduje základní balíček Vending Machines.",
-              "based_on": "15c67d524bc6ee21e4e39c2d94713931ba8773bcd60c648b5a29616a629a05df",
+              "text": "Aktualizace a wiki: teliendan.com · Automat, který prodává krunýře krabicovců a krabice z krabicovce. Vyžaduje základní balíček Vending Machines.",
+              "based_on": "03363fac68a1be8872b74bf793f1094a40ece3751bc43b4dc242a0a608023c46",
               "status": "ai-draft"
             },
             "es_ES": {
-              "text": "Máquina de Shulker que vende caparazones y cajas de Shulker. Requiere el núcleo de Vending Machines.",
-              "based_on": "15c67d524bc6ee21e4e39c2d94713931ba8773bcd60c648b5a29616a629a05df",
+              "text": "Actualizaciones y wiki: teliendan.com · Máquina de Shulker que vende caparazones y cajas de Shulker. Requiere el núcleo de Vending Machines.",
+              "based_on": "03363fac68a1be8872b74bf793f1094a40ece3751bc43b4dc242a0a608023c46",
               "status": "ai-draft"
             },
             "es_MX": {
-              "text": "Máquina de Shulker que vende corazas y cajas de Shulker. Requiere el núcleo de Vending Machines.",
-              "based_on": "15c67d524bc6ee21e4e39c2d94713931ba8773bcd60c648b5a29616a629a05df",
+              "text": "Actualizaciones y wiki: teliendan.com · Máquina de Shulker que vende corazas y cajas de Shulker. Requiere el núcleo de Vending Machines.",
+              "based_on": "03363fac68a1be8872b74bf793f1094a40ece3751bc43b4dc242a0a608023c46",
               "status": "ai-draft"
             },
             "pt_PT": {
-              "text": "Máquina de Shulker que vende Carapaças de Shulker e Caixas de Shulker. Requer a base de Vending Machines.",
-              "based_on": "15c67d524bc6ee21e4e39c2d94713931ba8773bcd60c648b5a29616a629a05df",
+              "text": "Atualizações e wiki: teliendan.com · Máquina de Shulker que vende Carapaças de Shulker e Caixas de Shulker. Requer a base de Vending Machines.",
+              "based_on": "03363fac68a1be8872b74bf793f1094a40ece3751bc43b4dc242a0a608023c46",
               "status": "ai-draft"
             },
             "pt_BR": {
-              "text": "Máquina de Shulker que vende Cascos e Caixas de Shulker. Requer a base de Vending Machines.",
-              "based_on": "15c67d524bc6ee21e4e39c2d94713931ba8773bcd60c648b5a29616a629a05df",
+              "text": "Atualizações e wiki: teliendan.com · Máquina de Shulker que vende Cascos e Caixas de Shulker. Requer a base de Vending Machines.",
+              "based_on": "03363fac68a1be8872b74bf793f1094a40ece3751bc43b4dc242a0a608023c46",
               "status": "ai-draft"
             },
             "de_DE": {
-              "text": "Shulker-Automat, der Shulkerhüllen und Shulker-Kisten verkauft. Benötigt Vending Machines – Basis.",
-              "based_on": "15c67d524bc6ee21e4e39c2d94713931ba8773bcd60c648b5a29616a629a05df",
+              "text": "Updates und Wiki: teliendan.com · Shulker-Automat, der Shulkerhüllen und Shulker-Kisten verkauft. Benötigt Vending Machines – Basis.",
+              "based_on": "03363fac68a1be8872b74bf793f1094a40ece3751bc43b4dc242a0a608023c46",
               "status": "ai-draft"
             },
             "fr_FR": {
-              "text": "Distributeur de shulker qui vend des carapaces et des boîtes de shulker. Nécessite Vending Machines — Base.",
-              "based_on": "15c67d524bc6ee21e4e39c2d94713931ba8773bcd60c648b5a29616a629a05df",
+              "text": "Mises à jour et wiki : teliendan.com · Distributeur de shulker qui vend des carapaces et des boîtes de shulker. Nécessite Vending Machines — Base.",
+              "based_on": "03363fac68a1be8872b74bf793f1094a40ece3751bc43b4dc242a0a608023c46",
               "status": "ai-draft"
             },
             "pl_PL": {
-              "text": "Automat shulkera sprzedający muszle shulkerów i shulkerowe skrzynie. Wymaga paczki Vending Machines — Podstawa.",
-              "based_on": "15c67d524bc6ee21e4e39c2d94713931ba8773bcd60c648b5a29616a629a05df",
+              "text": "Aktualizacje i wiki: teliendan.com · Automat shulkera sprzedający muszle shulkerów i shulkerowe skrzynie. Wymaga paczki Vending Machines — Podstawa.",
+              "based_on": "03363fac68a1be8872b74bf793f1094a40ece3751bc43b4dc242a0a608023c46",
               "status": "ai-draft"
             }
           }
@@ -2797,9 +2797,9 @@
           }
         },
         "pack.description": {
-          "source": "Villager profession machines. Requires Vending Machines core.",
+          "source": "Updates & wiki: teliendan.com · Villager profession machines. Requires Vending Machines core.",
           "context": {
-            "meaning": "Pack title or description for vending_villagers_bp. BP means behavior pack; RP means resource pack. Keep mod brands unchanged.",
+            "meaning": "Pack title or description for vending_villagers_bp. BP means behavior pack; RP means resource pack. Keep mod brands unchanged. Starts with where to find updates and the wiki: keep the domain teliendan.com exactly as written, translate only the words before it.",
             "location": "vending_villagers_bp: pack selection screen",
             "trigger": "Shown when the player views or uses this content.",
             "tone": "Clear Minecraft UI",
@@ -2809,43 +2809,43 @@
           "placeholders": [],
           "translations": {
             "cs_CZ": {
-              "text": "Automaty pro jednotlivé profese vesničanů. Vyžaduje základní balíček Vending Machines.",
-              "based_on": "efbf89df3fe5e9e49347aa991163f12feeb0ebc327be62a2b19a5fb500f20031",
+              "text": "Aktualizace a wiki: teliendan.com · Automaty pro jednotlivé profese vesničanů. Vyžaduje základní balíček Vending Machines.",
+              "based_on": "67095b1b05e002700cb54d7ba787d89fe3485987cb8f3c4f9936c0f02a87d781",
               "status": "ai-draft"
             },
             "es_ES": {
-              "text": "Máquinas con los tratos de cada profesión de aldeano. Requiere el núcleo de Vending Machines.",
-              "based_on": "efbf89df3fe5e9e49347aa991163f12feeb0ebc327be62a2b19a5fb500f20031",
+              "text": "Actualizaciones y wiki: teliendan.com · Máquinas con los tratos de cada profesión de aldeano. Requiere el núcleo de Vending Machines.",
+              "based_on": "67095b1b05e002700cb54d7ba787d89fe3485987cb8f3c4f9936c0f02a87d781",
               "status": "ai-draft"
             },
             "es_MX": {
-              "text": "Máquinas con los intercambios de cada profesión de aldeano. Requiere el núcleo de Vending Machines.",
-              "based_on": "efbf89df3fe5e9e49347aa991163f12feeb0ebc327be62a2b19a5fb500f20031",
+              "text": "Actualizaciones y wiki: teliendan.com · Máquinas con los intercambios de cada profesión de aldeano. Requiere el núcleo de Vending Machines.",
+              "based_on": "67095b1b05e002700cb54d7ba787d89fe3485987cb8f3c4f9936c0f02a87d781",
               "status": "ai-draft"
             },
             "pt_PT": {
-              "text": "Máquinas das profissões dos aldeões. Requer a base de Vending Machines.",
-              "based_on": "efbf89df3fe5e9e49347aa991163f12feeb0ebc327be62a2b19a5fb500f20031",
+              "text": "Atualizações e wiki: teliendan.com · Máquinas das profissões dos aldeões. Requer a base de Vending Machines.",
+              "based_on": "67095b1b05e002700cb54d7ba787d89fe3485987cb8f3c4f9936c0f02a87d781",
               "status": "ai-draft"
             },
             "pt_BR": {
-              "text": "Máquinas para cada profissão de aldeão. Requer a base de Vending Machines.",
-              "based_on": "efbf89df3fe5e9e49347aa991163f12feeb0ebc327be62a2b19a5fb500f20031",
+              "text": "Atualizações e wiki: teliendan.com · Máquinas para cada profissão de aldeão. Requer a base de Vending Machines.",
+              "based_on": "67095b1b05e002700cb54d7ba787d89fe3485987cb8f3c4f9936c0f02a87d781",
               "status": "ai-draft"
             },
             "de_DE": {
-              "text": "Automaten für die Berufe der Dorfbewohner. Benötigt Vending Machines – Basis.",
-              "based_on": "efbf89df3fe5e9e49347aa991163f12feeb0ebc327be62a2b19a5fb500f20031",
+              "text": "Updates und Wiki: teliendan.com · Automaten für die Berufe der Dorfbewohner. Benötigt Vending Machines – Basis.",
+              "based_on": "67095b1b05e002700cb54d7ba787d89fe3485987cb8f3c4f9936c0f02a87d781",
               "status": "ai-draft"
             },
             "fr_FR": {
-              "text": "Un distributeur pour chaque métier de villageois. Nécessite Vending Machines — Base.",
-              "based_on": "efbf89df3fe5e9e49347aa991163f12feeb0ebc327be62a2b19a5fb500f20031",
+              "text": "Mises à jour et wiki : teliendan.com · Un distributeur pour chaque métier de villageois. Nécessite Vending Machines — Base.",
+              "based_on": "67095b1b05e002700cb54d7ba787d89fe3485987cb8f3c4f9936c0f02a87d781",
               "status": "ai-draft"
             },
             "pl_PL": {
-              "text": "Automaty handlujące jak osadnicy poszczególnych profesji. Wymaga paczki Vending Machines — Podstawa.",
-              "based_on": "efbf89df3fe5e9e49347aa991163f12feeb0ebc327be62a2b19a5fb500f20031",
+              "text": "Aktualizacje i wiki: teliendan.com · Automaty handlujące jak osadnicy poszczególnych profesji. Wymaga paczki Vending Machines — Podstawa.",
+              "based_on": "67095b1b05e002700cb54d7ba787d89fe3485987cb8f3c4f9936c0f02a87d781",
               "status": "ai-draft"
             }
           }
@@ -2910,9 +2910,9 @@
           }
         },
         "pack.description": {
-          "source": "Wandering trader machine. Requires Vending Machines core.",
+          "source": "Updates & wiki: teliendan.com · Wandering trader machine. Requires Vending Machines core.",
           "context": {
-            "meaning": "Pack title or description for vending_wandering_bp. BP means behavior pack; RP means resource pack. Keep mod brands unchanged.",
+            "meaning": "Pack title or description for vending_wandering_bp. BP means behavior pack; RP means resource pack. Keep mod brands unchanged. Starts with where to find updates and the wiki: keep the domain teliendan.com exactly as written, translate only the words before it.",
             "location": "vending_wandering_bp: pack selection screen",
             "trigger": "Shown when the player views or uses this content.",
             "tone": "Clear Minecraft UI",
@@ -2922,43 +2922,43 @@
           "placeholders": [],
           "translations": {
             "cs_CZ": {
-              "text": "Automat s nabídkou potulného obchodníka. Vyžaduje základní balíček Vending Machines.",
-              "based_on": "abb26309a7bcf35032f542c22b8b01f52b6a1f784f6bef1c402e92536e214cfd",
+              "text": "Aktualizace a wiki: teliendan.com · Automat s nabídkou potulného obchodníka. Vyžaduje základní balíček Vending Machines.",
+              "based_on": "09ea26b11fc91557b81c8390ebd1f1522e71ac4486575c3b3d8e4567b913ab8d",
               "status": "ai-draft"
             },
             "es_ES": {
-              "text": "Máquina de vendedor errante. Requiere el núcleo de Vending Machines.",
-              "based_on": "abb26309a7bcf35032f542c22b8b01f52b6a1f784f6bef1c402e92536e214cfd",
+              "text": "Actualizaciones y wiki: teliendan.com · Máquina de vendedor errante. Requiere el núcleo de Vending Machines.",
+              "based_on": "09ea26b11fc91557b81c8390ebd1f1522e71ac4486575c3b3d8e4567b913ab8d",
               "status": "ai-draft"
             },
             "es_MX": {
-              "text": "Máquina de comerciante errante. Requiere el núcleo de Vending Machines.",
-              "based_on": "abb26309a7bcf35032f542c22b8b01f52b6a1f784f6bef1c402e92536e214cfd",
+              "text": "Actualizaciones y wiki: teliendan.com · Máquina de comerciante errante. Requiere el núcleo de Vending Machines.",
+              "based_on": "09ea26b11fc91557b81c8390ebd1f1522e71ac4486575c3b3d8e4567b913ab8d",
               "status": "ai-draft"
             },
             "pt_PT": {
-              "text": "Máquina de Feirante. Requer a base de Vending Machines.",
-              "based_on": "abb26309a7bcf35032f542c22b8b01f52b6a1f784f6bef1c402e92536e214cfd",
+              "text": "Atualizações e wiki: teliendan.com · Máquina de Feirante. Requer a base de Vending Machines.",
+              "based_on": "09ea26b11fc91557b81c8390ebd1f1522e71ac4486575c3b3d8e4567b913ab8d",
               "status": "ai-draft"
             },
             "pt_BR": {
-              "text": "Máquina de Vendedor Ambulante. Requer a base de Vending Machines.",
-              "based_on": "abb26309a7bcf35032f542c22b8b01f52b6a1f784f6bef1c402e92536e214cfd",
+              "text": "Atualizações e wiki: teliendan.com · Máquina de Vendedor Ambulante. Requer a base de Vending Machines.",
+              "based_on": "09ea26b11fc91557b81c8390ebd1f1522e71ac4486575c3b3d8e4567b913ab8d",
               "status": "ai-draft"
             },
             "de_DE": {
-              "text": "Automat des fahrenden Händlers. Benötigt Vending Machines – Basis.",
-              "based_on": "abb26309a7bcf35032f542c22b8b01f52b6a1f784f6bef1c402e92536e214cfd",
+              "text": "Updates und Wiki: teliendan.com · Automat des fahrenden Händlers. Benötigt Vending Machines – Basis.",
+              "based_on": "09ea26b11fc91557b81c8390ebd1f1522e71ac4486575c3b3d8e4567b913ab8d",
               "status": "ai-draft"
             },
             "fr_FR": {
-              "text": "Distributeur du marchand ambulant. Nécessite Vending Machines — Base.",
-              "based_on": "abb26309a7bcf35032f542c22b8b01f52b6a1f784f6bef1c402e92536e214cfd",
+              "text": "Mises à jour et wiki : teliendan.com · Distributeur du marchand ambulant. Nécessite Vending Machines — Base.",
+              "based_on": "09ea26b11fc91557b81c8390ebd1f1522e71ac4486575c3b3d8e4567b913ab8d",
               "status": "ai-draft"
             },
             "pl_PL": {
-              "text": "Automat kupca wędrownego. Wymaga paczki Vending Machines — Podstawa.",
-              "based_on": "abb26309a7bcf35032f542c22b8b01f52b6a1f784f6bef1c402e92536e214cfd",
+              "text": "Aktualizacje i wiki: teliendan.com · Automat kupca wędrownego. Wymaga paczki Vending Machines — Podstawa.",
+              "based_on": "09ea26b11fc91557b81c8390ebd1f1522e71ac4486575c3b3d8e4567b913ab8d",
               "status": "ai-draft"
             }
           }
