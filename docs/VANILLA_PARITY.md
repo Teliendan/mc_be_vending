@@ -146,3 +146,9 @@ Bedrock 1.26.70, PC. Opening a machine's trade screen hitches, and the hitch gro
   issue. Details: `bedrock-modding` reference 08-trading.md.
 - Listed as a known issue in `README.md` and as a limitation on the Wandering Trader Machine wiki record. No release note: change notes have no known-issue type, and `release/known-issues.md` is only for defects new in a release (this one predates 1.26.70).
 - Keep the offer lists of any new machine short; the cost scales with offers.
+
+## Gaps found in the vanilla audit (2026-12-16, game 1.26.70; offline tests only, not seen in game)
+
+- Upgrade Kit: a successful upgrade also plays `animation.vm.swing` (RP `animations/swing.animation.json`, written by
+  `.claude/skills/bedrock-scripting/scripts/gen_swing_animation.py`). Other players and F5 see it, the own first-person view does not. A refused kit does not swing.
+- Traders have no hurt, death, step or eat sounds and no poses, on purpose: they are invisible, take no damage from any cause, do not move and are not fed.

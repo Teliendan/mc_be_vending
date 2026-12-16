@@ -10,11 +10,11 @@
       },
       {
         "path": "docs/VANILLA_PARITY.md",
-        "sha256": "63ae9f65909d21caf7f2e99a10d747e93dce2a8381c7fe65bd0f7b6e5af28064"
+        "sha256": "d1e10d6cbeb4d3fbef3e9ccab0b8841f13a0bc76378bcb50087bdf258736fff2"
       },
       {
         "path": "vending_villagers_bp/blocks/machine_leather_worker.json",
-        "sha256": "25773db11732b5e497fdae7995352544c56144d61c1ccbf33178338ca72e44fe"
+        "sha256": "dedf66b38fa89c3b938d8efc734dc060b18b2052ea6e8ccd9dceddbd7fb3f0b4"
       },
       {
         "path": "vending_villagers_bp/entities/trader_leather_worker.json",
@@ -33,11 +33,11 @@
       },
       {
         "path": "docs/VANILLA_PARITY.md",
-        "sha256": "63ae9f65909d21caf7f2e99a10d747e93dce2a8381c7fe65bd0f7b6e5af28064"
+        "sha256": "d1e10d6cbeb4d3fbef3e9ccab0b8841f13a0bc76378bcb50087bdf258736fff2"
       },
       {
         "path": "vending_wandering_bp/blocks/machine_wandering_trader.json",
-        "sha256": "e50717c7732ece4c69e13bb2e0868427c83b2035caa71da1513f89a94b3eb52b"
+        "sha256": "7b2ab5412f4dee9fa7d650819f097dc9980fb8f4f26800a8f474ceb5eeb163b0"
       },
       {
         "path": "vending_wandering_bp/entities/trader_wandering_trader.json",
@@ -52,7 +52,7 @@
     "evidence": [
       {
         "path": "docs/VANILLA_PARITY.md",
-        "sha256": "63ae9f65909d21caf7f2e99a10d747e93dce2a8381c7fe65bd0f7b6e5af28064"
+        "sha256": "d1e10d6cbeb4d3fbef3e9ccab0b8841f13a0bc76378bcb50087bdf258736fff2"
       },
       {
         "path": "vending_wandering_bp/entities/trader_wandering_trader.json",

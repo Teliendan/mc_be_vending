@@ -14,6 +14,7 @@ test('upgrade and one kit payment finish synchronously on the same trader', asyn
     r.components.item['vm:upgrade_kit'].onUseOn({block: m.base, source: s.player});
     assert.equal(s.held.amount, 1);
     assert.equal(s.events.length, 1);
+    assert.deepEqual(s.swings, ['animation.vm.swing'], 'one swing for the upgrade, none for the refused second kit');
 });
 test('Creative does not consume a kit', async () => {
     const r = await runtime(), s = scene({mode: 'Creative'}), m = s.machine();

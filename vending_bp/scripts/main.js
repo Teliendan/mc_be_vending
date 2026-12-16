@@ -104,6 +104,11 @@ function headroom(base) {
     return blocked ? undefined : head;
 }
 
+// Scripted arm swing (RP animations/swing.animation.json): the engine does not swing for a custom item's onUseOn. Others and
+// F5 see it, the player's own first-person view does not (bedrock-scripting arm-swing.md).
+const SWING = "animation.vm.swing";
+const SWING_OPTIONS = { controller: "vm.swing", stopExpression: "query.all_animations_finished", blendOutTime: 0 };
+
 // One-off burst of green villager sparkles over the whole machine.
 function sparkle(baseBlock) {
     const l = baseBlock.location;
@@ -207,6 +212,7 @@ system.beforeEvents.startup.subscribe((init) => {
             sparkle(block);
             block.dimension.playSound("random.anvil_use", traderSpot(block), { volume: 0.8, pitch: 1.2 });
             player.sendMessage(message("upgrade"));
+            player.playAnimation(SWING, SWING_OPTIONS);
         },
     });
 });

@@ -85,7 +85,7 @@
       },
       {
         "path": "vending_loot_bp/blocks/machine_loot_overworld.json",
-        "sha256": "2a9144988a5f2297435e718dfcc422814325d822f9efb2d98c5d81a5c3442266"
+        "sha256": "47f3b485aa5d4f43ea39c96f600f3959959c23ac8a0675a1ee5b39f270578d62"
       },
       {
         "path": "vending_loot_bp/entities/trader_loot_overworld.json",
@@ -143,7 +143,7 @@
       },
       {
         "path": "vending_loot_bp/blocks/machine_loot_nether.json",
-        "sha256": "bddf6a2cbd75c4b15a3e1ef1b58c18d79efc0a1260c72458120fd0eee136e4b0"
+        "sha256": "34a8774494e7e013ed0ab06923b393747cfdedc5b4fa54867b33bfd01e86747f"
       },
       {
         "path": "vending_loot_bp/entities/trader_loot_nether.json",
@@ -193,7 +193,7 @@
       },
       {
         "path": "vending_loot_bp/blocks/machine_loot_trial.json",
-        "sha256": "20199a32cc81b4a26fc7029a97b5e9c80ad6c7289efc397c46e421eb5893d20c"
+        "sha256": "4b6522aaec95f7cbf36ed8f67d3fcd9e635a102570df4f54e524035ebd35ef1c"
       },
       {
         "path": "vending_loot_bp/entities/trader_loot_trial.json",
@@ -227,7 +227,7 @@
       },
       {
         "path": "vending_loot_bp/blocks/machine_loot_end.json",
-        "sha256": "0a7da2ac0861885677d0d087f5ad0bee589e30d498cca0b4d37ab8cf126ba6a4"
+        "sha256": "e9182b9e4a1a16a24432029cb68d3f3bc56867d58891bba617902ba1d51c7628"
       },
       {
         "path": "vending_loot_bp/entities/trader_loot_end.json",

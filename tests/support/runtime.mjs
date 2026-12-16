@@ -23,7 +23,7 @@ export function permutation(id, states = {}) {
     return {type: {id}, getState: key => states[key], withState: (key, value) => permutation(id, {...states, [key]: value})};
 }
 export function scene({mode = 'Survival'} = {}) {
-    const result = {blocks: new Map(), actors: [], writes: [], events: [], held: {typeId: 'vm:upgrade_kit', amount: 1}};
+    const result = {blocks: new Map(), actors: [], writes: [], events: [], swings: [], held: {typeId: 'vm:upgrade_kit', amount: 1}};
     const key = l => `${l.x},${l.y},${l.z}`;
     const dimension = {
         getBlock(l) {
@@ -58,7 +58,7 @@ export function scene({mode = 'Survival'} = {}) {
         };
         result.actors.push(value); return value;
     }
-    const player = {getGameMode: () => mode, sendMessage() {}, isSneaking: false,
+    const player = {getGameMode: () => mode, sendMessage() {}, playAnimation: name => result.swings.push(name), isSneaking: false,
         inputInfo: {getButtonState: () => result.sneakButton ?? 'Released'},
         getComponent(id) {
             if (id === 'minecraft:equippable') return {getEquipment: () => result.held && {...result.held}, setEquipment: (_, item) => {result.held = item;}};
