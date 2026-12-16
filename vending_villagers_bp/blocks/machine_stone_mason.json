@@ -46,7 +46,7 @@
         "movement_type": "immovable"
       },
       "minecraft:loot": "loot_tables/blocks/machine_stone_mason.json",
-      "minecraft:map_color": "#8f8f8f",
+      "minecraft:map_color": "#999999",
       "minecraft:geometry": "minecraft:geometry.full_block",
       "minecraft:redstone_conductivity": {
         "redstone_conductor": true

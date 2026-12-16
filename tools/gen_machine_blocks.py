@@ -109,7 +109,7 @@ def build(profession):
                 "minecraft:destructible_by_explosion": {"explosion_resistance": 1200},
                 "minecraft:movable": {"movement_type": "immovable"},
                 "minecraft:loot": "loot_tables/blocks/machine_{}.json".format(profession),
-                "minecraft:map_color": "#8f8f8f",
+                "minecraft:map_color": "#999999",
                 "minecraft:geometry": "minecraft:geometry.full_block",
                 "minecraft:redstone_conductivity": {"redstone_conductor": True},
                 "minecraft:instrument_sound": {"up": "note.iron_xylophone"},
