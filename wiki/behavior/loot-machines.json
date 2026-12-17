@@ -18,7 +18,7 @@
     "evidence": [
       {
         "path": "vending_bp/scripts/main.js",
-        "sha256": "b4960a891d6a571f7dd3215af5c55c728cb3a5186c3c05dfd08fb8e4ee2a4949"
+        "sha256": "3c71db07672b044aa89bdf0824f1dcc177600abb27fb056e758d42c9f941576e"
       },
       {
         "path": "vending_loot_bp/blocks/machine_loot_overworld.json",
@@ -37,7 +37,7 @@
     "evidence": [
       {
         "path": "vending_bp/scripts/main.js",
-        "sha256": "b4960a891d6a571f7dd3215af5c55c728cb3a5186c3c05dfd08fb8e4ee2a4949"
+        "sha256": "3c71db07672b044aa89bdf0824f1dcc177600abb27fb056e758d42c9f941576e"
       },
       {
         "path": "vending_loot_bp/blocks/machine_loot_overworld.json",
@@ -71,7 +71,7 @@
     "evidence": [
       {
         "path": "vending_bp/scripts/main.js",
-        "sha256": "b4960a891d6a571f7dd3215af5c55c728cb3a5186c3c05dfd08fb8e4ee2a4949"
+        "sha256": "3c71db07672b044aa89bdf0824f1dcc177600abb27fb056e758d42c9f941576e"
       },
       {
         "path": "vending_loot_bp/blocks/machine_loot_overworld.json",
@@ -105,7 +105,7 @@
     "evidence": [
       {
         "path": "vending_bp/scripts/main.js",
-        "sha256": "b4960a891d6a571f7dd3215af5c55c728cb3a5186c3c05dfd08fb8e4ee2a4949"
+        "sha256": "3c71db07672b044aa89bdf0824f1dcc177600abb27fb056e758d42c9f941576e"
       },
       {
         "path": "vending_loot_bp/blocks/machine_loot_nether.json",
@@ -124,7 +124,7 @@
     "evidence": [
       {
         "path": "vending_bp/scripts/main.js",
-        "sha256": "b4960a891d6a571f7dd3215af5c55c728cb3a5186c3c05dfd08fb8e4ee2a4949"
+        "sha256": "3c71db07672b044aa89bdf0824f1dcc177600abb27fb056e758d42c9f941576e"
       },
       {
         "path": "vending_loot_bp/blocks/machine_loot_nether.json",
@@ -158,7 +158,7 @@
     "evidence": [
       {
         "path": "vending_bp/scripts/main.js",
-        "sha256": "b4960a891d6a571f7dd3215af5c55c728cb3a5186c3c05dfd08fb8e4ee2a4949"
+        "sha256": "3c71db07672b044aa89bdf0824f1dcc177600abb27fb056e758d42c9f941576e"
       },
       {
         "path": "vending_loot_bp/blocks/machine_loot_nether.json",
@@ -192,7 +192,7 @@
     "evidence": [
       {
         "path": "vending_bp/scripts/main.js",
-        "sha256": "b4960a891d6a571f7dd3215af5c55c728cb3a5186c3c05dfd08fb8e4ee2a4949"
+        "sha256": "3c71db07672b044aa89bdf0824f1dcc177600abb27fb056e758d42c9f941576e"
       },
       {
         "path": "vending_loot_bp/blocks/machine_loot_trial.json",
@@ -211,7 +211,7 @@
     "evidence": [
       {
         "path": "vending_bp/scripts/main.js",
-        "sha256": "b4960a891d6a571f7dd3215af5c55c728cb3a5186c3c05dfd08fb8e4ee2a4949"
+        "sha256": "3c71db07672b044aa89bdf0824f1dcc177600abb27fb056e758d42c9f941576e"
       },
       {
         "path": "vending_loot_bp/blocks/machine_loot_trial.json",
@@ -245,7 +245,7 @@
     "evidence": [
       {
         "path": "vending_bp/scripts/main.js",
-        "sha256": "b4960a891d6a571f7dd3215af5c55c728cb3a5186c3c05dfd08fb8e4ee2a4949"
+        "sha256": "3c71db07672b044aa89bdf0824f1dcc177600abb27fb056e758d42c9f941576e"
       },
       {
         "path": "vending_loot_bp/blocks/machine_loot_trial.json",
@@ -294,7 +294,7 @@
     "evidence": [
       {
         "path": "vending_bp/scripts/main.js",
-        "sha256": "b4960a891d6a571f7dd3215af5c55c728cb3a5186c3c05dfd08fb8e4ee2a4949"
+        "sha256": "3c71db07672b044aa89bdf0824f1dcc177600abb27fb056e758d42c9f941576e"
       },
       {
         "path": "vending_loot_bp/blocks/machine_loot_end.json",
@@ -313,7 +313,7 @@
     "evidence": [
       {
         "path": "vending_bp/scripts/main.js",
-        "sha256": "b4960a891d6a571f7dd3215af5c55c728cb3a5186c3c05dfd08fb8e4ee2a4949"
+        "sha256": "3c71db07672b044aa89bdf0824f1dcc177600abb27fb056e758d42c9f941576e"
       },
       {
         "path": "vending_loot_bp/blocks/machine_loot_end.json",
@@ -347,7 +347,7 @@
     "evidence": [
       {
         "path": "vending_bp/scripts/main.js",
-        "sha256": "b4960a891d6a571f7dd3215af5c55c728cb3a5186c3c05dfd08fb8e4ee2a4949"
+        "sha256": "3c71db07672b044aa89bdf0824f1dcc177600abb27fb056e758d42c9f941576e"
       },
       {
         "path": "vending_loot_bp/blocks/machine_loot_end.json",

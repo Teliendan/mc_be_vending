@@ -14,7 +14,7 @@ import { createBuildModeController, hasSneakIntent } from "./build_mode.js";
 //
 // Progression is ENGINE-owned. The trader levels itself from the five tiers in
 // its trade table, exactly like a villager. Script never reads or writes a
-// tier -- it cannot, and it no longer needs to.
+// tier -- it cannot.
 // ---------------------------------------------------------------------------
 
 const BLOCK_PREFIX = "vm:machine_";
@@ -57,7 +57,7 @@ function hideShadow(trader) {
 
 world.afterEvents.entityLoad.subscribe(({ entity }) => {
     if (!entity.typeId.startsWith(TRADER_PREFIX)) return;
-    // Owner 2026-10-23: a trader whose block is not its machine's head is an
+    // Owner decision: a trader whose block is not its machine's head is an
     // orphan. Only a block actually read can condemn it.
     const l = entity.location;
     const head = entity.dimension.getBlock({ x: Math.floor(l.x), y: Math.floor(l.y), z: Math.floor(l.z) });
@@ -120,7 +120,7 @@ function sparkle(baseBlock) {
 
 function tradersAt(dimension, baseBlock, profession) {
     // Traders have no movement/physics components. A neighbouring machine can
-    // be only one block away, so the former radius of two was ambiguous.
+    // be one block away: search 0.1 around the trader spot.
     return dimension.getEntities({
         type: TRADER_PREFIX + profession,
         location: traderSpot(baseBlock),
@@ -167,10 +167,7 @@ function removeMachine(dimension, location, oldPermutation, { dropBase }) {
     }
 }
 
-// --- the Upgrade Kit: right-click the base with it -------------------------
-//
-// One kit per machine. The flag is the vm:upgraded block state of both halves,
-// so it travels with the machine and dies with it.
+// --- custom components -----------------------------------------------------
 system.beforeEvents.startup.subscribe((init) => {
     init.blockComponentRegistry.registerCustomComponent("vm:machine", {
         beforeOnPlayerPlace(event) {
@@ -190,6 +187,8 @@ system.beforeEvents.startup.subscribe((init) => {
         },
     });
     init.itemComponentRegistry.registerCustomComponent("vm:upgrade_kit", {
+        // Right-click the base with it. One kit per machine. The flag is the vm:upgraded
+        // block state of both halves, so it travels with the machine and dies with it.
         // Custom item onUseOn is privileged: finish in this callback.
         onUseOn(event) {
             const block = event.block;

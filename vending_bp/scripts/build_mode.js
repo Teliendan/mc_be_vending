@@ -1,4 +1,4 @@
-// WORKAROUND: API 2.8 has no native entity-use-to-block-use forwarding.
+// WORKAROUND (docs/workarounds.md "Crouch placement on vending heads"): no entity-use-to-block-use passthrough and no per-player selection box (API 2.12).
 // Temporarily expose the head as a native placement target. The block owns the
 // collision/attachment surface; Minecraft owns placement, orientation and costs.
 const MACHINE = "vm:machine_";
@@ -40,7 +40,7 @@ export function rayBoxEntry(origin, direction, corner, reach = REACH) {
     return near;
 }
 
-export function traderHead(trader) {
+function traderHead(trader) {
     const location = trader.location;
     const block = loadedBlock(trader.dimension, {
         x: Math.floor(location.x), y: Math.floor(location.y), z: Math.floor(location.z),
@@ -49,7 +49,7 @@ export function traderHead(trader) {
     return block.permutation.getState("vm:half") === 1 ? block : undefined;
 }
 
-export function aimedHead(player) {
+function aimedHead(player) {
     const origin = player.getHeadLocation();
     const direction = player.getViewDirection();
     let nearest;

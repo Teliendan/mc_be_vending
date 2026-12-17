@@ -15,11 +15,11 @@
       },
       {
         "path": "vending_bp/scripts/build_mode.js",
-        "sha256": "c8f474debc96ef15989e9cc16b842365a769b8e11297e28a764f8b3498ffc0b9"
+        "sha256": "71fd3b1d1010ca59caff0027bdf9e75c3fb92276f1a0b903bff40ce633a4cdae"
       },
       {
         "path": "vending_bp/scripts/main.js",
-        "sha256": "b4960a891d6a571f7dd3215af5c55c728cb3a5186c3c05dfd08fb8e4ee2a4949"
+        "sha256": "3c71db07672b044aa89bdf0824f1dcc177600abb27fb056e758d42c9f941576e"
       },
       {
         "path": "vending_bp/scripts/messages.js",
@@ -92,7 +92,7 @@
       },
       {
         "path": "vending_bp/scripts/main.js",
-        "sha256": "b4960a891d6a571f7dd3215af5c55c728cb3a5186c3c05dfd08fb8e4ee2a4949"
+        "sha256": "3c71db07672b044aa89bdf0824f1dcc177600abb27fb056e758d42c9f941576e"
       }
     ],
     "featureId": "vm:machine_shulker",
@@ -119,7 +119,7 @@
       },
       {
         "path": "vending_bp/scripts/main.js",
-        "sha256": "b4960a891d6a571f7dd3215af5c55c728cb3a5186c3c05dfd08fb8e4ee2a4949"
+        "sha256": "3c71db07672b044aa89bdf0824f1dcc177600abb27fb056e758d42c9f941576e"
       }
     ],
     "featureId": "vm:machine_shulker",
@@ -172,7 +172,7 @@
       },
       {
         "path": "vending_bp/scripts/main.js",
-        "sha256": "b4960a891d6a571f7dd3215af5c55c728cb3a5186c3c05dfd08fb8e4ee2a4949"
+        "sha256": "3c71db07672b044aa89bdf0824f1dcc177600abb27fb056e758d42c9f941576e"
       }
     ]
   },
@@ -219,7 +219,7 @@
       },
       {
         "path": "vending_bp/scripts/main.js",
-        "sha256": "b4960a891d6a571f7dd3215af5c55c728cb3a5186c3c05dfd08fb8e4ee2a4949"
+        "sha256": "3c71db07672b044aa89bdf0824f1dcc177600abb27fb056e758d42c9f941576e"
       }
     ],
     "featureId": "vm:machine_armorer",
@@ -246,7 +246,7 @@
       },
       {
         "path": "vending_bp/scripts/main.js",
-        "sha256": "b4960a891d6a571f7dd3215af5c55c728cb3a5186c3c05dfd08fb8e4ee2a4949"
+        "sha256": "3c71db07672b044aa89bdf0824f1dcc177600abb27fb056e758d42c9f941576e"
       }
     ],
     "featureId": "vm:machine_armorer",
@@ -299,7 +299,7 @@
       },
       {
         "path": "vending_bp/scripts/main.js",
-        "sha256": "b4960a891d6a571f7dd3215af5c55c728cb3a5186c3c05dfd08fb8e4ee2a4949"
+        "sha256": "3c71db07672b044aa89bdf0824f1dcc177600abb27fb056e758d42c9f941576e"
       }
     ]
   },
@@ -346,7 +346,7 @@
       },
       {
         "path": "vending_bp/scripts/main.js",
-        "sha256": "b4960a891d6a571f7dd3215af5c55c728cb3a5186c3c05dfd08fb8e4ee2a4949"
+        "sha256": "3c71db07672b044aa89bdf0824f1dcc177600abb27fb056e758d42c9f941576e"
       }
     ],
     "featureId": "vm:machine_butcher",
@@ -373,7 +373,7 @@
       },
       {
         "path": "vending_bp/scripts/main.js",
-        "sha256": "b4960a891d6a571f7dd3215af5c55c728cb3a5186c3c05dfd08fb8e4ee2a4949"
+        "sha256": "3c71db07672b044aa89bdf0824f1dcc177600abb27fb056e758d42c9f941576e"
       }
     ],
     "featureId": "vm:machine_butcher",
@@ -426,7 +426,7 @@
       },
       {
         "path": "vending_bp/scripts/main.js",
-        "sha256": "b4960a891d6a571f7dd3215af5c55c728cb3a5186c3c05dfd08fb8e4ee2a4949"
+        "sha256": "3c71db07672b044aa89bdf0824f1dcc177600abb27fb056e758d42c9f941576e"
       }
     ]
   },
@@ -473,7 +473,7 @@
       },
       {
         "path": "vending_bp/scripts/main.js",
-        "sha256": "b4960a891d6a571f7dd3215af5c55c728cb3a5186c3c05dfd08fb8e4ee2a4949"
+        "sha256": "3c71db07672b044aa89bdf0824f1dcc177600abb27fb056e758d42c9f941576e"
       }
     ],
     "featureId": "vm:machine_cartographer",
@@ -500,7 +500,7 @@
       },
       {
         "path": "vending_bp/scripts/main.js",
-        "sha256": "b4960a891d6a571f7dd3215af5c55c728cb3a5186c3c05dfd08fb8e4ee2a4949"
+        "sha256": "3c71db07672b044aa89bdf0824f1dcc177600abb27fb056e758d42c9f941576e"
       }
     ],
     "featureId": "vm:machine_cartographer",
@@ -553,7 +553,7 @@
       },
       {
         "path": "vending_bp/scripts/main.js",
-        "sha256": "b4960a891d6a571f7dd3215af5c55c728cb3a5186c3c05dfd08fb8e4ee2a4949"
+        "sha256": "3c71db07672b044aa89bdf0824f1dcc177600abb27fb056e758d42c9f941576e"
       }
     ]
   },
@@ -600,7 +600,7 @@
       },
       {
         "path": "vending_bp/scripts/main.js",
-        "sha256": "b4960a891d6a571f7dd3215af5c55c728cb3a5186c3c05dfd08fb8e4ee2a4949"
+        "sha256": "3c71db07672b044aa89bdf0824f1dcc177600abb27fb056e758d42c9f941576e"
       }
     ],
     "featureId": "vm:machine_cleric",
@@ -627,7 +627,7 @@
       },
       {
         "path": "vending_bp/scripts/main.js",
-        "sha256": "b4960a891d6a571f7dd3215af5c55c728cb3a5186c3c05dfd08fb8e4ee2a4949"
+        "sha256": "3c71db07672b044aa89bdf0824f1dcc177600abb27fb056e758d42c9f941576e"
       }
     ],
     "featureId": "vm:machine_cleric",
@@ -680,7 +680,7 @@
       },
       {
         "path": "vending_bp/scripts/main.js",
-        "sha256": "b4960a891d6a571f7dd3215af5c55c728cb3a5186c3c05dfd08fb8e4ee2a4949"
+        "sha256": "3c71db07672b044aa89bdf0824f1dcc177600abb27fb056e758d42c9f941576e"
       }
     ]
   },
@@ -727,7 +727,7 @@
       },
       {
         "path": "vending_bp/scripts/main.js",
-        "sha256": "b4960a891d6a571f7dd3215af5c55c728cb3a5186c3c05dfd08fb8e4ee2a4949"
+        "sha256": "3c71db07672b044aa89bdf0824f1dcc177600abb27fb056e758d42c9f941576e"
       }
     ],
     "featureId": "vm:machine_farmer",
@@ -754,7 +754,7 @@
       },
       {
         "path": "vending_bp/scripts/main.js",
-        "sha256": "b4960a891d6a571f7dd3215af5c55c728cb3a5186c3c05dfd08fb8e4ee2a4949"
+        "sha256": "3c71db07672b044aa89bdf0824f1dcc177600abb27fb056e758d42c9f941576e"
       }
     ],
     "featureId": "vm:machine_farmer",
@@ -807,7 +807,7 @@
       },
       {
         "path": "vending_bp/scripts/main.js",
-        "sha256": "b4960a891d6a571f7dd3215af5c55c728cb3a5186c3c05dfd08fb8e4ee2a4949"
+        "sha256": "3c71db07672b044aa89bdf0824f1dcc177600abb27fb056e758d42c9f941576e"
       }
     ]
   },
@@ -854,7 +854,7 @@
       },
       {
         "path": "vending_bp/scripts/main.js",
-        "sha256": "b4960a891d6a571f7dd3215af5c55c728cb3a5186c3c05dfd08fb8e4ee2a4949"
+        "sha256": "3c71db07672b044aa89bdf0824f1dcc177600abb27fb056e758d42c9f941576e"
       }
     ],
     "featureId": "vm:machine_fisherman",
@@ -881,7 +881,7 @@
       },
       {
         "path": "vending_bp/scripts/main.js",
-        "sha256": "b4960a891d6a571f7dd3215af5c55c728cb3a5186c3c05dfd08fb8e4ee2a4949"
+        "sha256": "3c71db07672b044aa89bdf0824f1dcc177600abb27fb056e758d42c9f941576e"
       }
     ],
     "featureId": "vm:machine_fisherman",
@@ -934,7 +934,7 @@
       },
       {
         "path": "vending_bp/scripts/main.js",
-        "sha256": "b4960a891d6a571f7dd3215af5c55c728cb3a5186c3c05dfd08fb8e4ee2a4949"
+        "sha256": "3c71db07672b044aa89bdf0824f1dcc177600abb27fb056e758d42c9f941576e"
       }
     ]
   },
@@ -981,7 +981,7 @@
       },
       {
         "path": "vending_bp/scripts/main.js",
-        "sha256": "b4960a891d6a571f7dd3215af5c55c728cb3a5186c3c05dfd08fb8e4ee2a4949"
+        "sha256": "3c71db07672b044aa89bdf0824f1dcc177600abb27fb056e758d42c9f941576e"
       }
     ],
     "featureId": "vm:machine_fletcher",
@@ -1008,7 +1008,7 @@
       },
       {
         "path": "vending_bp/scripts/main.js",
-        "sha256": "b4960a891d6a571f7dd3215af5c55c728cb3a5186c3c05dfd08fb8e4ee2a4949"
+        "sha256": "3c71db07672b044aa89bdf0824f1dcc177600abb27fb056e758d42c9f941576e"
       }
     ],
     "featureId": "vm:machine_fletcher",
@@ -1061,7 +1061,7 @@
       },
       {
         "path": "vending_bp/scripts/main.js",
-        "sha256": "b4960a891d6a571f7dd3215af5c55c728cb3a5186c3c05dfd08fb8e4ee2a4949"
+        "sha256": "3c71db07672b044aa89bdf0824f1dcc177600abb27fb056e758d42c9f941576e"
       }
     ]
   },
@@ -1108,7 +1108,7 @@
       },
       {
         "path": "vending_bp/scripts/main.js",
-        "sha256": "b4960a891d6a571f7dd3215af5c55c728cb3a5186c3c05dfd08fb8e4ee2a4949"
+        "sha256": "3c71db07672b044aa89bdf0824f1dcc177600abb27fb056e758d42c9f941576e"
       }
     ],
     "featureId": "vm:machine_leather_worker",
@@ -1135,7 +1135,7 @@
       },
       {
         "path": "vending_bp/scripts/main.js",
-        "sha256": "b4960a891d6a571f7dd3215af5c55c728cb3a5186c3c05dfd08fb8e4ee2a4949"
+        "sha256": "3c71db07672b044aa89bdf0824f1dcc177600abb27fb056e758d42c9f941576e"
       }
     ],
     "featureId": "vm:machine_leather_worker",
@@ -1188,7 +1188,7 @@
       },
       {
         "path": "vending_bp/scripts/main.js",
-        "sha256": "b4960a891d6a571f7dd3215af5c55c728cb3a5186c3c05dfd08fb8e4ee2a4949"
+        "sha256": "3c71db07672b044aa89bdf0824f1dcc177600abb27fb056e758d42c9f941576e"
       }
     ]
   },
@@ -1235,7 +1235,7 @@
       },
       {
         "path": "vending_bp/scripts/main.js",
-        "sha256": "b4960a891d6a571f7dd3215af5c55c728cb3a5186c3c05dfd08fb8e4ee2a4949"
+        "sha256": "3c71db07672b044aa89bdf0824f1dcc177600abb27fb056e758d42c9f941576e"
       }
     ],
     "featureId": "vm:machine_librarian",
@@ -1262,7 +1262,7 @@
       },
       {
         "path": "vending_bp/scripts/main.js",
-        "sha256": "b4960a891d6a571f7dd3215af5c55c728cb3a5186c3c05dfd08fb8e4ee2a4949"
+        "sha256": "3c71db07672b044aa89bdf0824f1dcc177600abb27fb056e758d42c9f941576e"
       }
     ],
     "featureId": "vm:machine_librarian",
@@ -1315,7 +1315,7 @@
       },
       {
         "path": "vending_bp/scripts/main.js",
-        "sha256": "b4960a891d6a571f7dd3215af5c55c728cb3a5186c3c05dfd08fb8e4ee2a4949"
+        "sha256": "3c71db07672b044aa89bdf0824f1dcc177600abb27fb056e758d42c9f941576e"
       }
     ]
   },
@@ -1362,7 +1362,7 @@
       },
       {
         "path": "vending_bp/scripts/main.js",
-        "sha256": "b4960a891d6a571f7dd3215af5c55c728cb3a5186c3c05dfd08fb8e4ee2a4949"
+        "sha256": "3c71db07672b044aa89bdf0824f1dcc177600abb27fb056e758d42c9f941576e"
       }
     ],
     "featureId": "vm:machine_shepherd",
@@ -1389,7 +1389,7 @@
       },
       {
         "path": "vending_bp/scripts/main.js",
-        "sha256": "b4960a891d6a571f7dd3215af5c55c728cb3a5186c3c05dfd08fb8e4ee2a4949"
+        "sha256": "3c71db07672b044aa89bdf0824f1dcc177600abb27fb056e758d42c9f941576e"
       }
     ],
     "featureId": "vm:machine_shepherd",
@@ -1442,7 +1442,7 @@
       },
       {
         "path": "vending_bp/scripts/main.js",
-        "sha256": "b4960a891d6a571f7dd3215af5c55c728cb3a5186c3c05dfd08fb8e4ee2a4949"
+        "sha256": "3c71db07672b044aa89bdf0824f1dcc177600abb27fb056e758d42c9f941576e"
       }
     ]
   },
@@ -1489,7 +1489,7 @@
       },
       {
         "path": "vending_bp/scripts/main.js",
-        "sha256": "b4960a891d6a571f7dd3215af5c55c728cb3a5186c3c05dfd08fb8e4ee2a4949"
+        "sha256": "3c71db07672b044aa89bdf0824f1dcc177600abb27fb056e758d42c9f941576e"
       }
     ],
     "featureId": "vm:machine_stone_mason",
@@ -1516,7 +1516,7 @@
       },
       {
         "path": "vending_bp/scripts/main.js",
-        "sha256": "b4960a891d6a571f7dd3215af5c55c728cb3a5186c3c05dfd08fb8e4ee2a4949"
+        "sha256": "3c71db07672b044aa89bdf0824f1dcc177600abb27fb056e758d42c9f941576e"
       }
     ],
     "featureId": "vm:machine_stone_mason",
@@ -1569,7 +1569,7 @@
       },
       {
         "path": "vending_bp/scripts/main.js",
-        "sha256": "b4960a891d6a571f7dd3215af5c55c728cb3a5186c3c05dfd08fb8e4ee2a4949"
+        "sha256": "3c71db07672b044aa89bdf0824f1dcc177600abb27fb056e758d42c9f941576e"
       }
     ]
   },
@@ -1616,7 +1616,7 @@
       },
       {
         "path": "vending_bp/scripts/main.js",
-        "sha256": "b4960a891d6a571f7dd3215af5c55c728cb3a5186c3c05dfd08fb8e4ee2a4949"
+        "sha256": "3c71db07672b044aa89bdf0824f1dcc177600abb27fb056e758d42c9f941576e"
       }
     ],
     "featureId": "vm:machine_tool_smith",
@@ -1643,7 +1643,7 @@
       },
       {
         "path": "vending_bp/scripts/main.js",
-        "sha256": "b4960a891d6a571f7dd3215af5c55c728cb3a5186c3c05dfd08fb8e4ee2a4949"
+        "sha256": "3c71db07672b044aa89bdf0824f1dcc177600abb27fb056e758d42c9f941576e"
       }
     ],
     "featureId": "vm:machine_tool_smith",
@@ -1696,7 +1696,7 @@
       },
       {
         "path": "vending_bp/scripts/main.js",
-        "sha256": "b4960a891d6a571f7dd3215af5c55c728cb3a5186c3c05dfd08fb8e4ee2a4949"
+        "sha256": "3c71db07672b044aa89bdf0824f1dcc177600abb27fb056e758d42c9f941576e"
       }
     ]
   },
@@ -1743,7 +1743,7 @@
       },
       {
         "path": "vending_bp/scripts/main.js",
-        "sha256": "b4960a891d6a571f7dd3215af5c55c728cb3a5186c3c05dfd08fb8e4ee2a4949"
+        "sha256": "3c71db07672b044aa89bdf0824f1dcc177600abb27fb056e758d42c9f941576e"
       }
     ],
     "featureId": "vm:machine_weapon_smith",
@@ -1770,7 +1770,7 @@
       },
       {
         "path": "vending_bp/scripts/main.js",
-        "sha256": "b4960a891d6a571f7dd3215af5c55c728cb3a5186c3c05dfd08fb8e4ee2a4949"
+        "sha256": "3c71db07672b044aa89bdf0824f1dcc177600abb27fb056e758d42c9f941576e"
       }
     ],
     "featureId": "vm:machine_weapon_smith",
@@ -1823,7 +1823,7 @@
       },
       {
         "path": "vending_bp/scripts/main.js",
-        "sha256": "b4960a891d6a571f7dd3215af5c55c728cb3a5186c3c05dfd08fb8e4ee2a4949"
+        "sha256": "3c71db07672b044aa89bdf0824f1dcc177600abb27fb056e758d42c9f941576e"
       }
     ]
   },
@@ -1870,7 +1870,7 @@
       },
       {
         "path": "vending_bp/scripts/main.js",
-        "sha256": "b4960a891d6a571f7dd3215af5c55c728cb3a5186c3c05dfd08fb8e4ee2a4949"
+        "sha256": "3c71db07672b044aa89bdf0824f1dcc177600abb27fb056e758d42c9f941576e"
       }
     ],
     "featureId": "vm:machine_wandering_trader",
@@ -1897,7 +1897,7 @@
       },
       {
         "path": "vending_bp/scripts/main.js",
-        "sha256": "b4960a891d6a571f7dd3215af5c55c728cb3a5186c3c05dfd08fb8e4ee2a4949"
+        "sha256": "3c71db07672b044aa89bdf0824f1dcc177600abb27fb056e758d42c9f941576e"
       }
     ],
     "featureId": "vm:machine_wandering_trader",
@@ -1950,7 +1950,7 @@
       },
       {
         "path": "vending_bp/scripts/main.js",
-        "sha256": "b4960a891d6a571f7dd3215af5c55c728cb3a5186c3c05dfd08fb8e4ee2a4949"
+        "sha256": "3c71db07672b044aa89bdf0824f1dcc177600abb27fb056e758d42c9f941576e"
       }
     ]
   }
