@@ -2,16 +2,16 @@ r"""Generate the 13 vending-machine trader entities for the vending_villagers_bp
 
 Each machine is one custom block with a hidden trader standing inside its upper half. The
 trader is a separate entity -- the block owns collision and breaking, the trader owns the
-trade table -- so the two must not share an identifier: the block is `vm:machine_<prof>`,
-this tool emits `vm:trader_<prof>`.
+trade table -- so the two must not share an identifier: the block is `tel_vending:machine_<prof>`,
+this tool emits `tel_vending:trader_<prof>`.
 
 One trade table on the base components (`minecraft:economy_trade_table`) plus one component
-group `vm:upgraded` that swaps in the _cured table (event vm:apply_upgrade). The engine levels the trader
+group `tel_vending:upgraded` that swaps in the _cured table (event tel_vending:apply_upgrade). The engine levels the trader
 natively from the five tiers in that table -- like a villager -- so the script never touches a
 tier. The base components keep it put: a small collision box, no physics so it hangs motionless,
 immovable by knockback and piston, and a damage sensor that swallows every hit.
 
-Each table holds exactly one group (`vm:upgraded`) and each event adds only that one group, so
+Each table holds exactly one group (`tel_vending:upgraded`) and each event adds only that one group, so
 a trader can never carry two trade tables at once and a second Upgrade Kit simply finds none to
 add. The trade-table files themselves are
 produced by gen_trade_tables.py.
@@ -33,14 +33,14 @@ OUTPUT_DIR = os.path.join(MOD, "vending_villagers_bp", "entities")
 # The single component group: applying an Upgrade Kit swaps the trader's table for the cured
 # one. There is no `locked` group -- crafting the machine *is* the unlock, so a freshly placed
 # trader always trades at full price until a kit is applied.
-UPGRADED_GROUP = "vm:upgraded"
-UPGRADE_EVENT = "vm:apply_upgrade"
+UPGRADED_GROUP = "tel_vending:upgraded"
+UPGRADE_EVENT = "tel_vending:apply_upgrade"
 
 
 def trade_table_component(profession, table):
     return {
-        "display_name": "entity.vm:trader_{}.name".format(profession),
-        "table": "trading/vm/{}.json".format(table),
+        "display_name": "entity.tel_vending:trader_{}.name".format(profession),
+        "table": "trading/tel/vending/{}.json".format(table),
         "new_screen": True,
         "persist_trades": False,
     }
@@ -48,18 +48,18 @@ def trade_table_component(profession, table):
 
 def build_entity(profession):
     description = {
-        "identifier": "vm:trader_{}".format(profession),
+        "identifier": "tel_vending:trader_{}".format(profession),
         "is_spawnable": False,
         "is_summonable": True,
         "is_experimental": False,
     }
 
     # Small collision box, no physics (it hangs motionless inside the block), immovable by
-    # attacks and pistons, immune to damage. Private type_family vm_trader (owner 2026-11-11): lets entity
+    # attacks and pistons, immune to damage. Private type_family tel_vending_trader (owner 2026-11-11): lets entity
     # queries filter in the engine; vanilla mobs target only named families.
     # Not pushable = neither pushable_by_entity nor pushable_by_block (format 1.26.50+ rejects minecraft:pushable).
     components = {
-        "minecraft:type_family": {"family": ["vm_trader"]},
+        "minecraft:type_family": {"family": ["tel_vending_trader"]},
         "minecraft:collision_box": {"width": 0.9, "height": 0.9},
         "minecraft:knockback_resistance": {
             "value": 100,

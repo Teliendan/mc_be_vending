@@ -1,17 +1,17 @@
 {
   "features": [
     {
-      "id": "vm:upgrade_kit",
+      "id": "tel_vending:upgrade_kit",
       "slug": "upgrade_kit",
       "name": "Upgrade Kit",
       "kind": "item",
       "aliases": [],
       "nativeIds": [
-        "vm:upgrade_kit"
+        "tel_vending:upgrade_kit"
       ],
       "obtaining": [
         {
-          "id": "vm:upgrade_kit/obtain",
+          "id": "tel_vending:upgrade_kit/obtain",
           "kind": "crafting",
           "text": "Craft it at a crafting table from a Golden Apple, 2 Emeralds, 2 Gold Ingots, 2 Blaze Powder and a Fermented Spider Eye.",
           "related": []
@@ -21,38 +21,38 @@
       "evidence": [
         {
           "path": "vending_bp/items/upgrade_kit.json",
-          "sha256": "0a7885f08664bcf24b4fda90fef98336edb5738911dc43f0ab4232e317a4d43d"
+          "sha256": "1c6edf8ea9ac199cd985d5b79b69271d25c0143d0e8f88ebbd691b1207b6df51"
         },
         {
           "path": "vending_bp/recipes/upgrade_kit.json",
-          "sha256": "30c6ba8804d4b9c76cb2e482fcd9191bb75c77585cfa28f270fd124a7ff2cfda"
+          "sha256": "1b5d01228a900582f26d59caa03d2d9b4cbaf57ad7f8316fe64c30c567a7f48e"
         },
         {
           "path": "vending_bp/scripts/build_mode.js",
-          "sha256": "71fd3b1d1010ca59caff0027bdf9e75c3fb92276f1a0b903bff40ce633a4cdae"
+          "sha256": "bb2bda1a7efcef7bba2759c2da0f1f08427b416668049793189c1af749b84799"
         },
         {
           "path": "vending_bp/scripts/main.js",
-          "sha256": "3c71db07672b044aa89bdf0824f1dcc177600abb27fb056e758d42c9f941576e"
+          "sha256": "b0dab3469a8c71d77dcc12914e872900789e6e9d4adbf51c35c015dea8e2bb05"
         },
         {
           "path": "vending_bp/scripts/messages.js",
-          "sha256": "a361f1c58ce7ca86f86c9e0d6f07ede4402c47e54bdb7cb701067b53b31a0ad9"
+          "sha256": "12ed5d018692f0967033f4e9f0378719a9ddb8f2d79c2c0750e8b6957fb710b1"
         }
       ]
     },
     {
-      "id": "vm:shulker_core",
+      "id": "tel_vending:shulker_core",
       "slug": "shulker_core",
       "name": "Shulker Core",
       "kind": "item",
       "aliases": [],
       "nativeIds": [
-        "vm:shulker_core"
+        "tel_vending:shulker_core"
       ],
       "obtaining": [
         {
-          "id": "vm:shulker_core/obtain",
+          "id": "tel_vending:shulker_core/obtain",
           "kind": "crafting",
           "text": "Craft it at a crafting table from 9 Shulker Shells.",
           "related": []
@@ -62,27 +62,27 @@
       "evidence": [
         {
           "path": "vending_shulker_bp/items/shulker_core.json",
-          "sha256": "99d42b32ce8c3633b5b84c6b58bb9181f8dcb145df35100708899148509e81b0"
+          "sha256": "c7f1d7209bc3c282bdaa6cf4b663b6728fec111c2d16fd1edb09340ce8f46ebe"
         },
         {
           "path": "vending_shulker_bp/recipes/shulker_core.json",
-          "sha256": "3fd3432f278a1233ebb7afc68d29c9ab903fbe7867ba802997d859edfe9e9f00"
+          "sha256": "2272c3cd875947c38e72270f9ff8862b89421b6cb2ae64a37770ab00eef91fa2"
         }
       ]
     },
     {
-      "id": "vm:machine_shulker",
+      "id": "tel_vending:machine_shulker",
       "slug": "machine_shulker",
       "name": "Shulker Machine",
       "kind": "block",
       "aliases": [],
       "nativeIds": [
-        "vm:machine_shulker",
-        "vm:trader_shulker"
+        "tel_vending:machine_shulker",
+        "tel_vending:trader_shulker"
       ],
       "obtaining": [
         {
-          "id": "vm:machine_shulker/obtain",
+          "id": "tel_vending:machine_shulker/obtain",
           "kind": "crafting",
           "text": "Craft it at a crafting table from a Shulker Core and a Chest, plus 3 Blocks of Emerald, 2 Blocks of Gold and 2 Blocks of Iron. Craft the Shulker Core from 9 Shulker Shells.",
           "related": []
@@ -92,31 +92,31 @@
       "evidence": [
         {
           "path": "vending_shulker_bp/blocks/machine_shulker.json",
-          "sha256": "49a77207fe5d182ce79c3ee9f37ab243bb9b47f49aedfec940eb1a2b0c401664"
+          "sha256": "54730636bfcdb82b701b437e9f821b2ea4cd92e33be18ff43fc6f44845633ca8"
         },
         {
           "path": "vending_shulker_bp/entities/trader_shulker.json",
-          "sha256": "d496a387bf6cffbce7e95f3d491942c0f0262188751a2c96c8af0f51c69efcd0"
+          "sha256": "f97b9155b526a107202cc8e312d31402ed4ae21a7ca1f315a847496ffd1d10d9"
         },
         {
           "path": "vending_shulker_bp/recipes/machine_shulker.json",
-          "sha256": "d32eb35157cdd0ac6689aa4e8b060a10bce971d553ef9ef183cf6bc418bd8db0"
+          "sha256": "cb99d7b1d837c8044b8d58cca5b703942946c2b30d0279b415c64c2028f828c0"
         }
       ]
     },
     {
-      "id": "vm:machine_armorer",
+      "id": "tel_vending:machine_armorer",
       "slug": "machine_armorer",
       "name": "Armorer Machine",
       "kind": "block",
       "aliases": [],
       "nativeIds": [
-        "vm:machine_armorer",
-        "vm:trader_armorer"
+        "tel_vending:machine_armorer",
+        "tel_vending:trader_armorer"
       ],
       "obtaining": [
         {
-          "id": "vm:machine_armorer/obtain",
+          "id": "tel_vending:machine_armorer/obtain",
           "kind": "crafting",
           "text": "Craft it at a crafting table from a Blast Furnace and an Iron Chestplate, plus 3 Blocks of Emerald, 2 Blocks of Gold and 2 Blocks of Iron.",
           "related": []
@@ -126,31 +126,31 @@
       "evidence": [
         {
           "path": "vending_villagers_bp/blocks/machine_armorer.json",
-          "sha256": "20fb9bf1f968ac72c4617d05cbd30e628e4fb9a56fd6380c9ebb2f7842573b36"
+          "sha256": "d0c13d9dcd78aa41be0bf72204628a1d52b377f5b8f1e042071316464b3aba36"
         },
         {
           "path": "vending_villagers_bp/entities/trader_armorer.json",
-          "sha256": "81a4b5a6ea333fc759a1969c9096d2dc5657d9ea1f7f659ca3b049f956c70264"
+          "sha256": "bb60dca81a6a050f0180eefdac273bca7b3f54dc3825ce1ee27d3cff73ee0203"
         },
         {
           "path": "vending_villagers_bp/recipes/machine_armorer.json",
-          "sha256": "33f3693f01604c1e93036375838b0850d17b48021d4842acb8706ecd41d92fa2"
+          "sha256": "7cbc7398baaa7637dbee7b4e0caa5d3168839b3271f9f508f177e360b5396fb2"
         }
       ]
     },
     {
-      "id": "vm:machine_butcher",
+      "id": "tel_vending:machine_butcher",
       "slug": "machine_butcher",
       "name": "Butcher Machine",
       "kind": "block",
       "aliases": [],
       "nativeIds": [
-        "vm:machine_butcher",
-        "vm:trader_butcher"
+        "tel_vending:machine_butcher",
+        "tel_vending:trader_butcher"
       ],
       "obtaining": [
         {
-          "id": "vm:machine_butcher/obtain",
+          "id": "tel_vending:machine_butcher/obtain",
           "kind": "crafting",
           "text": "Craft it at a crafting table from a Smoker and a Cooked Porkchop, plus 3 Blocks of Emerald, 2 Blocks of Gold and 2 Blocks of Iron.",
           "related": []
@@ -160,31 +160,31 @@
       "evidence": [
         {
           "path": "vending_villagers_bp/blocks/machine_butcher.json",
-          "sha256": "be4cfd341b9024e62b54843864f2fcf689b9b818ad30663321620763692bb484"
+          "sha256": "7883eb79c2644c0b6d8fe6b1bb405dca6ea78d18f938dd10483b133e0d82016a"
         },
         {
           "path": "vending_villagers_bp/entities/trader_butcher.json",
-          "sha256": "cb1eb5a834bf3c601593fc9a06874128bebe0cf885539202569751b5e7e31f8d"
+          "sha256": "9a414fa90bf26571fafa484c15ffb825ca166fb859d83fecf15e161d68932551"
         },
         {
           "path": "vending_villagers_bp/recipes/machine_butcher.json",
-          "sha256": "fec20d55f9532652277ba95c1d4be33bb3e7a69e07573ce9d789a4317e945954"
+          "sha256": "be98da112b7dfd498dd6d449d355d4c4b20a5866c0af98b8933eaff7feec3263"
         }
       ]
     },
     {
-      "id": "vm:machine_cartographer",
+      "id": "tel_vending:machine_cartographer",
       "slug": "machine_cartographer",
       "name": "Cartographer Machine",
       "kind": "block",
       "aliases": [],
       "nativeIds": [
-        "vm:machine_cartographer",
-        "vm:trader_cartographer"
+        "tel_vending:machine_cartographer",
+        "tel_vending:trader_cartographer"
       ],
       "obtaining": [
         {
-          "id": "vm:machine_cartographer/obtain",
+          "id": "tel_vending:machine_cartographer/obtain",
           "kind": "crafting",
           "text": "Craft it at a crafting table from a Cartography Table and an Empty Map, plus 3 Blocks of Emerald, 2 Blocks of Gold and 2 Blocks of Iron.",
           "related": []
@@ -194,31 +194,31 @@
       "evidence": [
         {
           "path": "vending_villagers_bp/blocks/machine_cartographer.json",
-          "sha256": "88e77c52db47b17cdb4f66d12749e14330b1d671789ca0f3c1338e0b1cc37f59"
+          "sha256": "888e7d482ab86a440400516114e8680805a7fe9b2041bc6a09b09a7b48b9027b"
         },
         {
           "path": "vending_villagers_bp/entities/trader_cartographer.json",
-          "sha256": "8aa74e4734e7bddd2807f4306bc63d972ab7c2c723ae86f99ef832c26d5cd4ae"
+          "sha256": "4d4c020f8d66ff368ab9254d3362fa1f0c68bc59469a64761e7ae094d31fb41c"
         },
         {
           "path": "vending_villagers_bp/recipes/machine_cartographer.json",
-          "sha256": "3561343bd117512dcd0309d1c9820057a890e490bee93c9d6dbac1660347ca31"
+          "sha256": "b05ac28bd03c767b15d2a28262ad89a460289cb030adf604323c56a366ab19b8"
         }
       ]
     },
     {
-      "id": "vm:machine_cleric",
+      "id": "tel_vending:machine_cleric",
       "slug": "machine_cleric",
       "name": "Cleric Machine",
       "kind": "block",
       "aliases": [],
       "nativeIds": [
-        "vm:machine_cleric",
-        "vm:trader_cleric"
+        "tel_vending:machine_cleric",
+        "tel_vending:trader_cleric"
       ],
       "obtaining": [
         {
-          "id": "vm:machine_cleric/obtain",
+          "id": "tel_vending:machine_cleric/obtain",
           "kind": "crafting",
           "text": "Craft it at a crafting table from a Brewing Stand and an Ender Pearl, plus 3 Blocks of Emerald, 2 Blocks of Gold and 2 Blocks of Iron.",
           "related": []
@@ -228,31 +228,31 @@
       "evidence": [
         {
           "path": "vending_villagers_bp/blocks/machine_cleric.json",
-          "sha256": "0518cb66ca3683b1224182d32b16d6f56da15502f519016ad3963805d82ed2d6"
+          "sha256": "cc2914a3258e680ca1162e953303eddb8bb5d62b772ae5e1d2f909ec362307d4"
         },
         {
           "path": "vending_villagers_bp/entities/trader_cleric.json",
-          "sha256": "6e6b3676e5508458f51b0a79f07662db5db8d9ca3dd9b629e2e53d8e34a2338f"
+          "sha256": "e9e176c16ce2a68b2529e44e17d60625145b48c9b35459f3b991c1c9fb011bfc"
         },
         {
           "path": "vending_villagers_bp/recipes/machine_cleric.json",
-          "sha256": "83fa749b1872621d4dda158b6b0865ffdcc9fff3a7ab5cc7865535594bf43bfa"
+          "sha256": "bd41218278f2027c35e5fcbb77e976b8e6c2141f4db90b5789c6e4fc626ce5ac"
         }
       ]
     },
     {
-      "id": "vm:machine_farmer",
+      "id": "tel_vending:machine_farmer",
       "slug": "machine_farmer",
       "name": "Farmer Machine",
       "kind": "block",
       "aliases": [],
       "nativeIds": [
-        "vm:machine_farmer",
-        "vm:trader_farmer"
+        "tel_vending:machine_farmer",
+        "tel_vending:trader_farmer"
       ],
       "obtaining": [
         {
-          "id": "vm:machine_farmer/obtain",
+          "id": "tel_vending:machine_farmer/obtain",
           "kind": "crafting",
           "text": "Craft it at a crafting table from a Composter and 1 Bread, plus 3 Blocks of Emerald, 2 Blocks of Gold and 2 Blocks of Iron.",
           "related": []
@@ -262,31 +262,31 @@
       "evidence": [
         {
           "path": "vending_villagers_bp/blocks/machine_farmer.json",
-          "sha256": "8db560532eb254b02ea41993396e133fc4c19f9685142bbee5ea9154572d6737"
+          "sha256": "bbcaadd9b1586bef490f651e3998605098d4044cfb21d82f2ade09633f08cf52"
         },
         {
           "path": "vending_villagers_bp/entities/trader_farmer.json",
-          "sha256": "e662b911044b88fd59ce7261a60cdc552fd0ce02717952d4ee2f7536b290ae74"
+          "sha256": "c920449b23749924e1ba9ce4cc50568722bb3f9857155f3ab8e3472b0fe64934"
         },
         {
           "path": "vending_villagers_bp/recipes/machine_farmer.json",
-          "sha256": "89aea19d07dc12d0fbaa3d7ed743ef48a60532b06464a2538d9a992c626c2225"
+          "sha256": "eb89f0a37f1df130cd7d2bdcf939f4a129c0411cbf7a634871d73abe0d3dfca1"
         }
       ]
     },
     {
-      "id": "vm:machine_fisherman",
+      "id": "tel_vending:machine_fisherman",
       "slug": "machine_fisherman",
       "name": "Fisherman Machine",
       "kind": "block",
       "aliases": [],
       "nativeIds": [
-        "vm:machine_fisherman",
-        "vm:trader_fisherman"
+        "tel_vending:machine_fisherman",
+        "tel_vending:trader_fisherman"
       ],
       "obtaining": [
         {
-          "id": "vm:machine_fisherman/obtain",
+          "id": "tel_vending:machine_fisherman/obtain",
           "kind": "crafting",
           "text": "Craft it at a crafting table from a Barrel and a Fishing Rod, plus 3 Blocks of Emerald, 2 Blocks of Gold and 2 Blocks of Iron.",
           "related": []
@@ -296,31 +296,31 @@
       "evidence": [
         {
           "path": "vending_villagers_bp/blocks/machine_fisherman.json",
-          "sha256": "20d684662969c5343a1b6e6a95260fbdebc853a563b4a682efd9c6c8429ce6f3"
+          "sha256": "6b821ad8acc79fb041042e0fd20e36cf2c2aa0e92943636e4fc432e80f59e618"
         },
         {
           "path": "vending_villagers_bp/entities/trader_fisherman.json",
-          "sha256": "4ff9f61b556d2c47426dafb7d95ce3b6890c375c0046942f03ec933c02541ce5"
+          "sha256": "54a2720dcfa0404961ef5c5c6211b2745570144118be508a71d875ac8176c0e0"
         },
         {
           "path": "vending_villagers_bp/recipes/machine_fisherman.json",
-          "sha256": "f3ad9e4f799b980b9f6d879f7cccd75fda3abef9f54f2f96fce1b34d069b391f"
+          "sha256": "a2f13e97540696637324710c44a8878e6c3f4563db8925c75d4a6df1b60db9e7"
         }
       ]
     },
     {
-      "id": "vm:machine_fletcher",
+      "id": "tel_vending:machine_fletcher",
       "slug": "machine_fletcher",
       "name": "Fletcher Machine",
       "kind": "block",
       "aliases": [],
       "nativeIds": [
-        "vm:machine_fletcher",
-        "vm:trader_fletcher"
+        "tel_vending:machine_fletcher",
+        "tel_vending:trader_fletcher"
       ],
       "obtaining": [
         {
-          "id": "vm:machine_fletcher/obtain",
+          "id": "tel_vending:machine_fletcher/obtain",
           "kind": "crafting",
           "text": "Craft it at a crafting table from a Fletching Table and an Arrow, plus 3 Blocks of Emerald, 2 Blocks of Gold and 2 Blocks of Iron.",
           "related": []
@@ -330,31 +330,31 @@
       "evidence": [
         {
           "path": "vending_villagers_bp/blocks/machine_fletcher.json",
-          "sha256": "7498cf795e9933210378dc5d493cb33de365937e0d3745eb030afd31abb52704"
+          "sha256": "0efcbd1daca26b8a98fe0db24fc39162045e33fd722e68e8809ae1a71626b193"
         },
         {
           "path": "vending_villagers_bp/entities/trader_fletcher.json",
-          "sha256": "48c08eb7506ad05154662651d2c4b167220c5f80ceebd8f51c452a2a61bb51ad"
+          "sha256": "09ef5d7e79c027abaa052b527d7a04d12cdfc7b15840dd11c04ac20998047412"
         },
         {
           "path": "vending_villagers_bp/recipes/machine_fletcher.json",
-          "sha256": "047e90740f2a8efb1a7b5585edc34709b65d42e487cab5a805561a6287776010"
+          "sha256": "3c5a4461761e68e7934ec061ea1f1f5f4a2e8fb28c3bda79de1f9a894bd8b643"
         }
       ]
     },
     {
-      "id": "vm:machine_leather_worker",
+      "id": "tel_vending:machine_leather_worker",
       "slug": "machine_leather_worker",
       "name": "Leather Worker Machine",
       "kind": "block",
       "aliases": [],
       "nativeIds": [
-        "vm:machine_leather_worker",
-        "vm:trader_leather_worker"
+        "tel_vending:machine_leather_worker",
+        "tel_vending:trader_leather_worker"
       ],
       "obtaining": [
         {
-          "id": "vm:machine_leather_worker/obtain",
+          "id": "tel_vending:machine_leather_worker/obtain",
           "kind": "crafting",
           "text": "Craft it at a crafting table from a Cauldron and a Leather Tunic, plus 3 Blocks of Emerald, 2 Blocks of Gold and 2 Blocks of Iron.",
           "related": []
@@ -364,31 +364,31 @@
       "evidence": [
         {
           "path": "vending_villagers_bp/blocks/machine_leather_worker.json",
-          "sha256": "dedf66b38fa89c3b938d8efc734dc060b18b2052ea6e8ccd9dceddbd7fb3f0b4"
+          "sha256": "390ada77ffd9e0bc033eec3c45b4cc49a29b65c2ebacfb3faa549479d5393a65"
         },
         {
           "path": "vending_villagers_bp/entities/trader_leather_worker.json",
-          "sha256": "b4acd0ed2a368d5a40438f1c323588321ae225e8ebb9b52cf155fb372d71b628"
+          "sha256": "3b7ee76e8f663fdc67d7614abd41dddf216961a9afb36e991836ae172057ecd9"
         },
         {
           "path": "vending_villagers_bp/recipes/machine_leather_worker.json",
-          "sha256": "f54ea239a33f71c4f3043743b356642c1e572ba9b2d3315ab2580045d8abfc0c"
+          "sha256": "3b0dbbba78eea66052eae89cc626fd535d25cee547a22d16f36ed899f4f870cd"
         }
       ]
     },
     {
-      "id": "vm:machine_librarian",
+      "id": "tel_vending:machine_librarian",
       "slug": "machine_librarian",
       "name": "Librarian Machine",
       "kind": "block",
       "aliases": [],
       "nativeIds": [
-        "vm:machine_librarian",
-        "vm:trader_librarian"
+        "tel_vending:machine_librarian",
+        "tel_vending:trader_librarian"
       ],
       "obtaining": [
         {
-          "id": "vm:machine_librarian/obtain",
+          "id": "tel_vending:machine_librarian/obtain",
           "kind": "crafting",
           "text": "Craft it at a crafting table from a Lectern and a Book, plus 3 Blocks of Emerald, 2 Blocks of Gold and 2 Blocks of Iron.",
           "related": []
@@ -398,31 +398,31 @@
       "evidence": [
         {
           "path": "vending_villagers_bp/blocks/machine_librarian.json",
-          "sha256": "ebb10260e231109f688bbcbada121300dc391ef453df48c03147f75e101ead56"
+          "sha256": "1cb8446ee2beab434bccef1c20b82248e389e1de7a95a20d35abbeef287bc877"
         },
         {
           "path": "vending_villagers_bp/entities/trader_librarian.json",
-          "sha256": "1dfd5bc2e0c0161264841ed59fc942eeac0bd93c9ee013ce0027870c24c612b1"
+          "sha256": "8b94306d6636dea09f07fb1bf9d99a133d846b07777bff9f9923b662429ff2cc"
         },
         {
           "path": "vending_villagers_bp/recipes/machine_librarian.json",
-          "sha256": "369368afffbcb8a0f7060da26c1d5616860d5adcb8eabb2e2df7e0d9bde4d520"
+          "sha256": "d80060600864bfd42fe30f1b550a8728b972933e4af73ca67bd5964834364704"
         }
       ]
     },
     {
-      "id": "vm:machine_shepherd",
+      "id": "tel_vending:machine_shepherd",
       "slug": "machine_shepherd",
       "name": "Shepherd Machine",
       "kind": "block",
       "aliases": [],
       "nativeIds": [
-        "vm:machine_shepherd",
-        "vm:trader_shepherd"
+        "tel_vending:machine_shepherd",
+        "tel_vending:trader_shepherd"
       ],
       "obtaining": [
         {
-          "id": "vm:machine_shepherd/obtain",
+          "id": "tel_vending:machine_shepherd/obtain",
           "kind": "crafting",
           "text": "Craft it at a crafting table from a Loom and 1 White Wool, plus 3 Blocks of Emerald, 2 Blocks of Gold and 2 Blocks of Iron.",
           "related": []
@@ -432,31 +432,31 @@
       "evidence": [
         {
           "path": "vending_villagers_bp/blocks/machine_shepherd.json",
-          "sha256": "6cf04ea749e3f371c85ed526fb136b105452a43f689e9484e988a5dd20c42afe"
+          "sha256": "494473c92ae1aeb09d1dd8a92f4d02ed631ef7e82e4258d7b3258e32e235a708"
         },
         {
           "path": "vending_villagers_bp/entities/trader_shepherd.json",
-          "sha256": "f34b0be09545fa1bf4ed3d44b7be2f332ac4dcdc1e0ebdf14c4ac262946e9634"
+          "sha256": "539cb209027b1f62ca2fcdba3b55bb5e1b9e7e7440251091c77c3b3d1074bfdb"
         },
         {
           "path": "vending_villagers_bp/recipes/machine_shepherd.json",
-          "sha256": "f86af659176af02e371f3c88c1383eb0a82dfa34e8788bafc68a23fe1f7e9ae0"
+          "sha256": "d2ef52c8c057a27f03e2ef0809bb0951e296120458ff0ed3911efc94e739e8bb"
         }
       ]
     },
     {
-      "id": "vm:machine_stone_mason",
+      "id": "tel_vending:machine_stone_mason",
       "slug": "machine_stone_mason",
       "name": "Stone Mason Machine",
       "kind": "block",
       "aliases": [],
       "nativeIds": [
-        "vm:machine_stone_mason",
-        "vm:trader_stone_mason"
+        "tel_vending:machine_stone_mason",
+        "tel_vending:trader_stone_mason"
       ],
       "obtaining": [
         {
-          "id": "vm:machine_stone_mason/obtain",
+          "id": "tel_vending:machine_stone_mason/obtain",
           "kind": "crafting",
           "text": "Craft it at a crafting table from a Stonecutter and a Brick, plus 3 Blocks of Emerald, 2 Blocks of Gold and 2 Blocks of Iron.",
           "related": []
@@ -466,31 +466,31 @@
       "evidence": [
         {
           "path": "vending_villagers_bp/blocks/machine_stone_mason.json",
-          "sha256": "a0afffeae8571d2eed100e8b1eccf9b47d5706f56581d10604e6946a435a2fc7"
+          "sha256": "2bf156eebf9d79d2e679985add7d336bedcf81e77a5a80a979a6afbc04d6b2df"
         },
         {
           "path": "vending_villagers_bp/entities/trader_stone_mason.json",
-          "sha256": "7a6a80a1b740665d11856c3ee62828a524c56c770deefa4d7761bd7289d303fa"
+          "sha256": "c0a1630f58a3d0a5533fd8f9ba44cc15fdafd0b24a6a0f90a9c06c5fc0dead16"
         },
         {
           "path": "vending_villagers_bp/recipes/machine_stone_mason.json",
-          "sha256": "d5b4877390f74b68e1d870d236bf59062f7901b1b6fc5d8b81166db2d3bd8b6f"
+          "sha256": "1842163c4c460b8db43417411f4f21df32738cd470ea240ce559dd67e03aa7ab"
         }
       ]
     },
     {
-      "id": "vm:machine_tool_smith",
+      "id": "tel_vending:machine_tool_smith",
       "slug": "machine_tool_smith",
       "name": "Tool Smith Machine",
       "kind": "block",
       "aliases": [],
       "nativeIds": [
-        "vm:machine_tool_smith",
-        "vm:trader_tool_smith"
+        "tel_vending:machine_tool_smith",
+        "tel_vending:trader_tool_smith"
       ],
       "obtaining": [
         {
-          "id": "vm:machine_tool_smith/obtain",
+          "id": "tel_vending:machine_tool_smith/obtain",
           "kind": "crafting",
           "text": "Craft it at a crafting table from a Smithing Table and an Iron Pickaxe, plus 3 Blocks of Emerald, 2 Blocks of Gold and 2 Blocks of Iron.",
           "related": []
@@ -500,31 +500,31 @@
       "evidence": [
         {
           "path": "vending_villagers_bp/blocks/machine_tool_smith.json",
-          "sha256": "fa8e3cda118bd77cb942727e015d3adcc66737a46c8adb805fa90be2680ead7e"
+          "sha256": "68650f85fb778d42113cd0cfaf73e682c6f8142a883dadb5ec6c4c43b9969825"
         },
         {
           "path": "vending_villagers_bp/entities/trader_tool_smith.json",
-          "sha256": "9c95ecd35c35521f479c8dc3677f90bec49c6dd0bbe1764ea44f9c69c460ce34"
+          "sha256": "4cf96553bbc273672bfcd933e0fce54a0affdc3d1cbc11c6fd7c60e8a6158189"
         },
         {
           "path": "vending_villagers_bp/recipes/machine_tool_smith.json",
-          "sha256": "41a4aae0ac36f1b869fe01d3782178333831e1e3d2765ccc640ab227a21c6e33"
+          "sha256": "cddd0f3a4e7c425aede378cecb71730bc4bc01f0e26aafe0f047364f0f8e12f4"
         }
       ]
     },
     {
-      "id": "vm:machine_weapon_smith",
+      "id": "tel_vending:machine_weapon_smith",
       "slug": "machine_weapon_smith",
       "name": "Weapon Smith Machine",
       "kind": "block",
       "aliases": [],
       "nativeIds": [
-        "vm:machine_weapon_smith",
-        "vm:trader_weapon_smith"
+        "tel_vending:machine_weapon_smith",
+        "tel_vending:trader_weapon_smith"
       ],
       "obtaining": [
         {
-          "id": "vm:machine_weapon_smith/obtain",
+          "id": "tel_vending:machine_weapon_smith/obtain",
           "kind": "crafting",
           "text": "Craft it at a crafting table from a Grindstone and an Iron Sword, plus 3 Blocks of Emerald, 2 Blocks of Gold and 2 Blocks of Iron.",
           "related": []
@@ -534,31 +534,31 @@
       "evidence": [
         {
           "path": "vending_villagers_bp/blocks/machine_weapon_smith.json",
-          "sha256": "044a7bc9a1ebf984f7be4904d77c3c5cda260af238ecc87f462b296388ad9b4d"
+          "sha256": "b53cd14acff458cbac6ff2f437b9e48394f8641e99791104a8d6bfbdbeb400fd"
         },
         {
           "path": "vending_villagers_bp/entities/trader_weapon_smith.json",
-          "sha256": "31c1cd62f72013b556f133f5f2eb1c3ed837340fc434ef5aef1e0ee498f12406"
+          "sha256": "ca79f69d65d6157908a0f0d1a74bb18d827a4ef7a27694a16b7fb4af70f4c5ef"
         },
         {
           "path": "vending_villagers_bp/recipes/machine_weapon_smith.json",
-          "sha256": "70326a5371803d2ebf436326bbfc7706a1e4d243a0aeeba1c01ca7409256874f"
+          "sha256": "f4be45182dc254067671b3c6041c0a859da990d578055cbc00bf407375d3052c"
         }
       ]
     },
     {
-      "id": "vm:machine_wandering_trader",
+      "id": "tel_vending:machine_wandering_trader",
       "slug": "machine_wandering_trader",
       "name": "Wandering Trader Machine",
       "kind": "block",
       "aliases": [],
       "nativeIds": [
-        "vm:machine_wandering_trader",
-        "vm:trader_wandering_trader"
+        "tel_vending:machine_wandering_trader",
+        "tel_vending:trader_wandering_trader"
       ],
       "obtaining": [
         {
-          "id": "vm:machine_wandering_trader/obtain",
+          "id": "tel_vending:machine_wandering_trader/obtain",
           "kind": "crafting",
           "text": "Craft it at a crafting table from a Bundle and a Lead, plus 3 Blocks of Emerald, 2 Blocks of Gold and 2 Blocks of Iron.",
           "related": []
@@ -568,31 +568,31 @@
       "evidence": [
         {
           "path": "vending_wandering_bp/blocks/machine_wandering_trader.json",
-          "sha256": "7b2ab5412f4dee9fa7d650819f097dc9980fb8f4f26800a8f474ceb5eeb163b0"
+          "sha256": "01745b0159f9ceadeb5426d9f8692810b39046c7742b53fcaacbd794182c2061"
         },
         {
           "path": "vending_wandering_bp/entities/trader_wandering_trader.json",
-          "sha256": "954fa46973aeca3741eb8864e6947859b943042bd02ec327c6850c288ce0d368"
+          "sha256": "a049c493a45306117fca2310a8f75bb25283a104e14d751cd422802a6c049c96"
         },
         {
           "path": "vending_wandering_bp/recipes/machine_wandering_trader.json",
-          "sha256": "83d385bc5a6527cb5645d78e82e94ce2b21b640394861423e0327228f8383223"
+          "sha256": "858b5796ff17ba44072d7cdf5f07fe32a12040f5650d6211c16c5d426fdcee27"
         }
       ]
     },
     {
-      "id": "vm:machine_loot_overworld",
+      "id": "tel_vending:machine_loot_overworld",
       "slug": "machine_loot_overworld",
       "name": "Overworld Loot Machine",
       "kind": "block",
       "aliases": [],
       "nativeIds": [
-        "vm:machine_loot_overworld",
-        "vm:trader_loot_overworld"
+        "tel_vending:machine_loot_overworld",
+        "tel_vending:trader_loot_overworld"
       ],
       "obtaining": [
         {
-          "id": "vm:machine_loot_overworld/obtain",
+          "id": "tel_vending:machine_loot_overworld/obtain",
           "kind": "crafting",
           "text": "Craft it at a crafting table from a Bone Block and a Carved Pumpkin, plus 3 Blocks of Emerald, 2 Blocks of Gold and 2 Blocks of Iron.",
           "related": []
@@ -602,31 +602,31 @@
       "evidence": [
         {
           "path": "vending_loot_bp/blocks/machine_loot_overworld.json",
-          "sha256": "47f3b485aa5d4f43ea39c96f600f3959959c23ac8a0675a1ee5b39f270578d62"
+          "sha256": "a590755b6fb614222c49d6a90d27fa0648899e16ee0e27e9a0cd2e579bf014c1"
         },
         {
           "path": "vending_loot_bp/entities/trader_loot_overworld.json",
-          "sha256": "62a530afef6741c2c32bf00cf2d287cc2a6d21856f17922f2c02df212bb97946"
+          "sha256": "b555ac994ffaf3cabc1cc41eb09624b9c7c32eeafe923b11da99f414848d24d0"
         },
         {
           "path": "vending_loot_bp/recipes/machine_loot_overworld.json",
-          "sha256": "f4dbd8bb82e7b6ab944fc813bcbf96d65ebd2a726750c8967977626328fa90d0"
+          "sha256": "980122dccc12988fdaa62e72172617b1d33e5bb8d19a31af1d4bec07456efa20"
         }
       ]
     },
     {
-      "id": "vm:machine_loot_nether",
+      "id": "tel_vending:machine_loot_nether",
       "slug": "machine_loot_nether",
       "name": "Nether Loot Machine",
       "kind": "block",
       "aliases": [],
       "nativeIds": [
-        "vm:machine_loot_nether",
-        "vm:trader_loot_nether"
+        "tel_vending:machine_loot_nether",
+        "tel_vending:trader_loot_nether"
       ],
       "obtaining": [
         {
-          "id": "vm:machine_loot_nether/obtain",
+          "id": "tel_vending:machine_loot_nether/obtain",
           "kind": "crafting",
           "text": "Craft it at a crafting table from 1 Red Nether Bricks and a Magma Block, plus 3 Blocks of Emerald, 2 Blocks of Gold and 2 Blocks of Iron.",
           "related": []
@@ -636,31 +636,31 @@
       "evidence": [
         {
           "path": "vending_loot_bp/blocks/machine_loot_nether.json",
-          "sha256": "34a8774494e7e013ed0ab06923b393747cfdedc5b4fa54867b33bfd01e86747f"
+          "sha256": "a95629e9c39ecb983ca17c1658afb78980fc52f201534cdee695f2650c564735"
         },
         {
           "path": "vending_loot_bp/entities/trader_loot_nether.json",
-          "sha256": "40962c48e9c4cfc9549282b7b606b8e50abe2a5b90c83c764a2a9578da51d0b4"
+          "sha256": "3c0d858ae71c4a8e808cbdde5a72b4a9debf5d4719f4ab9cfd6f9d5266f6176c"
         },
         {
           "path": "vending_loot_bp/recipes/machine_loot_nether.json",
-          "sha256": "746ab407c5fb3a6af6114ccd2fca4cb3e67db76483b80c6dfc319a3dcd4590fe"
+          "sha256": "96ef2f58aa9180d3a53cadbc887399ef57d13b33e55ae59bc00ba880b8dab896"
         }
       ]
     },
     {
-      "id": "vm:machine_loot_trial",
+      "id": "tel_vending:machine_loot_trial",
       "slug": "machine_loot_trial",
       "name": "Trial Loot Machine",
       "kind": "block",
       "aliases": [],
       "nativeIds": [
-        "vm:machine_loot_trial",
-        "vm:trader_loot_trial"
+        "tel_vending:machine_loot_trial",
+        "tel_vending:trader_loot_trial"
       ],
       "obtaining": [
         {
-          "id": "vm:machine_loot_trial/obtain",
+          "id": "tel_vending:machine_loot_trial/obtain",
           "kind": "crafting",
           "text": "Craft it at a crafting table from a Trial Key and a Copper Grate, plus 3 Blocks of Emerald, 2 Blocks of Gold and 2 Blocks of Iron.",
           "related": []
@@ -670,31 +670,31 @@
       "evidence": [
         {
           "path": "vending_loot_bp/blocks/machine_loot_trial.json",
-          "sha256": "4b6522aaec95f7cbf36ed8f67d3fcd9e635a102570df4f54e524035ebd35ef1c"
+          "sha256": "4c0e816a7aba5fd947a8cb77bb2bda70b7ee86f37d7b9fc10f70760895aaae86"
         },
         {
           "path": "vending_loot_bp/entities/trader_loot_trial.json",
-          "sha256": "bbf8945b257e2c7fdb35b64fcb2793ade9c292774106e5ec0f135f7c88049e84"
+          "sha256": "be0a3fbfb036a6fc27fcae99a886bb173b68f672ff0af995467919efa89f21a3"
         },
         {
           "path": "vending_loot_bp/recipes/machine_loot_trial.json",
-          "sha256": "bc4fd33d4a7c8647e209f0d4e47b9f586673ec98cf31365c6ec6bff8fb15a941"
+          "sha256": "0edb090ae47cf01d1672a8965e0e24f9509eb2133aa9422f722662dad9587ba9"
         }
       ]
     },
     {
-      "id": "vm:machine_loot_end",
+      "id": "tel_vending:machine_loot_end",
       "slug": "machine_loot_end",
       "name": "End Loot Machine",
       "kind": "block",
       "aliases": [],
       "nativeIds": [
-        "vm:machine_loot_end",
-        "vm:trader_loot_end"
+        "tel_vending:machine_loot_end",
+        "tel_vending:trader_loot_end"
       ],
       "obtaining": [
         {
-          "id": "vm:machine_loot_end/obtain",
+          "id": "tel_vending:machine_loot_end/obtain",
           "kind": "crafting",
           "text": "Craft it at a crafting table from a Shulker Shell and an End Crystal, plus 3 Blocks of Emerald, 2 Blocks of Gold and 2 Blocks of Iron.",
           "related": []
@@ -704,15 +704,15 @@
       "evidence": [
         {
           "path": "vending_loot_bp/blocks/machine_loot_end.json",
-          "sha256": "e9182b9e4a1a16a24432029cb68d3f3bc56867d58891bba617902ba1d51c7628"
+          "sha256": "1cefc498ea617c79584cf5b267c6f2115d92a48ccef0223b2f0016dd9d533695"
         },
         {
           "path": "vending_loot_bp/entities/trader_loot_end.json",
-          "sha256": "11f9f943f6bee8bbd5f0198788dcba748aaeac01f0ae25cf3c608f440487459f"
+          "sha256": "aa9b0e84a63ab3326010ed72327644f3c5f0d721359938fba519e62081599da2"
         },
         {
           "path": "vending_loot_bp/recipes/machine_loot_end.json",
-          "sha256": "c15db17aa3dc0050a7c22796b16447d3b9c9344d4f6f846a3077ec98e7e9a902"
+          "sha256": "a757338191f44a32fb5979bd7f876d8549a56b8bb3ac3ef54ddf08427da40646"
         }
       ]
     }

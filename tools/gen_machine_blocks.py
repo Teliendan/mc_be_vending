@@ -1,7 +1,7 @@
 r"""Generate the 13 vending-machine block definitions, one custom block per profession.
 
-Each machine is ONE custom block, vm:machine_<prof>, that occupies two stacked
-positions through a block state, vm:half: 0 (the solid, selectable, breakable
+Each machine is ONE custom block, tel_vending:machine_<prof>, that occupies two stacked
+positions through a block state, tel_vending:half: 0 (the solid, selectable, breakable
 base) and 1 (the upper half). The upper half keeps full collision and normally
 drops its selection box so clicks reach the invisible trader. The core script
 temporarily exposes a full selection box while crouching to allow native block
@@ -17,7 +17,7 @@ it faces.
 
 The textures are shortnames from RP/textures/terrain_texture.json, never file
 paths, and each must have a PNG behind it in mods/vending/vending_rp/
-textures/blocks/. A shortname with no PNG renders as the purple-black missing
+textures/tel/vending/. A shortname with no PNG renders as the purple-black missing
 block, and verify_addon.py will not tell you, so this tool checks every PNG is on
 disk before it writes a single file -- the same discipline gen_machine_models.py
 uses for its vanilla sprite names.
@@ -53,11 +53,11 @@ PROFESSIONS = [
 ]
 
 TEXTURE_ROOT = os.path.join(MOD, "vending_rp",
-                            "textures", "blocks")
+                            "textures", "tel", "vending")
 
 
 def _sprite_png(shortname):
-    return os.path.join(TEXTURE_ROOT, shortname + ".png")
+    return os.path.join(TEXTURE_ROOT, shortname.removeprefix("tel_vending:") + ".png")
 
 
 def verify_textures():
@@ -66,8 +66,8 @@ def verify_textures():
     A missing PNG is silent until the block reads as the purple-black missing
     texture in-game; catch it here where the file name is in hand.
     """
-    names = ["vm_machine_body", "vm_machine_top"]
-    names += ["vm_machine_head_{}".format(p) for p in PROFESSIONS]
+    names = ["tel_vending:machine_body", "tel_vending:machine_top"]
+    names += ["tel_vending:machine_head_{}".format(p) for p in PROFESSIONS]
     names += [n + "_upgraded" for n in names]  # the Upgrade Kit swaps every texture
     missing = [n for n in names if not os.path.exists(_sprite_png(n))]
     if missing:
@@ -80,7 +80,7 @@ def verify_textures():
 
 
 def build(profession):
-    """Return the vm:machine_<prof> block definition for one profession.
+    """Return the tel_vending:machine_<prof> block definition for one profession.
 
     Base components describe the solid, mineable lower half; the permutation
     rewrites the upper half so the crosshair reaches the trader inside.
@@ -94,13 +94,13 @@ def build(profession):
         "format_version": "1.26.70",
         "minecraft:block": {
             "description": {
-                "identifier": "vm:machine_{}".format(profession),
+                "identifier": "tel_vending:machine_{}".format(profession),
                 "menu_category": {"category": "items"},
-                "states": {"vm:half": [0, 1], "vm:upgraded": [False, True],
-                           "vm:build_mode": [False, True]},
+                "states": {"tel_vending:half": [0, 1], "tel_vending:upgraded": [False, True],
+                           "tel_vending:build_mode": [False, True]},
             },
             "components": {
-                "vm:machine": {},
+                "tel_vending:machine": {},
                 "minecraft:tags": ["minecraft:is_pickaxe_item_destructible"],
                 "minecraft:flammable": False,
                 "minecraft:liquid_detection": {"detection_rules": [{
@@ -108,63 +108,63 @@ def build(profession):
                 "minecraft:destructible_by_mining": {"base_time_to_destroy": 8},
                 "minecraft:destructible_by_explosion": {"explosion_resistance": 1200},
                 "minecraft:movable": {"movement_type": "immovable"},
-                "minecraft:loot": "loot_tables/blocks/machine_{}.json".format(profession),
+                "minecraft:loot": "loot_tables/tel/vending/blocks/machine_{}.json".format(profession),
                 "minecraft:map_color": "#999999",
                 "minecraft:geometry": "minecraft:geometry.full_block",
                 "minecraft:redstone_conductivity": {"redstone_conductor": True},
                 "minecraft:instrument_sound": {"up": "note.iron_xylophone"},
                 "minecraft:sound": {"sound": "iron"},
                 "minecraft:material_instances": {
-                    "*": {"texture": "vm_machine_body", "render_method": "opaque"},
+                    "*": {"texture": "tel_vending:machine_body", "render_method": "opaque"},
                 },
                 "minecraft:item_visual": {
                     "geometry": {"identifier": "minecraft:geometry.full_block"},
                     "material_instances": {
-                        "*": {"texture": "vm_machine_head_{}".format(profession),
+                        "*": {"texture": "tel_vending:machine_head_{}".format(profession),
                               "render_method": "opaque"},
                     },
                 },
             },
             "permutations": [
                 {
-                    "condition": "q.block_state('vm:half') == 1",
+                    "condition": "q.block_state('tel_vending:half') == 1",
                     "components": {
                         "minecraft:selection_box": False,
                         "minecraft:destructible_by_mining": False,
-                        "minecraft:loot": "loot_tables/blocks/machine_upper_empty.json",
+                        "minecraft:loot": "loot_tables/tel/vending/blocks/machine_upper_empty.json",
                     },
                 },
                 {
-                    "condition": "q.block_state('vm:half') == 1 && q.block_state('vm:build_mode')",
+                    "condition": "q.block_state('tel_vending:half') == 1 && q.block_state('tel_vending:build_mode')",
                     "components": {"minecraft:selection_box": {
                         "origin": [-8, 0, -8], "size": [16, 16, 16],
                     }},
                 },
                 {
-                    "condition": "q.block_state('vm:half') == 0 && q.block_state('vm:upgraded')",
+                    "condition": "q.block_state('tel_vending:half') == 0 && q.block_state('tel_vending:upgraded')",
                     "components": {
                         "minecraft:material_instances": {
-                            "*": {"texture": "vm_machine_body_upgraded", "render_method": "opaque"},
+                            "*": {"texture": "tel_vending:machine_body_upgraded", "render_method": "opaque"},
                         },
                     },
                 },
                 {
-                    "condition": "q.block_state('vm:half') == 1 && !q.block_state('vm:upgraded')",
+                    "condition": "q.block_state('tel_vending:half') == 1 && !q.block_state('tel_vending:upgraded')",
                     "components": {
                         "minecraft:material_instances": {
-                            "*": {"texture": "vm_machine_head_{}".format(profession),
+                            "*": {"texture": "tel_vending:machine_head_{}".format(profession),
                                   "render_method": "opaque"},
-                            "up": {"texture": "vm_machine_top", "render_method": "opaque"},
+                            "up": {"texture": "tel_vending:machine_top", "render_method": "opaque"},
                         },
                     },
                 },
                 {
-                    "condition": "q.block_state('vm:half') == 1 && q.block_state('vm:upgraded')",
+                    "condition": "q.block_state('tel_vending:half') == 1 && q.block_state('tel_vending:upgraded')",
                     "components": {
                         "minecraft:material_instances": {
-                            "*": {"texture": "vm_machine_head_{}_upgraded".format(profession),
+                            "*": {"texture": "tel_vending:machine_head_{}_upgraded".format(profession),
                                   "render_method": "opaque"},
-                            "up": {"texture": "vm_machine_top_upgraded", "render_method": "opaque"},
+                            "up": {"texture": "tel_vending:machine_top_upgraded", "render_method": "opaque"},
                         },
                     },
                 },
@@ -175,11 +175,11 @@ def build(profession):
 
 def write_machine_loot(pack_root, profession):
     """Only the base owns one item; native explosion decay retains its context."""
-    loot_dir = os.path.join(pack_root, "loot_tables", "blocks")
+    loot_dir = os.path.join(pack_root, "loot_tables", "tel", "vending", "blocks")
     os.makedirs(loot_dir, exist_ok=True)
     tables = {
         "machine_" + profession: {"pools": [{"rolls": 1, "entries": [{
-            "type": "item", "name": "vm:machine_" + profession,
+            "type": "item", "name": "tel_vending:machine_" + profession,
             "functions": [{"function": "explosion_decay"}],
         }]}]},
         "machine_upper_empty": {"pools": [{"rolls": 1, "entries": [{"type": "empty"}]}]},
@@ -200,10 +200,10 @@ def material_policy(profession):
             "source": "reference/vanilla/current/resource_packs/vanilla_1.21.60/blocks.json (iron_block sound iron); BP minecraft:sound so no shared RP blocks.json entry names a block of an optional pack"}},
         "harvest": "One native base-owned machine item; explicit empty upper loot. Upper-only loss uses support-collapse context; Creative cleanup drops nothing. Owner 2026-10-10: collect with any tool or hand; no required tool.",
         "loot_checks": {
-            "loot_tables/blocks/machine_" + profession + ".json": {
+            "loot_tables/tel/vending/blocks/machine_" + profession + ".json": {
                 "counterpart": "minecraft:iron_block", "explosion_decay": True,
                 "source": "references/harvest-explosion-loot.md; docs/VANILLA_PARITY.md: native decay and one base-owned item."},
-            "loot_tables/blocks/machine_upper_empty.json": {
+            "loot_tables/tel/vending/blocks/machine_upper_empty.json": {
                 "counterpart": "minecraft:wooden_door", "explosion_decay": False,
                 "source": "Paired-block one-item ownership; docs/VANILLA_PARITY.md.",
                 "reason": "Manually paired machines: only the base owns loot; upper-only loss destroys a surviving base natively."},
@@ -211,7 +211,7 @@ def material_policy(profession):
         "reason": "Preserve deliberate protected trader lifecycle: mining 8, resistance 1200, upper half cannot be mined independently.",
         "overrides": {"minecraft:destructible_by_mining": {"base_time_to_destroy": 8},
                       "minecraft:destructible_by_explosion": {"explosion_resistance": 1200}},
-        "permutations": {"q.block_state('vm:half') == 1": {
+        "permutations": {"q.block_state('tel_vending:half') == 1": {
             "reason": "Only the base owns loot; the upper half is not independently mineable.",
             "overrides": {"minecraft:destructible_by_mining": False}}},
     }
@@ -241,7 +241,7 @@ def main():
     else:
         policy = {"schema_version": 1, "blocks": {}}
     for profession in PROFESSIONS:
-        entry = policy["blocks"].setdefault("vm:machine_" + profession, material_policy(profession))
+        entry = policy["blocks"].setdefault("tel_vending:machine_" + profession, material_policy(profession))
         checks = entry.setdefault("property_checks", {})
         for key in ("minecraft:instrument_sound", "minecraft:sound"):
             checks[key] = material_policy(profession)["property_checks"][key]

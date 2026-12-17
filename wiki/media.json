@@ -1,26 +1,26 @@
 [
   {
-    "id": "vm:upgrade_kit/icon",
-    "featureId": "vm:upgrade_kit",
-    "source": "vending_rp/textures/items/vm_upgrade_kit.png",
+    "id": "tel_vending:upgrade_kit/icon",
+    "featureId": "tel_vending:upgrade_kit",
+    "source": "vending_rp/textures/tel/vending/upgrade_kit.png",
     "kind": "item",
     "alt": "Upgrade Kit"
   },
   {
-    "id": "vm:shulker_core/icon",
-    "featureId": "vm:shulker_core",
-    "source": "vending_rp/textures/items/vm_shulker_core.png",
+    "id": "tel_vending:shulker_core/icon",
+    "featureId": "tel_vending:shulker_core",
+    "source": "vending_rp/textures/tel/vending/shulker_core.png",
     "kind": "item",
     "alt": "Shulker Core"
   },
   {
-    "id": "vm:machine_shulker/icon",
-    "featureId": "vm:machine_shulker",
-    "source": "vending_rp/textures/blocks/vm_machine_head_shulker.png",
+    "id": "tel_vending:machine_shulker/icon",
+    "featureId": "tel_vending:machine_shulker",
+    "source": "vending_rp/textures/tel/vending/machine_head_shulker.png",
     "kind": "texture",
     "alt": "Shulker Machine",
     "render": {
-      "blockId": "vm:machine_shulker",
+      "blockId": "tel_vending:machine_shulker",
       "parts": [
         {
           "offset": [
@@ -29,7 +29,7 @@
             0
           ],
           "states": {
-            "vm:half": 0
+            "tel_vending:half": 0
           }
         },
         {
@@ -39,7 +39,7 @@
             0
           ],
           "states": {
-            "vm:half": 1
+            "tel_vending:half": 1
           }
         }
       ],
@@ -47,26 +47,26 @@
         "placed": {
           "label": "Placed machine",
           "states": {
-            "vm:upgraded": false
+            "tel_vending:upgraded": false
           }
         },
         "upgraded": {
           "label": "Upgraded machine",
           "states": {
-            "vm:upgraded": true
+            "tel_vending:upgraded": true
           }
         }
       }
     }
   },
   {
-    "id": "vm:machine_armorer/icon",
-    "featureId": "vm:machine_armorer",
-    "source": "vending_rp/textures/blocks/vm_machine_head_armorer.png",
+    "id": "tel_vending:machine_armorer/icon",
+    "featureId": "tel_vending:machine_armorer",
+    "source": "vending_rp/textures/tel/vending/machine_head_armorer.png",
     "kind": "texture",
     "alt": "Armorer Machine",
     "render": {
-      "blockId": "vm:machine_armorer",
+      "blockId": "tel_vending:machine_armorer",
       "parts": [
         {
           "offset": [
@@ -75,7 +75,7 @@
             0
           ],
           "states": {
-            "vm:half": 0
+            "tel_vending:half": 0
           }
         },
         {
@@ -85,7 +85,7 @@
             0
           ],
           "states": {
-            "vm:half": 1
+            "tel_vending:half": 1
           }
         }
       ],
@@ -93,26 +93,26 @@
         "placed": {
           "label": "Placed machine",
           "states": {
-            "vm:upgraded": false
+            "tel_vending:upgraded": false
           }
         },
         "upgraded": {
           "label": "Upgraded machine",
           "states": {
-            "vm:upgraded": true
+            "tel_vending:upgraded": true
           }
         }
       }
     }
   },
   {
-    "id": "vm:machine_butcher/icon",
-    "featureId": "vm:machine_butcher",
-    "source": "vending_rp/textures/blocks/vm_machine_head_butcher.png",
+    "id": "tel_vending:machine_butcher/icon",
+    "featureId": "tel_vending:machine_butcher",
+    "source": "vending_rp/textures/tel/vending/machine_head_butcher.png",
     "kind": "texture",
     "alt": "Butcher Machine",
     "render": {
-      "blockId": "vm:machine_butcher",
+      "blockId": "tel_vending:machine_butcher",
       "parts": [
         {
           "offset": [
@@ -121,7 +121,7 @@
             0
           ],
           "states": {
-            "vm:half": 0
+            "tel_vending:half": 0
           }
         },
         {
@@ -131,7 +131,7 @@
             0
           ],
           "states": {
-            "vm:half": 1
+            "tel_vending:half": 1
           }
         }
       ],
@@ -139,26 +139,26 @@
         "placed": {
           "label": "Placed machine",
           "states": {
-            "vm:upgraded": false
+            "tel_vending:upgraded": false
           }
         },
         "upgraded": {
           "label": "Upgraded machine",
           "states": {
-            "vm:upgraded": true
+            "tel_vending:upgraded": true
           }
         }
       }
     }
   },
   {
-    "id": "vm:machine_cartographer/icon",
-    "featureId": "vm:machine_cartographer",
-    "source": "vending_rp/textures/blocks/vm_machine_head_cartographer.png",
+    "id": "tel_vending:machine_cartographer/icon",
+    "featureId": "tel_vending:machine_cartographer",
+    "source": "vending_rp/textures/tel/vending/machine_head_cartographer.png",
     "kind": "texture",
     "alt": "Cartographer Machine",
     "render": {
-      "blockId": "vm:machine_cartographer",
+      "blockId": "tel_vending:machine_cartographer",
       "parts": [
         {
           "offset": [
@@ -167,7 +167,7 @@
             0
           ],
           "states": {
-            "vm:half": 0
+            "tel_vending:half": 0
           }
         },
         {
@@ -177,7 +177,7 @@
             0
           ],
           "states": {
-            "vm:half": 1
+            "tel_vending:half": 1
           }
         }
       ],
@@ -185,26 +185,26 @@
         "placed": {
           "label": "Placed machine",
           "states": {
-            "vm:upgraded": false
+            "tel_vending:upgraded": false
           }
         },
         "upgraded": {
           "label": "Upgraded machine",
           "states": {
-            "vm:upgraded": true
+            "tel_vending:upgraded": true
           }
         }
       }
     }
   },
   {
-    "id": "vm:machine_cleric/icon",
-    "featureId": "vm:machine_cleric",
-    "source": "vending_rp/textures/blocks/vm_machine_head_cleric.png",
+    "id": "tel_vending:machine_cleric/icon",
+    "featureId": "tel_vending:machine_cleric",
+    "source": "vending_rp/textures/tel/vending/machine_head_cleric.png",
     "kind": "texture",
     "alt": "Cleric Machine",
     "render": {
-      "blockId": "vm:machine_cleric",
+      "blockId": "tel_vending:machine_cleric",
       "parts": [
         {
           "offset": [
@@ -213,7 +213,7 @@
             0
           ],
           "states": {
-            "vm:half": 0
+            "tel_vending:half": 0
           }
         },
         {
@@ -223,7 +223,7 @@
             0
           ],
           "states": {
-            "vm:half": 1
+            "tel_vending:half": 1
           }
         }
       ],
@@ -231,26 +231,26 @@
         "placed": {
           "label": "Placed machine",
           "states": {
-            "vm:upgraded": false
+            "tel_vending:upgraded": false
           }
         },
         "upgraded": {
           "label": "Upgraded machine",
           "states": {
-            "vm:upgraded": true
+            "tel_vending:upgraded": true
           }
         }
       }
     }
   },
   {
-    "id": "vm:machine_farmer/icon",
-    "featureId": "vm:machine_farmer",
-    "source": "vending_rp/textures/blocks/vm_machine_head_farmer.png",
+    "id": "tel_vending:machine_farmer/icon",
+    "featureId": "tel_vending:machine_farmer",
+    "source": "vending_rp/textures/tel/vending/machine_head_farmer.png",
     "kind": "texture",
     "alt": "Farmer Machine",
     "render": {
-      "blockId": "vm:machine_farmer",
+      "blockId": "tel_vending:machine_farmer",
       "parts": [
         {
           "offset": [
@@ -259,7 +259,7 @@
             0
           ],
           "states": {
-            "vm:half": 0
+            "tel_vending:half": 0
           }
         },
         {
@@ -269,7 +269,7 @@
             0
           ],
           "states": {
-            "vm:half": 1
+            "tel_vending:half": 1
           }
         }
       ],
@@ -277,26 +277,26 @@
         "placed": {
           "label": "Placed machine",
           "states": {
-            "vm:upgraded": false
+            "tel_vending:upgraded": false
           }
         },
         "upgraded": {
           "label": "Upgraded machine",
           "states": {
-            "vm:upgraded": true
+            "tel_vending:upgraded": true
           }
         }
       }
     }
   },
   {
-    "id": "vm:machine_fisherman/icon",
-    "featureId": "vm:machine_fisherman",
-    "source": "vending_rp/textures/blocks/vm_machine_head_fisherman.png",
+    "id": "tel_vending:machine_fisherman/icon",
+    "featureId": "tel_vending:machine_fisherman",
+    "source": "vending_rp/textures/tel/vending/machine_head_fisherman.png",
     "kind": "texture",
     "alt": "Fisherman Machine",
     "render": {
-      "blockId": "vm:machine_fisherman",
+      "blockId": "tel_vending:machine_fisherman",
       "parts": [
         {
           "offset": [
@@ -305,7 +305,7 @@
             0
           ],
           "states": {
-            "vm:half": 0
+            "tel_vending:half": 0
           }
         },
         {
@@ -315,7 +315,7 @@
             0
           ],
           "states": {
-            "vm:half": 1
+            "tel_vending:half": 1
           }
         }
       ],
@@ -323,26 +323,26 @@
         "placed": {
           "label": "Placed machine",
           "states": {
-            "vm:upgraded": false
+            "tel_vending:upgraded": false
           }
         },
         "upgraded": {
           "label": "Upgraded machine",
           "states": {
-            "vm:upgraded": true
+            "tel_vending:upgraded": true
           }
         }
       }
     }
   },
   {
-    "id": "vm:machine_fletcher/icon",
-    "featureId": "vm:machine_fletcher",
-    "source": "vending_rp/textures/blocks/vm_machine_head_fletcher.png",
+    "id": "tel_vending:machine_fletcher/icon",
+    "featureId": "tel_vending:machine_fletcher",
+    "source": "vending_rp/textures/tel/vending/machine_head_fletcher.png",
     "kind": "texture",
     "alt": "Fletcher Machine",
     "render": {
-      "blockId": "vm:machine_fletcher",
+      "blockId": "tel_vending:machine_fletcher",
       "parts": [
         {
           "offset": [
@@ -351,7 +351,7 @@
             0
           ],
           "states": {
-            "vm:half": 0
+            "tel_vending:half": 0
           }
         },
         {
@@ -361,7 +361,7 @@
             0
           ],
           "states": {
-            "vm:half": 1
+            "tel_vending:half": 1
           }
         }
       ],
@@ -369,26 +369,26 @@
         "placed": {
           "label": "Placed machine",
           "states": {
-            "vm:upgraded": false
+            "tel_vending:upgraded": false
           }
         },
         "upgraded": {
           "label": "Upgraded machine",
           "states": {
-            "vm:upgraded": true
+            "tel_vending:upgraded": true
           }
         }
       }
     }
   },
   {
-    "id": "vm:machine_leather_worker/icon",
-    "featureId": "vm:machine_leather_worker",
-    "source": "vending_rp/textures/blocks/vm_machine_head_leather_worker.png",
+    "id": "tel_vending:machine_leather_worker/icon",
+    "featureId": "tel_vending:machine_leather_worker",
+    "source": "vending_rp/textures/tel/vending/machine_head_leather_worker.png",
     "kind": "texture",
     "alt": "Leather Worker Machine",
     "render": {
-      "blockId": "vm:machine_leather_worker",
+      "blockId": "tel_vending:machine_leather_worker",
       "parts": [
         {
           "offset": [
@@ -397,7 +397,7 @@
             0
           ],
           "states": {
-            "vm:half": 0
+            "tel_vending:half": 0
           }
         },
         {
@@ -407,7 +407,7 @@
             0
           ],
           "states": {
-            "vm:half": 1
+            "tel_vending:half": 1
           }
         }
       ],
@@ -415,26 +415,26 @@
         "placed": {
           "label": "Placed machine",
           "states": {
-            "vm:upgraded": false
+            "tel_vending:upgraded": false
           }
         },
         "upgraded": {
           "label": "Upgraded machine",
           "states": {
-            "vm:upgraded": true
+            "tel_vending:upgraded": true
           }
         }
       }
     }
   },
   {
-    "id": "vm:machine_librarian/icon",
-    "featureId": "vm:machine_librarian",
-    "source": "vending_rp/textures/blocks/vm_machine_head_librarian.png",
+    "id": "tel_vending:machine_librarian/icon",
+    "featureId": "tel_vending:machine_librarian",
+    "source": "vending_rp/textures/tel/vending/machine_head_librarian.png",
     "kind": "texture",
     "alt": "Librarian Machine",
     "render": {
-      "blockId": "vm:machine_librarian",
+      "blockId": "tel_vending:machine_librarian",
       "parts": [
         {
           "offset": [
@@ -443,7 +443,7 @@
             0
           ],
           "states": {
-            "vm:half": 0
+            "tel_vending:half": 0
           }
         },
         {
@@ -453,7 +453,7 @@
             0
           ],
           "states": {
-            "vm:half": 1
+            "tel_vending:half": 1
           }
         }
       ],
@@ -461,26 +461,26 @@
         "placed": {
           "label": "Placed machine",
           "states": {
-            "vm:upgraded": false
+            "tel_vending:upgraded": false
           }
         },
         "upgraded": {
           "label": "Upgraded machine",
           "states": {
-            "vm:upgraded": true
+            "tel_vending:upgraded": true
           }
         }
       }
     }
   },
   {
-    "id": "vm:machine_shepherd/icon",
-    "featureId": "vm:machine_shepherd",
-    "source": "vending_rp/textures/blocks/vm_machine_head_shepherd.png",
+    "id": "tel_vending:machine_shepherd/icon",
+    "featureId": "tel_vending:machine_shepherd",
+    "source": "vending_rp/textures/tel/vending/machine_head_shepherd.png",
     "kind": "texture",
     "alt": "Shepherd Machine",
     "render": {
-      "blockId": "vm:machine_shepherd",
+      "blockId": "tel_vending:machine_shepherd",
       "parts": [
         {
           "offset": [
@@ -489,7 +489,7 @@
             0
           ],
           "states": {
-            "vm:half": 0
+            "tel_vending:half": 0
           }
         },
         {
@@ -499,7 +499,7 @@
             0
           ],
           "states": {
-            "vm:half": 1
+            "tel_vending:half": 1
           }
         }
       ],
@@ -507,26 +507,26 @@
         "placed": {
           "label": "Placed machine",
           "states": {
-            "vm:upgraded": false
+            "tel_vending:upgraded": false
           }
         },
         "upgraded": {
           "label": "Upgraded machine",
           "states": {
-            "vm:upgraded": true
+            "tel_vending:upgraded": true
           }
         }
       }
     }
   },
   {
-    "id": "vm:machine_stone_mason/icon",
-    "featureId": "vm:machine_stone_mason",
-    "source": "vending_rp/textures/blocks/vm_machine_head_stone_mason.png",
+    "id": "tel_vending:machine_stone_mason/icon",
+    "featureId": "tel_vending:machine_stone_mason",
+    "source": "vending_rp/textures/tel/vending/machine_head_stone_mason.png",
     "kind": "texture",
     "alt": "Stone Mason Machine",
     "render": {
-      "blockId": "vm:machine_stone_mason",
+      "blockId": "tel_vending:machine_stone_mason",
       "parts": [
         {
           "offset": [
@@ -535,7 +535,7 @@
             0
           ],
           "states": {
-            "vm:half": 0
+            "tel_vending:half": 0
           }
         },
         {
@@ -545,7 +545,7 @@
             0
           ],
           "states": {
-            "vm:half": 1
+            "tel_vending:half": 1
           }
         }
       ],
@@ -553,26 +553,26 @@
         "placed": {
           "label": "Placed machine",
           "states": {
-            "vm:upgraded": false
+            "tel_vending:upgraded": false
           }
         },
         "upgraded": {
           "label": "Upgraded machine",
           "states": {
-            "vm:upgraded": true
+            "tel_vending:upgraded": true
           }
         }
       }
     }
   },
   {
-    "id": "vm:machine_tool_smith/icon",
-    "featureId": "vm:machine_tool_smith",
-    "source": "vending_rp/textures/blocks/vm_machine_head_tool_smith.png",
+    "id": "tel_vending:machine_tool_smith/icon",
+    "featureId": "tel_vending:machine_tool_smith",
+    "source": "vending_rp/textures/tel/vending/machine_head_tool_smith.png",
     "kind": "texture",
     "alt": "Tool Smith Machine",
     "render": {
-      "blockId": "vm:machine_tool_smith",
+      "blockId": "tel_vending:machine_tool_smith",
       "parts": [
         {
           "offset": [
@@ -581,7 +581,7 @@
             0
           ],
           "states": {
-            "vm:half": 0
+            "tel_vending:half": 0
           }
         },
         {
@@ -591,7 +591,7 @@
             0
           ],
           "states": {
-            "vm:half": 1
+            "tel_vending:half": 1
           }
         }
       ],
@@ -599,26 +599,26 @@
         "placed": {
           "label": "Placed machine",
           "states": {
-            "vm:upgraded": false
+            "tel_vending:upgraded": false
           }
         },
         "upgraded": {
           "label": "Upgraded machine",
           "states": {
-            "vm:upgraded": true
+            "tel_vending:upgraded": true
           }
         }
       }
     }
   },
   {
-    "id": "vm:machine_weapon_smith/icon",
-    "featureId": "vm:machine_weapon_smith",
-    "source": "vending_rp/textures/blocks/vm_machine_head_weapon_smith.png",
+    "id": "tel_vending:machine_weapon_smith/icon",
+    "featureId": "tel_vending:machine_weapon_smith",
+    "source": "vending_rp/textures/tel/vending/machine_head_weapon_smith.png",
     "kind": "texture",
     "alt": "Weapon Smith Machine",
     "render": {
-      "blockId": "vm:machine_weapon_smith",
+      "blockId": "tel_vending:machine_weapon_smith",
       "parts": [
         {
           "offset": [
@@ -627,7 +627,7 @@
             0
           ],
           "states": {
-            "vm:half": 0
+            "tel_vending:half": 0
           }
         },
         {
@@ -637,7 +637,7 @@
             0
           ],
           "states": {
-            "vm:half": 1
+            "tel_vending:half": 1
           }
         }
       ],
@@ -645,26 +645,26 @@
         "placed": {
           "label": "Placed machine",
           "states": {
-            "vm:upgraded": false
+            "tel_vending:upgraded": false
           }
         },
         "upgraded": {
           "label": "Upgraded machine",
           "states": {
-            "vm:upgraded": true
+            "tel_vending:upgraded": true
           }
         }
       }
     }
   },
   {
-    "id": "vm:machine_wandering_trader/icon",
-    "featureId": "vm:machine_wandering_trader",
-    "source": "vending_rp/textures/blocks/vm_machine_head_wandering_trader.png",
+    "id": "tel_vending:machine_wandering_trader/icon",
+    "featureId": "tel_vending:machine_wandering_trader",
+    "source": "vending_rp/textures/tel/vending/machine_head_wandering_trader.png",
     "kind": "texture",
     "alt": "Wandering Trader Machine",
     "render": {
-      "blockId": "vm:machine_wandering_trader",
+      "blockId": "tel_vending:machine_wandering_trader",
       "parts": [
         {
           "offset": [
@@ -673,7 +673,7 @@
             0
           ],
           "states": {
-            "vm:half": 0
+            "tel_vending:half": 0
           }
         },
         {
@@ -683,7 +683,7 @@
             0
           ],
           "states": {
-            "vm:half": 1
+            "tel_vending:half": 1
           }
         }
       ],
@@ -691,26 +691,26 @@
         "placed": {
           "label": "Placed machine",
           "states": {
-            "vm:upgraded": false
+            "tel_vending:upgraded": false
           }
         },
         "upgraded": {
           "label": "Upgraded machine",
           "states": {
-            "vm:upgraded": true
+            "tel_vending:upgraded": true
           }
         }
       }
     }
   },
   {
-    "id": "vm:machine_loot_overworld/icon",
-    "featureId": "vm:machine_loot_overworld",
-    "source": "vending_rp/textures/blocks/vm_machine_head_loot_overworld.png",
+    "id": "tel_vending:machine_loot_overworld/icon",
+    "featureId": "tel_vending:machine_loot_overworld",
+    "source": "vending_rp/textures/tel/vending/machine_head_loot_overworld.png",
     "kind": "texture",
     "alt": "Overworld Loot Machine",
     "render": {
-      "blockId": "vm:machine_loot_overworld",
+      "blockId": "tel_vending:machine_loot_overworld",
       "parts": [
         {
           "offset": [
@@ -719,7 +719,7 @@
             0
           ],
           "states": {
-            "vm:half": 0
+            "tel_vending:half": 0
           }
         },
         {
@@ -729,7 +729,7 @@
             0
           ],
           "states": {
-            "vm:half": 1
+            "tel_vending:half": 1
           }
         }
       ],
@@ -737,26 +737,26 @@
         "placed": {
           "label": "Placed machine",
           "states": {
-            "vm:upgraded": false
+            "tel_vending:upgraded": false
           }
         },
         "upgraded": {
           "label": "Upgraded machine",
           "states": {
-            "vm:upgraded": true
+            "tel_vending:upgraded": true
           }
         }
       }
     }
   },
   {
-    "id": "vm:machine_loot_nether/icon",
-    "featureId": "vm:machine_loot_nether",
-    "source": "vending_rp/textures/blocks/vm_machine_head_loot_nether.png",
+    "id": "tel_vending:machine_loot_nether/icon",
+    "featureId": "tel_vending:machine_loot_nether",
+    "source": "vending_rp/textures/tel/vending/machine_head_loot_nether.png",
     "kind": "texture",
     "alt": "Nether Loot Machine",
     "render": {
-      "blockId": "vm:machine_loot_nether",
+      "blockId": "tel_vending:machine_loot_nether",
       "parts": [
         {
           "offset": [
@@ -765,7 +765,7 @@
             0
           ],
           "states": {
-            "vm:half": 0
+            "tel_vending:half": 0
           }
         },
         {
@@ -775,7 +775,7 @@
             0
           ],
           "states": {
-            "vm:half": 1
+            "tel_vending:half": 1
           }
         }
       ],
@@ -783,26 +783,26 @@
         "placed": {
           "label": "Placed machine",
           "states": {
-            "vm:upgraded": false
+            "tel_vending:upgraded": false
           }
         },
         "upgraded": {
           "label": "Upgraded machine",
           "states": {
-            "vm:upgraded": true
+            "tel_vending:upgraded": true
           }
         }
       }
     }
   },
   {
-    "id": "vm:machine_loot_trial/icon",
-    "featureId": "vm:machine_loot_trial",
-    "source": "vending_rp/textures/blocks/vm_machine_head_loot_trial.png",
+    "id": "tel_vending:machine_loot_trial/icon",
+    "featureId": "tel_vending:machine_loot_trial",
+    "source": "vending_rp/textures/tel/vending/machine_head_loot_trial.png",
     "kind": "texture",
     "alt": "Trial Loot Machine",
     "render": {
-      "blockId": "vm:machine_loot_trial",
+      "blockId": "tel_vending:machine_loot_trial",
       "parts": [
         {
           "offset": [
@@ -811,7 +811,7 @@
             0
           ],
           "states": {
-            "vm:half": 0
+            "tel_vending:half": 0
           }
         },
         {
@@ -821,7 +821,7 @@
             0
           ],
           "states": {
-            "vm:half": 1
+            "tel_vending:half": 1
           }
         }
       ],
@@ -829,26 +829,26 @@
         "placed": {
           "label": "Placed machine",
           "states": {
-            "vm:upgraded": false
+            "tel_vending:upgraded": false
           }
         },
         "upgraded": {
           "label": "Upgraded machine",
           "states": {
-            "vm:upgraded": true
+            "tel_vending:upgraded": true
           }
         }
       }
     }
   },
   {
-    "id": "vm:machine_loot_end/icon",
-    "featureId": "vm:machine_loot_end",
-    "source": "vending_rp/textures/blocks/vm_machine_head_loot_end.png",
+    "id": "tel_vending:machine_loot_end/icon",
+    "featureId": "tel_vending:machine_loot_end",
+    "source": "vending_rp/textures/tel/vending/machine_head_loot_end.png",
     "kind": "texture",
     "alt": "End Loot Machine",
     "render": {
-      "blockId": "vm:machine_loot_end",
+      "blockId": "tel_vending:machine_loot_end",
       "parts": [
         {
           "offset": [
@@ -857,7 +857,7 @@
             0
           ],
           "states": {
-            "vm:half": 0
+            "tel_vending:half": 0
           }
         },
         {
@@ -867,7 +867,7 @@
             0
           ],
           "states": {
-            "vm:half": 1
+            "tel_vending:half": 1
           }
         }
       ],
@@ -875,13 +875,13 @@
         "placed": {
           "label": "Placed machine",
           "states": {
-            "vm:upgraded": false
+            "tel_vending:upgraded": false
           }
         },
         "upgraded": {
           "label": "Upgraded machine",
           "states": {
-            "vm:upgraded": true
+            "tel_vending:upgraded": true
           }
         }
       }

@@ -1,6 +1,6 @@
 # Vending Machines: development
 
-Villager-style vending machines: engine-levelled trade tables on invisible fixture entities. Namespace `vm:`.
+Villager-style vending machines: engine-levelled trade tables on invisible fixture entities. Namespace `tel_vending:` (was `vm:` up to 0.9.2; saved worlds: workspace `tools/migrate_world.py`).
 Design and owner decisions: [VANILLA_PARITY.md](VANILLA_PARITY.md); Loot Machines: [peaceful-machine.md](peaceful-machine.md).
 Doc index: [README.md](README.md).
 
@@ -13,7 +13,7 @@ One Core plus one data-only pack per feature, all sharing `vending_rp/`:
 | `vending_bp` | Core: `scripts/main.js`, `build_mode.js`, Upgrade Kit. Every feature pack depends on it. |
 | `vending_villagers_bp` | the 13 villager profession machines |
 | `vending_wandering_bp` | wandering trader machine |
-| `vending_shulker_bp` | shulker machine + `vm:shulker_core` |
+| `vending_shulker_bp` | shulker machine + `tel_vending:shulker_core` |
 | `vending_loot_bp` | the four Loot Machines (Overworld, Nether, Trial, End): mob loot a Peaceful world cannot produce |
 | `vending_rp` | shared resources |
 
@@ -32,7 +32,7 @@ order has run.
   `trade_sources.py` (game data), `gen_book_trades.py` + `enchantments.json` (librarian books) and the wandering, shulker and
   loot rules in `gen_extra_machines.py`.
 - `gen_machine_blocks.py`, `gen_machine_entities.py`, `gen_machine_recipes.py`: the 13 villager machines (blocks carry the
-  `vm:upgraded` state for the Upgrade Kit).
+  `tel_vending:upgraded` state for the Upgrade Kit).
 - `gen_machine_models.py`: their RP side (empty trader model, client entities, atlases, lang). It rewrites those shared files
   with the villager entries only; `build.py` runs `gen_extra_machines.py` after it.
 - `gen_extra_machines.py`: the non-villager feature packs (wandering trader, shulker, loot), built from the villager
@@ -85,8 +85,8 @@ Any combination of the four optional packs gives no "does not exist in the regis
 `block_materials.json`), and generators do not write `blocks.json`. No `minecraft:destruction_particles` is needed: break
 particles come from the material instances [in game].
 
-`vm:machine` stays registered in Core. With Core on and no machine pack the Content Log shows one "Block custom component
-'vm:machine' is not being used by a block" line: a documented exception (`vending_bp/verification_exceptions.json`, rule
+`tel_vending:machine` stays registered in Core. With Core on and no machine pack the Content Log shows one "Block custom component
+'tel_vending:machine' is not being used by a block" line: a documented exception (`vending_bp/verification_exceptions.json`, rule
 `block.component_unused`). Rejected: a hidden anchor block in Core (a permanent id reachable by `/give` and `/setblock`, plus
 name, wiki and policy surface, for a configuration that does nothing); world events (no synchronous placement cancel, no event
 for command or explosion destruction); registering the component in each feature pack (feature packs are data-only and two

@@ -9,7 +9,7 @@ from pathlib import Path
 from PIL import Image
 from make_machine_textures import GOLD_RAMP, EMERALD_RAMP, rgba
 
-BLOCKS = Path(__file__).resolve().parent.parent / "vending_rp/textures/blocks"
+BLOCKS = Path(__file__).resolve().parent.parent / "vending_rp/textures/tel/vending"
 
 # corner pixel, then its two neighbours along the edges
 CORNERS = {
@@ -36,6 +36,6 @@ def upgrade(src: Path) -> Path:
 
 
 if __name__ == "__main__":
-    sources = sorted(p for p in BLOCKS.glob("vm_machine_*.png") if not p.stem.endswith("_upgraded"))
+    sources = sorted(p for p in BLOCKS.glob("machine_*.png") if not p.stem.endswith("_upgraded"))
     for src in sources:
         print(upgrade(src).name)

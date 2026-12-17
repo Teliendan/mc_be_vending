@@ -27,7 +27,7 @@ Facts and pricing formula behind the rules: [peaceful-research.md](peaceful-rese
 
 ## Part 2 decisions
 
-- Name: "Loot Machine" in the "<X> Machine" pattern: Overworld / Nether / Trial / End Loot Machine, IDs `vm:machine_loot_<stage>`,
+- Name: "Loot Machine" in the "<X> Machine" pattern: Overworld / Nether / Trial / End Loot Machine, IDs `tel_vending:machine_loot_<stage>`,
   pack `vending_loot_bp`. One pack for all four, the same body as the other machines, only the glass item differs: Overworld
   bone, Nether blaze rod, Trial breeze rod, End nether star.
 - Recipe keeps `GTG / IWI / EEE`. T = what the machine sells (and is sold nowhere); W = the stage proof, which must be obtainable on

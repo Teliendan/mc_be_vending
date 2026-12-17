@@ -2,11 +2,11 @@
   "resource_pack_name": "vending_rp",
   "texture_name": "atlas.items",
   "texture_data": {
-    "vm_upgrade_kit": {
-      "textures": "textures/items/vm_upgrade_kit"
+    "tel_vending:upgrade_kit": {
+      "textures": "textures/tel/vending/upgrade_kit"
     },
-    "vm_shulker_core": {
-      "textures": "textures/items/vm_shulker_core"
+    "tel_vending:shulker_core": {
+      "textures": "textures/tel/vending/shulker_core"
     }
   }
 }

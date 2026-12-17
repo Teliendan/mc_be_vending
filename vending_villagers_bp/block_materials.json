@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "blocks": {
-    "vm:machine_armorer": {
+    "tel_vending:machine_armorer": {
       "profile": "metal_machine",
       "reason": "Preserve deliberate protected trader lifecycle: mining 8, resistance 1200, upper half cannot be mined independently.",
       "overrides": {
@@ -13,7 +13,7 @@
         }
       },
       "permutations": {
-        "q.block_state('vm:half') == 1": {
+        "q.block_state('tel_vending:half') == 1": {
           "reason": "Only the base owns loot; the upper half is not independently mineable.",
           "overrides": {
             "minecraft:destructible_by_mining": false
@@ -38,12 +38,12 @@
         }
       },
       "loot_checks": {
-        "loot_tables/blocks/machine_armorer.json": {
+        "loot_tables/tel/vending/blocks/machine_armorer.json": {
           "counterpart": "minecraft:iron_block",
           "source": "references/harvest-explosion-loot.md: native explosion_decay; one placed item owns the base, paired upper is empty. docs/VANILLA_PARITY.md.",
           "explosion_decay": true
         },
-        "loot_tables/blocks/machine_upper_empty.json": {
+        "loot_tables/tel/vending/blocks/machine_upper_empty.json": {
           "counterpart": "minecraft:wooden_door",
           "source": "Paired-block one-item ownership; docs/VANILLA_PARITY.md. Native vertical multi_block migration is outside this repair.",
           "reason": "Existing manually paired machine lifecycle: only the base owns the placed item; upper-only loss destroys surviving base natively.",
@@ -51,7 +51,7 @@
         }
       }
     },
-    "vm:machine_butcher": {
+    "tel_vending:machine_butcher": {
       "profile": "metal_machine",
       "reason": "Preserve deliberate protected trader lifecycle: mining 8, resistance 1200, upper half cannot be mined independently.",
       "overrides": {
@@ -63,7 +63,7 @@
         }
       },
       "permutations": {
-        "q.block_state('vm:half') == 1": {
+        "q.block_state('tel_vending:half') == 1": {
           "reason": "Only the base owns loot; the upper half is not independently mineable.",
           "overrides": {
             "minecraft:destructible_by_mining": false
@@ -88,12 +88,12 @@
         }
       },
       "loot_checks": {
-        "loot_tables/blocks/machine_butcher.json": {
+        "loot_tables/tel/vending/blocks/machine_butcher.json": {
           "counterpart": "minecraft:iron_block",
           "source": "references/harvest-explosion-loot.md: native explosion_decay; one placed item owns the base, paired upper is empty. docs/VANILLA_PARITY.md.",
           "explosion_decay": true
         },
-        "loot_tables/blocks/machine_upper_empty.json": {
+        "loot_tables/tel/vending/blocks/machine_upper_empty.json": {
           "counterpart": "minecraft:wooden_door",
           "source": "Paired-block one-item ownership; docs/VANILLA_PARITY.md. Native vertical multi_block migration is outside this repair.",
           "reason": "Existing manually paired machine lifecycle: only the base owns the placed item; upper-only loss destroys surviving base natively.",
@@ -101,7 +101,7 @@
         }
       }
     },
-    "vm:machine_cartographer": {
+    "tel_vending:machine_cartographer": {
       "profile": "metal_machine",
       "reason": "Preserve deliberate protected trader lifecycle: mining 8, resistance 1200, upper half cannot be mined independently.",
       "overrides": {
@@ -113,7 +113,7 @@
         }
       },
       "permutations": {
-        "q.block_state('vm:half') == 1": {
+        "q.block_state('tel_vending:half') == 1": {
           "reason": "Only the base owns loot; the upper half is not independently mineable.",
           "overrides": {
             "minecraft:destructible_by_mining": false
@@ -138,12 +138,12 @@
         }
       },
       "loot_checks": {
-        "loot_tables/blocks/machine_cartographer.json": {
+        "loot_tables/tel/vending/blocks/machine_cartographer.json": {
           "counterpart": "minecraft:iron_block",
           "source": "references/harvest-explosion-loot.md: native explosion_decay; one placed item owns the base, paired upper is empty. docs/VANILLA_PARITY.md.",
           "explosion_decay": true
         },
-        "loot_tables/blocks/machine_upper_empty.json": {
+        "loot_tables/tel/vending/blocks/machine_upper_empty.json": {
           "counterpart": "minecraft:wooden_door",
           "source": "Paired-block one-item ownership; docs/VANILLA_PARITY.md. Native vertical multi_block migration is outside this repair.",
           "reason": "Existing manually paired machine lifecycle: only the base owns the placed item; upper-only loss destroys surviving base natively.",
@@ -151,7 +151,7 @@
         }
       }
     },
-    "vm:machine_cleric": {
+    "tel_vending:machine_cleric": {
       "profile": "metal_machine",
       "reason": "Preserve deliberate protected trader lifecycle: mining 8, resistance 1200, upper half cannot be mined independently.",
       "overrides": {
@@ -163,7 +163,7 @@
         }
       },
       "permutations": {
-        "q.block_state('vm:half') == 1": {
+        "q.block_state('tel_vending:half') == 1": {
           "reason": "Only the base owns loot; the upper half is not independently mineable.",
           "overrides": {
             "minecraft:destructible_by_mining": false
@@ -188,12 +188,12 @@
         }
       },
       "loot_checks": {
-        "loot_tables/blocks/machine_cleric.json": {
+        "loot_tables/tel/vending/blocks/machine_cleric.json": {
           "counterpart": "minecraft:iron_block",
           "source": "references/harvest-explosion-loot.md: native explosion_decay; one placed item owns the base, paired upper is empty. docs/VANILLA_PARITY.md.",
           "explosion_decay": true
         },
-        "loot_tables/blocks/machine_upper_empty.json": {
+        "loot_tables/tel/vending/blocks/machine_upper_empty.json": {
           "counterpart": "minecraft:wooden_door",
           "source": "Paired-block one-item ownership; docs/VANILLA_PARITY.md. Native vertical multi_block migration is outside this repair.",
           "reason": "Existing manually paired machine lifecycle: only the base owns the placed item; upper-only loss destroys surviving base natively.",
@@ -201,7 +201,7 @@
         }
       }
     },
-    "vm:machine_farmer": {
+    "tel_vending:machine_farmer": {
       "profile": "metal_machine",
       "reason": "Preserve deliberate protected trader lifecycle: mining 8, resistance 1200, upper half cannot be mined independently.",
       "overrides": {
@@ -213,7 +213,7 @@
         }
       },
       "permutations": {
-        "q.block_state('vm:half') == 1": {
+        "q.block_state('tel_vending:half') == 1": {
           "reason": "Only the base owns loot; the upper half is not independently mineable.",
           "overrides": {
             "minecraft:destructible_by_mining": false
@@ -238,12 +238,12 @@
         }
       },
       "loot_checks": {
-        "loot_tables/blocks/machine_farmer.json": {
+        "loot_tables/tel/vending/blocks/machine_farmer.json": {
           "counterpart": "minecraft:iron_block",
           "source": "references/harvest-explosion-loot.md: native explosion_decay; one placed item owns the base, paired upper is empty. docs/VANILLA_PARITY.md.",
           "explosion_decay": true
         },
-        "loot_tables/blocks/machine_upper_empty.json": {
+        "loot_tables/tel/vending/blocks/machine_upper_empty.json": {
           "counterpart": "minecraft:wooden_door",
           "source": "Paired-block one-item ownership; docs/VANILLA_PARITY.md. Native vertical multi_block migration is outside this repair.",
           "reason": "Existing manually paired machine lifecycle: only the base owns the placed item; upper-only loss destroys surviving base natively.",
@@ -251,7 +251,7 @@
         }
       }
     },
-    "vm:machine_fisherman": {
+    "tel_vending:machine_fisherman": {
       "profile": "metal_machine",
       "reason": "Preserve deliberate protected trader lifecycle: mining 8, resistance 1200, upper half cannot be mined independently.",
       "overrides": {
@@ -263,7 +263,7 @@
         }
       },
       "permutations": {
-        "q.block_state('vm:half') == 1": {
+        "q.block_state('tel_vending:half') == 1": {
           "reason": "Only the base owns loot; the upper half is not independently mineable.",
           "overrides": {
             "minecraft:destructible_by_mining": false
@@ -288,12 +288,12 @@
         }
       },
       "loot_checks": {
-        "loot_tables/blocks/machine_fisherman.json": {
+        "loot_tables/tel/vending/blocks/machine_fisherman.json": {
           "counterpart": "minecraft:iron_block",
           "source": "references/harvest-explosion-loot.md: native explosion_decay; one placed item owns the base, paired upper is empty. docs/VANILLA_PARITY.md.",
           "explosion_decay": true
         },
-        "loot_tables/blocks/machine_upper_empty.json": {
+        "loot_tables/tel/vending/blocks/machine_upper_empty.json": {
           "counterpart": "minecraft:wooden_door",
           "source": "Paired-block one-item ownership; docs/VANILLA_PARITY.md. Native vertical multi_block migration is outside this repair.",
           "reason": "Existing manually paired machine lifecycle: only the base owns the placed item; upper-only loss destroys surviving base natively.",
@@ -301,7 +301,7 @@
         }
       }
     },
-    "vm:machine_fletcher": {
+    "tel_vending:machine_fletcher": {
       "profile": "metal_machine",
       "reason": "Preserve deliberate protected trader lifecycle: mining 8, resistance 1200, upper half cannot be mined independently.",
       "overrides": {
@@ -313,7 +313,7 @@
         }
       },
       "permutations": {
-        "q.block_state('vm:half') == 1": {
+        "q.block_state('tel_vending:half') == 1": {
           "reason": "Only the base owns loot; the upper half is not independently mineable.",
           "overrides": {
             "minecraft:destructible_by_mining": false
@@ -338,12 +338,12 @@
         }
       },
       "loot_checks": {
-        "loot_tables/blocks/machine_fletcher.json": {
+        "loot_tables/tel/vending/blocks/machine_fletcher.json": {
           "counterpart": "minecraft:iron_block",
           "source": "references/harvest-explosion-loot.md: native explosion_decay; one placed item owns the base, paired upper is empty. docs/VANILLA_PARITY.md.",
           "explosion_decay": true
         },
-        "loot_tables/blocks/machine_upper_empty.json": {
+        "loot_tables/tel/vending/blocks/machine_upper_empty.json": {
           "counterpart": "minecraft:wooden_door",
           "source": "Paired-block one-item ownership; docs/VANILLA_PARITY.md. Native vertical multi_block migration is outside this repair.",
           "reason": "Existing manually paired machine lifecycle: only the base owns the placed item; upper-only loss destroys surviving base natively.",
@@ -351,7 +351,7 @@
         }
       }
     },
-    "vm:machine_leather_worker": {
+    "tel_vending:machine_leather_worker": {
       "profile": "metal_machine",
       "reason": "Preserve deliberate protected trader lifecycle: mining 8, resistance 1200, upper half cannot be mined independently.",
       "overrides": {
@@ -363,7 +363,7 @@
         }
       },
       "permutations": {
-        "q.block_state('vm:half') == 1": {
+        "q.block_state('tel_vending:half') == 1": {
           "reason": "Only the base owns loot; the upper half is not independently mineable.",
           "overrides": {
             "minecraft:destructible_by_mining": false
@@ -388,12 +388,12 @@
         }
       },
       "loot_checks": {
-        "loot_tables/blocks/machine_leather_worker.json": {
+        "loot_tables/tel/vending/blocks/machine_leather_worker.json": {
           "counterpart": "minecraft:iron_block",
           "source": "references/harvest-explosion-loot.md: native explosion_decay; one placed item owns the base, paired upper is empty. docs/VANILLA_PARITY.md.",
           "explosion_decay": true
         },
-        "loot_tables/blocks/machine_upper_empty.json": {
+        "loot_tables/tel/vending/blocks/machine_upper_empty.json": {
           "counterpart": "minecraft:wooden_door",
           "source": "Paired-block one-item ownership; docs/VANILLA_PARITY.md. Native vertical multi_block migration is outside this repair.",
           "reason": "Existing manually paired machine lifecycle: only the base owns the placed item; upper-only loss destroys surviving base natively.",
@@ -401,7 +401,7 @@
         }
       }
     },
-    "vm:machine_librarian": {
+    "tel_vending:machine_librarian": {
       "profile": "metal_machine",
       "reason": "Preserve deliberate protected trader lifecycle: mining 8, resistance 1200, upper half cannot be mined independently.",
       "overrides": {
@@ -413,7 +413,7 @@
         }
       },
       "permutations": {
-        "q.block_state('vm:half') == 1": {
+        "q.block_state('tel_vending:half') == 1": {
           "reason": "Only the base owns loot; the upper half is not independently mineable.",
           "overrides": {
             "minecraft:destructible_by_mining": false
@@ -438,12 +438,12 @@
         }
       },
       "loot_checks": {
-        "loot_tables/blocks/machine_librarian.json": {
+        "loot_tables/tel/vending/blocks/machine_librarian.json": {
           "counterpart": "minecraft:iron_block",
           "source": "references/harvest-explosion-loot.md: native explosion_decay; one placed item owns the base, paired upper is empty. docs/VANILLA_PARITY.md.",
           "explosion_decay": true
         },
-        "loot_tables/blocks/machine_upper_empty.json": {
+        "loot_tables/tel/vending/blocks/machine_upper_empty.json": {
           "counterpart": "minecraft:wooden_door",
           "source": "Paired-block one-item ownership; docs/VANILLA_PARITY.md. Native vertical multi_block migration is outside this repair.",
           "reason": "Existing manually paired machine lifecycle: only the base owns the placed item; upper-only loss destroys surviving base natively.",
@@ -451,7 +451,7 @@
         }
       }
     },
-    "vm:machine_shepherd": {
+    "tel_vending:machine_shepherd": {
       "profile": "metal_machine",
       "reason": "Preserve deliberate protected trader lifecycle: mining 8, resistance 1200, upper half cannot be mined independently.",
       "overrides": {
@@ -463,7 +463,7 @@
         }
       },
       "permutations": {
-        "q.block_state('vm:half') == 1": {
+        "q.block_state('tel_vending:half') == 1": {
           "reason": "Only the base owns loot; the upper half is not independently mineable.",
           "overrides": {
             "minecraft:destructible_by_mining": false
@@ -488,12 +488,12 @@
         }
       },
       "loot_checks": {
-        "loot_tables/blocks/machine_shepherd.json": {
+        "loot_tables/tel/vending/blocks/machine_shepherd.json": {
           "counterpart": "minecraft:iron_block",
           "source": "references/harvest-explosion-loot.md: native explosion_decay; one placed item owns the base, paired upper is empty. docs/VANILLA_PARITY.md.",
           "explosion_decay": true
         },
-        "loot_tables/blocks/machine_upper_empty.json": {
+        "loot_tables/tel/vending/blocks/machine_upper_empty.json": {
           "counterpart": "minecraft:wooden_door",
           "source": "Paired-block one-item ownership; docs/VANILLA_PARITY.md. Native vertical multi_block migration is outside this repair.",
           "reason": "Existing manually paired machine lifecycle: only the base owns the placed item; upper-only loss destroys surviving base natively.",
@@ -501,7 +501,7 @@
         }
       }
     },
-    "vm:machine_stone_mason": {
+    "tel_vending:machine_stone_mason": {
       "profile": "metal_machine",
       "reason": "Preserve deliberate protected trader lifecycle: mining 8, resistance 1200, upper half cannot be mined independently.",
       "overrides": {
@@ -513,7 +513,7 @@
         }
       },
       "permutations": {
-        "q.block_state('vm:half') == 1": {
+        "q.block_state('tel_vending:half') == 1": {
           "reason": "Only the base owns loot; the upper half is not independently mineable.",
           "overrides": {
             "minecraft:destructible_by_mining": false
@@ -538,12 +538,12 @@
         }
       },
       "loot_checks": {
-        "loot_tables/blocks/machine_stone_mason.json": {
+        "loot_tables/tel/vending/blocks/machine_stone_mason.json": {
           "counterpart": "minecraft:iron_block",
           "source": "references/harvest-explosion-loot.md: native explosion_decay; one placed item owns the base, paired upper is empty. docs/VANILLA_PARITY.md.",
           "explosion_decay": true
         },
-        "loot_tables/blocks/machine_upper_empty.json": {
+        "loot_tables/tel/vending/blocks/machine_upper_empty.json": {
           "counterpart": "minecraft:wooden_door",
           "source": "Paired-block one-item ownership; docs/VANILLA_PARITY.md. Native vertical multi_block migration is outside this repair.",
           "reason": "Existing manually paired machine lifecycle: only the base owns the placed item; upper-only loss destroys surviving base natively.",
@@ -551,7 +551,7 @@
         }
       }
     },
-    "vm:machine_tool_smith": {
+    "tel_vending:machine_tool_smith": {
       "profile": "metal_machine",
       "reason": "Preserve deliberate protected trader lifecycle: mining 8, resistance 1200, upper half cannot be mined independently.",
       "overrides": {
@@ -563,7 +563,7 @@
         }
       },
       "permutations": {
-        "q.block_state('vm:half') == 1": {
+        "q.block_state('tel_vending:half') == 1": {
           "reason": "Only the base owns loot; the upper half is not independently mineable.",
           "overrides": {
             "minecraft:destructible_by_mining": false
@@ -588,12 +588,12 @@
         }
       },
       "loot_checks": {
-        "loot_tables/blocks/machine_tool_smith.json": {
+        "loot_tables/tel/vending/blocks/machine_tool_smith.json": {
           "counterpart": "minecraft:iron_block",
           "source": "references/harvest-explosion-loot.md: native explosion_decay; one placed item owns the base, paired upper is empty. docs/VANILLA_PARITY.md.",
           "explosion_decay": true
         },
-        "loot_tables/blocks/machine_upper_empty.json": {
+        "loot_tables/tel/vending/blocks/machine_upper_empty.json": {
           "counterpart": "minecraft:wooden_door",
           "source": "Paired-block one-item ownership; docs/VANILLA_PARITY.md. Native vertical multi_block migration is outside this repair.",
           "reason": "Existing manually paired machine lifecycle: only the base owns the placed item; upper-only loss destroys surviving base natively.",
@@ -601,7 +601,7 @@
         }
       }
     },
-    "vm:machine_weapon_smith": {
+    "tel_vending:machine_weapon_smith": {
       "profile": "metal_machine",
       "reason": "Preserve deliberate protected trader lifecycle: mining 8, resistance 1200, upper half cannot be mined independently.",
       "overrides": {
@@ -613,7 +613,7 @@
         }
       },
       "permutations": {
-        "q.block_state('vm:half') == 1": {
+        "q.block_state('tel_vending:half') == 1": {
           "reason": "Only the base owns loot; the upper half is not independently mineable.",
           "overrides": {
             "minecraft:destructible_by_mining": false
@@ -638,12 +638,12 @@
         }
       },
       "loot_checks": {
-        "loot_tables/blocks/machine_weapon_smith.json": {
+        "loot_tables/tel/vending/blocks/machine_weapon_smith.json": {
           "counterpart": "minecraft:iron_block",
           "source": "references/harvest-explosion-loot.md: native explosion_decay; one placed item owns the base, paired upper is empty. docs/VANILLA_PARITY.md.",
           "explosion_decay": true
         },
-        "loot_tables/blocks/machine_upper_empty.json": {
+        "loot_tables/tel/vending/blocks/machine_upper_empty.json": {
           "counterpart": "minecraft:wooden_door",
           "source": "Paired-block one-item ownership; docs/VANILLA_PARITY.md. Native vertical multi_block migration is outside this repair.",
           "reason": "Existing manually paired machine lifecycle: only the base owns the placed item; upper-only loss destroys surviving base natively.",

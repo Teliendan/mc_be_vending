@@ -1,7 +1,7 @@
 r"""Build pack_icon.png for the vending machine packs.
 
 The icon is the real machine, not an illustration of one: the shipped
-vm_machine_body / vm_machine_head_<prof> / vm_machine_top textures are projected
+machine_body / machine_head_<prof> / machine_top textures are projected
 onto a two-block-tall box, one texel at a time, with nearest-texel sampling, so
 the result is as crisp as the game's own blocks -- no resampling anywhere.
 
@@ -38,7 +38,7 @@ PACK_DESIGNS = {
     "vending_shulker_bp": ("Shulker", "shulker", False, "purple"),
     "vending_loot_bp": ("Loot", "loot_end", False, "crimson"),
 }
-BLOCKS = os.path.join(RP, "textures", "blocks")
+BLOCKS = os.path.join(RP, "textures", "tel", "vending")
 EMERALD = r"C:\mcmods\reference\vanilla\current\resource_packs\vanilla\textures\items\emerald.png"
 
 ICON = 256
@@ -173,8 +173,8 @@ def draw_machine(img, camera, head_name, upgraded=False, x0=0, z0=0):
     (x0, z0); only the faces the camera sees are drawn."""
     suffix = "_upgraded" if upgraded else ""
     load = lambda name: Image.open(os.path.join(BLOCKS, name + ".png")).convert("RGBA")
-    body, top = load("vm_machine_body" + suffix), load("vm_machine_top" + suffix)
-    head = load("vm_machine_head_" + head_name + suffix)
+    body, top = load("machine_body" + suffix), load("machine_top" + suffix)
+    head = load("machine_head_" + head_name + suffix)
     for texture in (body, top, head):
         assert texture.size == (16, 16), "machine face textures must be 16x16"
         assert texture.getchannel("A").getextrema() == (255, 255), "machine faces must be opaque"

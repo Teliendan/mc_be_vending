@@ -1,9 +1,9 @@
 // WORKAROUND (docs/workarounds.md "Crouch placement on vending heads"): no entity-use-to-block-use passthrough and no per-player selection box (API 2.12).
 // Temporarily expose the head as a native placement target. The block owns the
 // collision/attachment surface; Minecraft owns placement, orientation and costs.
-const MACHINE = "vm:machine_";
-const TRADER = "vm:trader_";
-const FAMILY = "vm_trader";
+const MACHINE = "tel_vending:machine_";
+const TRADER = "tel_vending:trader_";
+const FAMILY = "tel_vending_trader";
 const REACH = 6;
 
 // Creative flight can use the Sneak control to descend without the ordinary
@@ -46,7 +46,7 @@ function traderHead(trader) {
         x: Math.floor(location.x), y: Math.floor(location.y), z: Math.floor(location.z),
     });
     if (!block || block.typeId !== MACHINE + trader.typeId.slice(TRADER.length)) return undefined;
-    return block.permutation.getState("vm:half") === 1 ? block : undefined;
+    return block.permutation.getState("tel_vending:half") === 1 ? block : undefined;
 }
 
 function aimedHead(player) {
@@ -84,9 +84,9 @@ function headKey(block) {
 }
 
 function setBuildMode(block, enabled) {
-    if (!block || !block.typeId.startsWith(MACHINE) || block.permutation.getState("vm:half") !== 1) return;
-    if (block.permutation.getState("vm:build_mode") === enabled) return;
-    block.setPermutation(block.permutation.withState("vm:build_mode", enabled));
+    if (!block || !block.typeId.startsWith(MACHINE) || block.permutation.getState("tel_vending:half") !== 1) return;
+    if (block.permutation.getState("tel_vending:build_mode") === enabled) return;
+    block.setPermutation(block.permutation.withState("tel_vending:build_mode", enabled));
 }
 
 export function createBuildModeController(world) {

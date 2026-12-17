@@ -2,7 +2,7 @@
   "format_version": "1.26.70",
   "minecraft:entity": {
     "description": {
-      "identifier": "vm:trader_fisherman",
+      "identifier": "tel_vending:trader_fisherman",
       "is_spawnable": false,
       "is_summonable": true,
       "is_experimental": false
@@ -10,7 +10,7 @@
     "components": {
       "minecraft:type_family": {
         "family": [
-          "vm_trader"
+          "tel_vending_trader"
         ]
       },
       "minecraft:collision_box": {
@@ -29,27 +29,27 @@
       },
       "minecraft:persistent": {},
       "minecraft:economy_trade_table": {
-        "display_name": "entity.vm:trader_fisherman.name",
-        "table": "trading/vm/fisherman.json",
+        "display_name": "entity.tel_vending:trader_fisherman.name",
+        "table": "trading/tel/vending/fisherman.json",
         "new_screen": true,
         "persist_trades": false
       }
     },
     "component_groups": {
-      "vm:upgraded": {
+      "tel_vending:upgraded": {
         "minecraft:economy_trade_table": {
-          "display_name": "entity.vm:trader_fisherman.name",
-          "table": "trading/vm/fisherman_cured.json",
+          "display_name": "entity.tel_vending:trader_fisherman.name",
+          "table": "trading/tel/vending/fisherman_cured.json",
           "new_screen": true,
           "persist_trades": false
         }
       }
     },
     "events": {
-      "vm:apply_upgrade": {
+      "tel_vending:apply_upgrade": {
         "add": {
           "component_groups": [
-            "vm:upgraded"
+            "tel_vending:upgraded"
           ]
         }
       }

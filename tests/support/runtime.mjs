@@ -23,7 +23,7 @@ export function permutation(id, states = {}) {
     return {type: {id}, getState: key => states[key], withState: (key, value) => permutation(id, {...states, [key]: value})};
 }
 export function scene({mode = 'Survival'} = {}) {
-    const result = {blocks: new Map(), actors: [], writes: [], events: [], swings: [], held: {typeId: 'vm:upgrade_kit', amount: 1}};
+    const result = {blocks: new Map(), actors: [], writes: [], events: [], swings: [], held: {typeId: 'tel_vending:upgrade_kit', amount: 1}};
     const key = l => `${l.x},${l.y},${l.z}`;
     const dimension = {
         getBlock(l) {
@@ -49,7 +49,7 @@ export function scene({mode = 'Survival'} = {}) {
         };
         result.blocks.set(key(location), value); return value;
     }
-    function actor(id = 'vm:trader_farmer', location = {x: 0.5, y: 11, z: 0.5}) {
+    function actor(id = 'tel_vending:trader_farmer', location = {x: 0.5, y: 11, z: 0.5}) {
         const properties = new Map();
         const value = {typeId: id, location, dimension, isValid: true,
             addEffect() {},
@@ -64,10 +64,10 @@ export function scene({mode = 'Survival'} = {}) {
             if (id === 'minecraft:equippable') return {getEquipment: () => result.held && {...result.held}, setEquipment: (_, item) => {result.held = item;}};
         }};
     function machine(profession = 'farmer') {
-        const id = 'vm:machine_' + profession;
-        const base = block(id, {'vm:half': 0}, {x: 0, y: 10, z: 0});
-        const head = block(id, {'vm:half': 1}, {x: 0, y: 11, z: 0});
-        return {base, head, trader: actor('vm:trader_' + profession)};
+        const id = 'tel_vending:machine_' + profession;
+        const base = block(id, {'tel_vending:half': 0}, {x: 0, y: 10, z: 0});
+        const head = block(id, {'tel_vending:half': 1}, {x: 0, y: 11, z: 0});
+        return {base, head, trader: actor('tel_vending:trader_' + profession)};
     }
     return Object.assign(result, {dimension, player, block, actor, machine});
 }

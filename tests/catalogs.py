@@ -91,7 +91,7 @@ class Catalogs(unittest.TestCase):
         # Owner, 2026-11-23: Light Gray (banner:7) is sold although no vanilla village type sells it.
         colours = ['minecraft:banner'] + [f'minecraft:banner:{n}' for n in range(1, 16)]
         for name in ['cartographer.json', 'cartographer_cured.json']:
-            table = read(MOD/'vending_villagers_bp/trading/vm'/name)
+            table = read(MOD/'vending_villagers_bp/trading/tel/vending'/name)
             tier = next((t for t in table['tiers'] if any(o['gives'][0]['item'] == 'minecraft:banner:7'
                                                         for o in trades._tier_trades(t))), None)
             self.assertIsNotNone(tier, f'{name}: Light Gray banner (banner:7) missing')
@@ -137,7 +137,7 @@ class Catalogs(unittest.TestCase):
         self.assertEqual(plain_trades(options), options)  # real choices stay for _expand_choices
 
     def test_no_random_element_in_shipped_tables(self):
-        shipped = list(MOD.glob('*_bp/trading/vm/*.json'))
+        shipped = list(MOD.glob('*_bp/trading/tel/vending/*.json'))
         self.assertEqual(len(shipped), 38)
         enchanted = 0
         for path in shipped:
@@ -178,7 +178,7 @@ class Catalogs(unittest.TestCase):
         sold = []
         for machine, stage in stage_of.items():
             for suffix, key in (('', 'wants'), ('_cured', 'upgraded_wants')):
-                shipped = read(MOD / f'vending_loot_bp/trading/vm/{machine}{suffix}.json')
+                shipped = read(MOD / f'vending_loot_bp/trading/tel/vending/{machine}{suffix}.json')
                 expected = [(e['item'], e['quantity'], e[key])
                             for e in sorted((e for e in included if e['stage'] == stage), key=lambda e: extra.loot_offer_order(e, included))]
                 actual = [(o['gives'][0]['item'], o['gives'][0]['quantity'], o['wants']) for o in offers(shipped)]
@@ -196,7 +196,7 @@ class Catalogs(unittest.TestCase):
         self.assertEqual(len(sold), len(set(sold)))
         for item in sold:
             self.assertIn(item, known, item)  # current ids: no minecraft:skull:N, no legacy minecraft:totem
-        star = [o for o in offers(read(MOD / 'vending_loot_bp/trading/vm/loot_end.json'))
+        star = [o for o in offers(read(MOD / 'vending_loot_bp/trading/tel/vending/loot_end.json'))
                 if o['gives'][0]['item'] == 'minecraft:nether_star']
         self.assertEqual([o['wants'] for o in star], [[{'item': 'minecraft:emerald', 'quantity': 64}] * 2])
 
@@ -216,7 +216,7 @@ class Catalogs(unittest.TestCase):
         enchants, notes = books.book_catalog()
         self.assertEqual(set(enchants), set(game))
         self.assertEqual(notes, [])
-        sold = {f['enchants']['id'] for t in offers(read(MOD/'vending_villagers_bp/trading/vm/librarian.json'))
+        sold = {f['enchants']['id'] for t in offers(read(MOD/'vending_villagers_bp/trading/tel/vending/librarian.json'))
                 for line in t['gives'] for f in line.get('functions', []) if f['function'] == 'specific_enchants'}
         self.assertEqual(sold, {i for i, spec in enchants.items() if not spec['curse']})
 
@@ -230,7 +230,7 @@ class Catalogs(unittest.TestCase):
     def test_book_patch_is_idempotent_and_preserves_other_offers(self):
         for cured in [False, True]:
             name = 'librarian_cured.json' if cured else 'librarian.json'
-            table = read(MOD/'vending_villagers_bp/trading/vm'/name)
+            table = read(MOD/'vending_villagers_bp/trading/tel/vending'/name)
             original = copy.deepcopy(table)
             for _ in range(2):
                 self.assertEqual(books._patch(table, books.book_catalog()[0], cured), 40)
@@ -242,7 +242,7 @@ class Catalogs(unittest.TestCase):
         self.assertEqual(len(blocks), 19); self.assertEqual(len(entities), 19)
         for path in blocks:
             block = read(path)['minecraft:block']
-            self.assertEqual(block['components']['vm:machine'], {})
+            self.assertEqual(block['components']['tel_vending:machine'], {})
             self.assertEqual(block['components']['minecraft:instrument_sound'], {'up': 'note.iron_xylophone'})
             # Iron sounds come from the BP so no shared RP blocks.json entry names a block of an optional pack.
             self.assertEqual(block['components']['minecraft:sound'], {'sound': 'iron'})

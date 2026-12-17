@@ -65,7 +65,7 @@ def build_recipe(prof, goods, workstation):
     return {
         "format_version": RECIPE_FORMAT_VERSION,
         "minecraft:recipe_shaped": {
-            "description": {"identifier": "vm:machine_%s_recipe" % prof},
+            "description": {"identifier": "tel_vending:machine_%s_recipe" % prof},
             "tags": ["crafting_table"],
             "pattern": ["GTG", "IWI", "EEE"],
             "key": {
@@ -76,7 +76,7 @@ def build_recipe(prof, goods, workstation):
                 "W": {"item": workstation},
             },
             "unlock": [{"item": workstation}],
-            "result": {"item": "vm:machine_%s" % prof, "count": 1},
+            "result": {"item": "tel_vending:machine_%s" % prof, "count": 1},
         },
     }
 

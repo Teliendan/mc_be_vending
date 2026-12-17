@@ -3,9 +3,9 @@ r"""Generate the non-villager vending machines: Wandering Trader, Shulker and th
 Each lives in its own feature behaviour pack, so a world gets it only when that
 pack is active:
 
-    vending_wandering_bp   vm:machine_wandering_trader  (+ vm:trader_wandering_trader)
-    vending_shulker_bp     vm:machine_shulker           (+ vm:trader_shulker, vm:shulker_core)
-    vending_loot_bp        vm:machine_loot_overworld|nether|trial|end (+ vm:trader_loot_<stage>)
+    vending_wandering_bp   tel_vending:machine_wandering_trader  (+ tel_vending:trader_wandering_trader)
+    vending_shulker_bp     tel_vending:machine_shulker           (+ tel_vending:trader_shulker, tel_vending:shulker_core)
+    vending_loot_bp        tel_vending:machine_loot_overworld|nether|trial|end (+ tel_vending:trader_loot_<stage>)
 
 The four Loot Machines (the Peaceful catalogue, tools/peaceful_catalog.json) sell the mob loot
 a Peaceful world cannot produce; their trade tables are read from that catalogue.
@@ -13,8 +13,8 @@ a Peaceful world cannot produce; their trade tables are read from that catalogue
 The block, the trader entity and the client entity are NOT built from scratch.
 They are copied from the farmer machine with the name swapped, so the
 two-half block, the upgrade permutations, the invisible trader and the
-vm:apply_upgrade event stay byte-for-byte the shape that is already verified
-in game. The core script needs nothing: it handles any vm:machine_* block.
+tel_vending:apply_upgrade event stay byte-for-byte the shape that is already verified
+in game. The core script needs nothing: it handles any tel_vending:machine_* block.
 Use --blocks-only to refresh the shared machine states/permutations without
 rewriting trade tables, recipes, items or localization resources.
 
@@ -49,7 +49,7 @@ MACHINES = {
     "wandering_trader": {"pack": "vending_wandering_bp", "name": "Wandering Trader",
                          "goods": "minecraft:lead", "core": "minecraft:bundle"},
     "shulker": {"pack": "vending_shulker_bp", "name": "Shulker",
-                "goods": "minecraft:chest", "core": "vm:shulker_core"},
+                "goods": "minecraft:chest", "core": "tel_vending:shulker_core"},
 }
 
 # One Loot Machine per catalogue stage. `goods` is the glass display item, `recipe_goods` the recipe's
@@ -176,7 +176,7 @@ for _machine in MACHINES:
 
 def machine_recipe(machine, spec):
     return {"format_version": "1.20.10", "minecraft:recipe_shaped": {
-        "description": {"identifier": "vm:machine_%s_recipe" % machine},
+        "description": {"identifier": "tel_vending:machine_%s_recipe" % machine},
         "tags": ["crafting_table"],
         "pattern": ["GTG", "IWI", "EEE"],
         "key": {"I": {"item": "minecraft:iron_block"},
@@ -185,26 +185,26 @@ def machine_recipe(machine, spec):
                 "E": {"item": "minecraft:emerald_block"},
                 "W": {"item": spec["core"]}},
         "unlock": [{"item": spec["core"]}],
-        "result": {"item": "vm:machine_%s" % machine, "count": 1},
+        "result": {"item": "tel_vending:machine_%s" % machine, "count": 1},
     }}
 
 
 SHULKER_CORE_ITEM = {"format_version": "1.26.70", "minecraft:item": {
-    "description": {"identifier": "vm:shulker_core", "menu_category": {"category": "items"}},
+    "description": {"identifier": "tel_vending:shulker_core", "menu_category": {"category": "items"}},
     "components": {
-        "minecraft:display_name": {"value": "item.vm:shulker_core"},
-        "minecraft:icon": {"textures": {"default": "vm_shulker_core"}},
+        "minecraft:display_name": {"value": "item.tel_vending:shulker_core"},
+        "minecraft:icon": {"textures": {"default": "tel_vending:shulker_core"}},
         "minecraft:max_stack_size": 64,
     },
 }}
 
 SHULKER_CORE_RECIPE = {"format_version": "1.20.10", "minecraft:recipe_shaped": {
-    "description": {"identifier": "vm:shulker_core_recipe"},
+    "description": {"identifier": "tel_vending:shulker_core_recipe"},
     "tags": ["crafting_table"],
     "pattern": ["SSS", "SSS", "SSS"],
     "key": {"S": {"item": "minecraft:shulker_shell"}},
     "unlock": [{"item": "minecraft:shulker_shell"}],
-    "result": {"item": "vm:shulker_core", "count": 1},
+    "result": {"item": "tel_vending:shulker_core", "count": 1},
 }}
 
 
@@ -230,11 +230,11 @@ def from_template(src, dest, machine):
         write_machine_loot(os.path.dirname(os.path.dirname(dest)), machine)
         source_policy = os.path.join(os.path.dirname(os.path.dirname(src)), "block_materials.json")
         target_policy = os.path.join(os.path.dirname(os.path.dirname(dest)), "block_materials.json")
-        template_policy = read_json(source_policy)["blocks"]["vm:machine_" + TEMPLATE]
+        template_policy = read_json(source_policy)["blocks"]["tel_vending:machine_" + TEMPLATE]
         # Loot records contain profession-specific routes just like the block.
         template_policy = json.loads(json.dumps(template_policy).replace(TEMPLATE, machine))
         policy = read_json(target_policy) if os.path.exists(target_policy) else {"schema_version": 1, "blocks": {}}
-        entry = policy["blocks"].setdefault("vm:machine_" + machine, template_policy)
+        entry = policy["blocks"].setdefault("tel_vending:machine_" + machine, template_policy)
         checks = entry.setdefault("property_checks", {})
         for key in ("minecraft:instrument_sound", "minecraft:sound"):
             checks[key] = template_policy["property_checks"][key]
@@ -263,23 +263,23 @@ def build_rp():
     path = os.path.join(RP, "textures", "terrain_texture.json")
     terrain = read_json(path)
     for machine in MACHINES:
-        for short in ("vm_machine_head_%s" % machine, "vm_machine_head_%s_upgraded" % machine):
-            assert os.path.isfile(os.path.join(RP, "textures", "blocks", short + ".png")), short
-            terrain["texture_data"][short] = {"textures": "textures/blocks/" + short}
+        for name in ("machine_head_%s" % machine, "machine_head_%s_upgraded" % machine):
+            assert os.path.isfile(os.path.join(RP, "textures", "tel", "vending", name + ".png")), name
+            terrain["texture_data"]["tel_vending:" + name] = {"textures": "textures/tel/vending/" + name}
     write_json(path, terrain)
 
     path = os.path.join(RP, "textures", "item_texture.json")
     items = read_json(path)
-    assert os.path.isfile(os.path.join(RP, "textures", "items", "vm_shulker_core.png"))
-    items["texture_data"]["vm_shulker_core"] = {"textures": "textures/items/vm_shulker_core"}
+    assert os.path.isfile(os.path.join(RP, "textures", "tel", "vending", "shulker_core.png"))
+    items["texture_data"]["tel_vending:shulker_core"] = {"textures": "textures/tel/vending/shulker_core"}
     write_json(path, items)
 
     # Block keys take the .name suffix, item keys do not (see bedrock-items).
     wanted = {}
     for machine, spec in MACHINES.items():
-        wanted["tile.vm:machine_%s.name" % machine] = spec["name"] + " Machine"
-        wanted["entity.vm:trader_%s.name" % machine] = spec["name"] + " Machine"
-    wanted["item.vm:shulker_core"] = "Shulker Core"
+        wanted["tile.tel_vending:machine_%s.name" % machine] = spec["name"] + " Machine"
+        wanted["entity.tel_vending:trader_%s.name" % machine] = spec["name"] + " Machine"
+    wanted["item.tel_vending:shulker_core"] = "Shulker Core"
     path = os.path.join(RP, "texts", "en_US.lang")
     from localization_support import merge_localized_names
     merge_localized_names(wanted)

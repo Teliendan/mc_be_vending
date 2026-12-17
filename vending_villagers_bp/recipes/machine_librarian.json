@@ -2,7 +2,7 @@
     "format_version": "1.20.10",
     "minecraft:recipe_shaped": {
         "description": {
-            "identifier": "vm:machine_librarian_recipe"
+            "identifier": "tel_vending:machine_librarian_recipe"
         },
         "tags": [
             "crafting_table"
@@ -35,7 +35,7 @@
             }
         ],
         "result": {
-            "item": "vm:machine_librarian",
+            "item": "tel_vending:machine_librarian",
             "count": 1
         }
     }

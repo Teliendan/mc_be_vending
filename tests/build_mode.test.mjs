@@ -6,18 +6,18 @@ const source = await readFile(new URL("../vending_bp/scripts/build_mode.js", imp
 const { createBuildModeController, rayBoxEntry, hasSneakIntent } = await import(`data:text/javascript;base64,${Buffer.from(source).toString("base64")}`);
 
 function scene() {
-    const dimensions = { id: "minecraft:overworld", getEntities: (query) => { dimensions.queries.push(query); return query?.families?.includes("vm_trader") ? [trader] : []; }, queries: [], getBlock: () => head };
+    const dimensions = { id: "minecraft:overworld", getEntities: (query) => { dimensions.queries.push(query); return query?.families?.includes("tel_vending_trader") ? [trader] : []; }, queries: [], getBlock: () => head };
     const permutation = (states) => ({
         getState: (name) => states[name],
         withState: (name, value) => permutation({ ...states, [name]: value }),
     });
     const head = {
-        typeId: "vm:machine_farmer", location: { x: 0, y: 1, z: 0 }, dimension: dimensions,
-        permutation: permutation({ "vm:half": 1, "vm:build_mode": false, "vm:upgraded": true }),
+        typeId: "tel_vending:machine_farmer", location: { x: 0, y: 1, z: 0 }, dimension: dimensions,
+        permutation: permutation({ "tel_vending:half": 1, "tel_vending:build_mode": false, "tel_vending:upgraded": true }),
         writes: 0,
         setPermutation(value) { this.permutation = value; this.writes++; },
     };
-    const trader = { typeId: "vm:trader_farmer", isValid: true, dimension: dimensions, location: { x: 0.5, y: 1, z: 0.5 } };
+    const trader = { typeId: "tel_vending:trader_farmer", isValid: true, dimension: dimensions, location: { x: 0.5, y: 1, z: 0.5 } };
     const player = {
         isValid: true, isSneaking: true, dimension: dimensions,
         inputInfo: { getButtonState: () => "Released" },
@@ -30,7 +30,7 @@ function scene() {
     return { head, trader, player, world, controller: createBuildModeController(world) };
 }
 
-const enabled = (s) => s.head.permutation.getState("vm:build_mode");
+const enabled = (s) => s.head.permutation.getState("tel_vending:build_mode");
 
 test("all 19 machine definitions expose only the head and keep it unmineable", async () => {
     let machines = 0;
@@ -39,9 +39,9 @@ test("all 19 machine definitions expose only the head and keep it unmineable", a
         for (const file of await readdir(directory)) {
             if (!file.startsWith("machine_") || !file.endsWith(".json")) continue;
             const block = JSON.parse(await readFile(new URL(file, directory), "utf8"))["minecraft:block"];
-            assert.deepEqual(block.description.states["vm:build_mode"], [false, true]);
-            const upper = block.permutations.find(p => p.condition === "q.block_state('vm:half') == 1");
-            const build = block.permutations.find(p => p.condition === "q.block_state('vm:half') == 1 && q.block_state('vm:build_mode')");
+            assert.deepEqual(block.description.states["tel_vending:build_mode"], [false, true]);
+            const upper = block.permutations.find(p => p.condition === "q.block_state('tel_vending:half') == 1");
+            const build = block.permutations.find(p => p.condition === "q.block_state('tel_vending:half') == 1 && q.block_state('tel_vending:build_mode')");
             assert.equal(upper.components["minecraft:selection_box"], false);
             assert.equal(upper.components["minecraft:destructible_by_mining"], false);
             assert.deepEqual(build.components, { "minecraft:selection_box": { origin: [-8, 0, -8], size: [16, 16, 16] } });
@@ -63,7 +63,7 @@ test("whole-head ray handles top, side, parallel miss and reach limit", () => {
 test("crouching exposes the head; standing restores trade and preserves upgrade", () => {
     const s = scene(); s.controller.update();
     assert.equal(enabled(s), true);
-    assert.equal(s.head.permutation.getState("vm:upgraded"), true);
+    assert.equal(s.head.permutation.getState("tel_vending:upgraded"), true);
     s.player.isSneaking = false; s.controller.update();
     assert.equal(enabled(s), false);
 });
@@ -142,10 +142,10 @@ test("entity reload clears a saved temporary mode", () => {
 
 test("a base or mismatched trader is never made selectable as a head", () => {
     const s = scene();
-    s.head.permutation = s.head.permutation.withState("vm:half", 0);
+    s.head.permutation = s.head.permutation.withState("tel_vending:half", 0);
     s.controller.update(); assert.equal(s.head.writes, 0);
-    s.head.permutation = s.head.permutation.withState("vm:half", 1);
-    s.trader.typeId = "vm:trader_butcher";
+    s.head.permutation = s.head.permutation.withState("tel_vending:half", 1);
+    s.trader.typeId = "tel_vending:trader_butcher";
     s.controller.update(); assert.equal(s.head.writes, 0);
 });
 
@@ -153,7 +153,7 @@ test("the aim query filters on the private trader family in the engine", () => {
     const s = scene();
     s.controller.update();
     assert.ok(s.player.dimension.queries.length > 0);
-    for (const query of s.player.dimension.queries) assert.deepEqual(query.families, ["vm_trader"]);
+    for (const query of s.player.dimension.queries) assert.deepEqual(query.families, ["tel_vending_trader"]);
 });
 
 test("with nobody crouching no player runs the entity query", () => {

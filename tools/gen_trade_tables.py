@@ -33,7 +33,7 @@ from trade_sources import load_trade_source, fixture_items, game_version
 import gen_book_trades as books
 
 MOD = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))  # this mod's repo root
-OUTPUT_DIR = os.path.join(MOD, "vending_villagers_bp", "trading", "vm")
+OUTPUT_DIR = os.path.join(MOD, "vending_villagers_bp", "trading", "tel", "vending")
 
 PROFESSIONS = [
     "farmer",
@@ -279,7 +279,7 @@ def build_all(root=None):
             colour_notes = complete_colour_sets(profession, table)
             if not suffix:
                 notes += colour_notes
-            tables[f"vending_villagers_bp/trading/vm/{profession}{suffix}.json"] = table
+            tables[f"vending_villagers_bp/trading/tel/vending/{profession}{suffix}.json"] = table
         notes += _stripped_notes(profession, stripped)
     wandering = load_trade_source("wandering_trader", root)
     sources.append(f"wandering_trader: {wandering.path}")
@@ -290,7 +290,7 @@ def build_all(root=None):
         for suffix, upgraded in (("", False), ("_cured", True)):
             build = extra.TABLES[machine]
             table = build(upgraded, root, stripped) if machine == "wandering_trader" and upgraded else build(upgraded, root)
-            tables[f"{pack}/trading/vm/{machine}{suffix}.json"] = table
+            tables[f"{pack}/trading/tel/vending/{machine}{suffix}.json"] = table
     notes += _stripped_notes("wandering_trader", stripped)
     leftovers = {rel: parts for rel, table in tables.items() if (parts := random_parts(table))}
     if leftovers:

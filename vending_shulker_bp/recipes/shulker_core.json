@@ -2,7 +2,7 @@
     "format_version": "1.20.10",
     "minecraft:recipe_shaped": {
         "description": {
-            "identifier": "vm:shulker_core_recipe"
+            "identifier": "tel_vending:shulker_core_recipe"
         },
         "tags": [
             "crafting_table"
@@ -23,7 +23,7 @@
             }
         ],
         "result": {
-            "item": "vm:shulker_core",
+            "item": "tel_vending:shulker_core",
             "count": 1
         }
     }

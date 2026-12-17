@@ -22,18 +22,18 @@ buttons, and the wrench is gold with emerald texels.
 
 Outputs:
 
-  * vm_machine_body.png          -- shared LOWER half: the machine front. Display
+  * machine_body.png          -- shared LOWER half: the machine front. Display
                                     panel, gold trim, two emerald buttons and a
                                     gold coin slot. Lower recesses are flattened.
                                     Identical on all 13, which is what makes them
                                     a product line rather than 13 odd blocks.
-  * vm_machine_top.png           -- the upper half's TOP face: an emerald status
+  * machine_top.png           -- the upper half's TOP face: an emerald status
                                     light, so the machine reads as powered.
-  * vm_machine_head_<prof>.png   -- upper half SIDES: the glass display case, with
+  * machine_head_<prof>.png   -- upper half SIDES: the glass display case, with
                                     that profession's signature trade good in it.
-  * vm_upgrade_kit.png           -- the item: a golden open-end wrench with three
+  * upgrade_kit.png           -- the item: a golden open-end wrench with three
                                     emerald texels down it.
-  * vm_shulker_core.png          -- the item: two shulker-shell caps closed on a
+  * shulker_core.png          -- the item: two shulker-shell caps closed on a
                                     lime-yellow glow, i.e. a shulker, compacted.
 
 The wrench keeps its own palette, drawn wholly from gold_ingot.png. It shares
@@ -59,8 +59,8 @@ VANILLA_ROOT = r"C:\mcmods\reference\vanilla\current\resource_packs\vanilla\text
 BLOCKS_SRC = os.path.join(VANILLA_ROOT, "blocks")
 ITEMS_SRC = os.path.join(VANILLA_ROOT, "items")
 
-BLOCKS_DEST = os.path.join(MOD, "vending_rp", "textures", "blocks")
-ITEMS_DEST = os.path.join(MOD, "vending_rp", "textures", "items")
+BLOCKS_DEST = os.path.join(MOD, "vending_rp", "textures", "tel", "vending")
+ITEMS_DEST = BLOCKS_DEST
 
 SIZE = 16
 WINDOW = 14              # the display glass, inset one texel on every side
@@ -474,12 +474,12 @@ def main():
 
     if wanted("body"):
         body = machine_surface("body")
-        write(body, os.path.join(BLOCKS_DEST, "vm_machine_body.png"), args.force)
+        write(body, os.path.join(BLOCKS_DEST, "machine_body.png"), args.force)
         written.append(("body", body))
 
     if wanted("top"):
         top = machine_surface("top")
-        write(top, os.path.join(BLOCKS_DEST, "vm_machine_top.png"), args.force)
+        write(top, os.path.join(BLOCKS_DEST, "machine_top.png"), args.force)
         written.append(("top", top))
 
     for profession in sorted(PROFESSION_GOODS):
@@ -487,17 +487,17 @@ def main():
             continue
         root, sprite = PROFESSION_GOODS[profession]
         head = display_case(goods_sprite(root, sprite))
-        write(head, os.path.join(BLOCKS_DEST, "vm_machine_head_%s.png" % profession), args.force)
+        write(head, os.path.join(BLOCKS_DEST, "machine_head_%s.png" % profession), args.force)
         written.append((profession, head))
 
     if wanted("kit"):
         kit = plot(WRENCH, wrench_palette())
-        write(kit, os.path.join(ITEMS_DEST, "vm_upgrade_kit.png"), args.force)
+        write(kit, os.path.join(ITEMS_DEST, "upgrade_kit.png"), args.force)
         written.append(("kit", kit))
 
     if wanted("core"):
         core = shulker_core_sprite()
-        write(core, os.path.join(ITEMS_DEST, "vm_shulker_core.png"), args.force)
+        write(core, os.path.join(ITEMS_DEST, "shulker_core.png"), args.force)
         written.append(("core", core))
 
     if args.contact_sheet:

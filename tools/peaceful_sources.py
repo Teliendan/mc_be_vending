@@ -3,7 +3,7 @@ r"""Read layered vanilla game data for the Peaceful catalogue (gen_peaceful_cata
 Reads (never writes): reference/vanilla/current/behavior_packs, packs `vanilla` and
 `vanilla_<x.y.z>` (newest pack wins per relative path, like trade_sources.py; the
 experimental_* and chemistry* packs are skipped), plus this mod's machine trade
-tables (vending_*_bp/trading/vm/*.json).
+tables (vending_*_bp/trading/tel/vending/*.json).
 
 Provides one object, `GameData` (built by `load_game_data()`):
 
@@ -476,12 +476,12 @@ def read_sold(root, notes):
         label = "wandering_trader" if name == "wandering_trader" else f"villager:{name}"
         for item in _trade_gives(source.data):
             sold[item].add(label)
-    for path in sorted(glob.glob(os.path.join(MOD, "vending_*_bp", "trading", "vm", "*.json"))):
+    for path in sorted(glob.glob(os.path.join(MOD, "vending_*_bp", "trading", "tel", "vending", "*.json"))):
         if path.endswith("_cured.json"):
             continue  # same goods as the basic table at another price
         if os.sep + "vending_loot_bp" + os.sep in path:
             continue  # the Loot Machines sell this tool's own catalogue; counting them would exclude every item
-        pack = os.path.basename(os.path.dirname(os.path.dirname(os.path.dirname(path))))
+        pack = os.path.relpath(path, MOD).split(os.sep)[0]
         for item in _trade_gives(read_json_file(path)):
             sold[item].add(f"machine:{pack.removeprefix('vending_').removesuffix('_bp')}/{os.path.basename(path)[:-5]}")
     return {item: sorted(v) for item, v in sold.items()}

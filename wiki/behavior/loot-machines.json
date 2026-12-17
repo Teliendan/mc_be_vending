@@ -3,363 +3,363 @@
     "evidence": [
       {
         "path": "vending_loot_bp/blocks/machine_loot_overworld.json",
-        "sha256": "47f3b485aa5d4f43ea39c96f600f3959959c23ac8a0675a1ee5b39f270578d62"
+        "sha256": "a590755b6fb614222c49d6a90d27fa0648899e16ee0e27e9a0cd2e579bf014c1"
       },
       {
         "path": "vending_loot_bp/entities/trader_loot_overworld.json",
-        "sha256": "62a530afef6741c2c32bf00cf2d287cc2a6d21856f17922f2c02df212bb97946"
+        "sha256": "b555ac994ffaf3cabc1cc41eb09624b9c7c32eeafe923b11da99f414848d24d0"
       }
     ],
-    "featureId": "vm:machine_loot_overworld",
-    "id": "vm:machine_loot_overworld/trade",
+    "featureId": "tel_vending:machine_loot_overworld",
+    "id": "tel_vending:machine_loot_overworld/trade",
     "text": "Use the machine to open its trade screen. Every offer is there from the start, and its stock never runs out."
   },
   {
     "evidence": [
       {
         "path": "vending_bp/scripts/main.js",
-        "sha256": "3c71db07672b044aa89bdf0824f1dcc177600abb27fb056e758d42c9f941576e"
+        "sha256": "b0dab3469a8c71d77dcc12914e872900789e6e9d4adbf51c35c015dea8e2bb05"
       },
       {
         "path": "vending_loot_bp/blocks/machine_loot_overworld.json",
-        "sha256": "47f3b485aa5d4f43ea39c96f600f3959959c23ac8a0675a1ee5b39f270578d62"
+        "sha256": "a590755b6fb614222c49d6a90d27fa0648899e16ee0e27e9a0cd2e579bf014c1"
       },
       {
         "path": "vending_loot_bp/entities/trader_loot_overworld.json",
-        "sha256": "62a530afef6741c2c32bf00cf2d287cc2a6d21856f17922f2c02df212bb97946"
+        "sha256": "b555ac994ffaf3cabc1cc41eb09624b9c7c32eeafe923b11da99f414848d24d0"
       }
     ],
-    "featureId": "vm:machine_loot_overworld",
-    "id": "vm:machine_loot_overworld/place",
+    "featureId": "tel_vending:machine_loot_overworld",
+    "id": "tel_vending:machine_loot_overworld/place",
     "text": "The machine is two blocks tall: place it on a floor with empty air above. Short grass or a snow layer in that space blocks it, so clear it first. Machines can stand right next to each other."
   },
   {
     "evidence": [
       {
         "path": "vending_bp/scripts/main.js",
-        "sha256": "3c71db07672b044aa89bdf0824f1dcc177600abb27fb056e758d42c9f941576e"
+        "sha256": "b0dab3469a8c71d77dcc12914e872900789e6e9d4adbf51c35c015dea8e2bb05"
       },
       {
         "path": "vending_loot_bp/blocks/machine_loot_overworld.json",
-        "sha256": "47f3b485aa5d4f43ea39c96f600f3959959c23ac8a0675a1ee5b39f270578d62"
+        "sha256": "a590755b6fb614222c49d6a90d27fa0648899e16ee0e27e9a0cd2e579bf014c1"
       },
       {
         "path": "vending_loot_bp/entities/trader_loot_overworld.json",
-        "sha256": "62a530afef6741c2c32bf00cf2d287cc2a6d21856f17922f2c02df212bb97946"
+        "sha256": "b555ac994ffaf3cabc1cc41eb09624b9c7c32eeafe923b11da99f414848d24d0"
       }
     ],
-    "featureId": "vm:machine_loot_overworld",
-    "id": "vm:machine_loot_overworld/breaking",
+    "featureId": "tel_vending:machine_loot_overworld",
+    "id": "tel_vending:machine_loot_overworld/breaking",
     "text": "In Survival, mine the lower block (any tool or your hand) to get the machine back; the upper block cannot be mined. Breaking it removes its upgrade."
   },
   {
     "evidence": [
       {
         "path": "vending_loot_bp/blocks/machine_loot_overworld.json",
-        "sha256": "47f3b485aa5d4f43ea39c96f600f3959959c23ac8a0675a1ee5b39f270578d62"
+        "sha256": "a590755b6fb614222c49d6a90d27fa0648899e16ee0e27e9a0cd2e579bf014c1"
       },
       {
         "path": "vending_loot_bp/entities/trader_loot_overworld.json",
-        "sha256": "62a530afef6741c2c32bf00cf2d287cc2a6d21856f17922f2c02df212bb97946"
+        "sha256": "b555ac994ffaf3cabc1cc41eb09624b9c7c32eeafe923b11da99f414848d24d0"
       }
     ],
-    "featureId": "vm:machine_loot_overworld",
-    "id": "vm:machine_loot_overworld/upgrade",
+    "featureId": "tel_vending:machine_loot_overworld",
+    "id": "tel_vending:machine_loot_overworld/upgrade",
     "text": "Use an Upgrade Kit on the lower block to cut its prices by about 30% until the machine is broken. Survival uses up the kit; a machine that is already upgraded says so and keeps your kit."
   },
   {
     "evidence": [
       {
         "path": "vending_bp/scripts/main.js",
-        "sha256": "3c71db07672b044aa89bdf0824f1dcc177600abb27fb056e758d42c9f941576e"
+        "sha256": "b0dab3469a8c71d77dcc12914e872900789e6e9d4adbf51c35c015dea8e2bb05"
       },
       {
         "path": "vending_loot_bp/blocks/machine_loot_overworld.json",
-        "sha256": "47f3b485aa5d4f43ea39c96f600f3959959c23ac8a0675a1ee5b39f270578d62"
+        "sha256": "a590755b6fb614222c49d6a90d27fa0648899e16ee0e27e9a0cd2e579bf014c1"
       },
       {
         "path": "vending_loot_bp/entities/trader_loot_overworld.json",
-        "sha256": "62a530afef6741c2c32bf00cf2d287cc2a6d21856f17922f2c02df212bb97946"
+        "sha256": "b555ac994ffaf3cabc1cc41eb09624b9c7c32eeafe923b11da99f414848d24d0"
       }
     ],
-    "featureId": "vm:machine_loot_overworld",
-    "id": "vm:machine_loot_overworld/build",
+    "featureId": "tel_vending:machine_loot_overworld",
+    "id": "tel_vending:machine_loot_overworld/build",
     "text": "To place blocks or torches against the upper block, crouch while aiming at it (hold Sneak while flying in Creative), then stand up again to trade. If a click right after crouching does nothing, click again."
   },
   {
     "evidence": [
       {
         "path": "vending_loot_bp/blocks/machine_loot_nether.json",
-        "sha256": "34a8774494e7e013ed0ab06923b393747cfdedc5b4fa54867b33bfd01e86747f"
+        "sha256": "a95629e9c39ecb983ca17c1658afb78980fc52f201534cdee695f2650c564735"
       },
       {
         "path": "vending_loot_bp/entities/trader_loot_nether.json",
-        "sha256": "40962c48e9c4cfc9549282b7b606b8e50abe2a5b90c83c764a2a9578da51d0b4"
+        "sha256": "3c0d858ae71c4a8e808cbdde5a72b4a9debf5d4719f4ab9cfd6f9d5266f6176c"
       }
     ],
-    "featureId": "vm:machine_loot_nether",
-    "id": "vm:machine_loot_nether/trade",
+    "featureId": "tel_vending:machine_loot_nether",
+    "id": "tel_vending:machine_loot_nether/trade",
     "text": "Use the machine to open its trade screen. Every offer is there from the start, and its stock never runs out."
   },
   {
     "evidence": [
       {
         "path": "vending_bp/scripts/main.js",
-        "sha256": "3c71db07672b044aa89bdf0824f1dcc177600abb27fb056e758d42c9f941576e"
+        "sha256": "b0dab3469a8c71d77dcc12914e872900789e6e9d4adbf51c35c015dea8e2bb05"
       },
       {
         "path": "vending_loot_bp/blocks/machine_loot_nether.json",
-        "sha256": "34a8774494e7e013ed0ab06923b393747cfdedc5b4fa54867b33bfd01e86747f"
+        "sha256": "a95629e9c39ecb983ca17c1658afb78980fc52f201534cdee695f2650c564735"
       },
       {
         "path": "vending_loot_bp/entities/trader_loot_nether.json",
-        "sha256": "40962c48e9c4cfc9549282b7b606b8e50abe2a5b90c83c764a2a9578da51d0b4"
+        "sha256": "3c0d858ae71c4a8e808cbdde5a72b4a9debf5d4719f4ab9cfd6f9d5266f6176c"
       }
     ],
-    "featureId": "vm:machine_loot_nether",
-    "id": "vm:machine_loot_nether/place",
+    "featureId": "tel_vending:machine_loot_nether",
+    "id": "tel_vending:machine_loot_nether/place",
     "text": "The machine is two blocks tall: place it on a floor with empty air above. Short grass or a snow layer in that space blocks it, so clear it first. Machines can stand right next to each other."
   },
   {
     "evidence": [
       {
         "path": "vending_bp/scripts/main.js",
-        "sha256": "3c71db07672b044aa89bdf0824f1dcc177600abb27fb056e758d42c9f941576e"
+        "sha256": "b0dab3469a8c71d77dcc12914e872900789e6e9d4adbf51c35c015dea8e2bb05"
       },
       {
         "path": "vending_loot_bp/blocks/machine_loot_nether.json",
-        "sha256": "34a8774494e7e013ed0ab06923b393747cfdedc5b4fa54867b33bfd01e86747f"
+        "sha256": "a95629e9c39ecb983ca17c1658afb78980fc52f201534cdee695f2650c564735"
       },
       {
         "path": "vending_loot_bp/entities/trader_loot_nether.json",
-        "sha256": "40962c48e9c4cfc9549282b7b606b8e50abe2a5b90c83c764a2a9578da51d0b4"
+        "sha256": "3c0d858ae71c4a8e808cbdde5a72b4a9debf5d4719f4ab9cfd6f9d5266f6176c"
       }
     ],
-    "featureId": "vm:machine_loot_nether",
-    "id": "vm:machine_loot_nether/breaking",
+    "featureId": "tel_vending:machine_loot_nether",
+    "id": "tel_vending:machine_loot_nether/breaking",
     "text": "In Survival, mine the lower block (any tool or your hand) to get the machine back; the upper block cannot be mined. Breaking it removes its upgrade."
   },
   {
     "evidence": [
       {
         "path": "vending_loot_bp/blocks/machine_loot_nether.json",
-        "sha256": "34a8774494e7e013ed0ab06923b393747cfdedc5b4fa54867b33bfd01e86747f"
+        "sha256": "a95629e9c39ecb983ca17c1658afb78980fc52f201534cdee695f2650c564735"
       },
       {
         "path": "vending_loot_bp/entities/trader_loot_nether.json",
-        "sha256": "40962c48e9c4cfc9549282b7b606b8e50abe2a5b90c83c764a2a9578da51d0b4"
+        "sha256": "3c0d858ae71c4a8e808cbdde5a72b4a9debf5d4719f4ab9cfd6f9d5266f6176c"
       }
     ],
-    "featureId": "vm:machine_loot_nether",
-    "id": "vm:machine_loot_nether/upgrade",
+    "featureId": "tel_vending:machine_loot_nether",
+    "id": "tel_vending:machine_loot_nether/upgrade",
     "text": "Use an Upgrade Kit on the lower block to cut its prices by about 30% until the machine is broken. Survival uses up the kit; a machine that is already upgraded says so and keeps your kit."
   },
   {
     "evidence": [
       {
         "path": "vending_bp/scripts/main.js",
-        "sha256": "3c71db07672b044aa89bdf0824f1dcc177600abb27fb056e758d42c9f941576e"
+        "sha256": "b0dab3469a8c71d77dcc12914e872900789e6e9d4adbf51c35c015dea8e2bb05"
       },
       {
         "path": "vending_loot_bp/blocks/machine_loot_nether.json",
-        "sha256": "34a8774494e7e013ed0ab06923b393747cfdedc5b4fa54867b33bfd01e86747f"
+        "sha256": "a95629e9c39ecb983ca17c1658afb78980fc52f201534cdee695f2650c564735"
       },
       {
         "path": "vending_loot_bp/entities/trader_loot_nether.json",
-        "sha256": "40962c48e9c4cfc9549282b7b606b8e50abe2a5b90c83c764a2a9578da51d0b4"
+        "sha256": "3c0d858ae71c4a8e808cbdde5a72b4a9debf5d4719f4ab9cfd6f9d5266f6176c"
       }
     ],
-    "featureId": "vm:machine_loot_nether",
-    "id": "vm:machine_loot_nether/build",
+    "featureId": "tel_vending:machine_loot_nether",
+    "id": "tel_vending:machine_loot_nether/build",
     "text": "To place blocks or torches against the upper block, crouch while aiming at it (hold Sneak while flying in Creative), then stand up again to trade. If a click right after crouching does nothing, click again."
   },
   {
     "evidence": [
       {
         "path": "vending_loot_bp/blocks/machine_loot_trial.json",
-        "sha256": "4b6522aaec95f7cbf36ed8f67d3fcd9e635a102570df4f54e524035ebd35ef1c"
+        "sha256": "4c0e816a7aba5fd947a8cb77bb2bda70b7ee86f37d7b9fc10f70760895aaae86"
       },
       {
         "path": "vending_loot_bp/entities/trader_loot_trial.json",
-        "sha256": "bbf8945b257e2c7fdb35b64fcb2793ade9c292774106e5ec0f135f7c88049e84"
+        "sha256": "be0a3fbfb036a6fc27fcae99a886bb173b68f672ff0af995467919efa89f21a3"
       }
     ],
-    "featureId": "vm:machine_loot_trial",
-    "id": "vm:machine_loot_trial/trade",
+    "featureId": "tel_vending:machine_loot_trial",
+    "id": "tel_vending:machine_loot_trial/trade",
     "text": "Use the machine to open its trade screen. Every offer is there from the start, and its stock never runs out."
   },
   {
     "evidence": [
       {
         "path": "vending_bp/scripts/main.js",
-        "sha256": "3c71db07672b044aa89bdf0824f1dcc177600abb27fb056e758d42c9f941576e"
+        "sha256": "b0dab3469a8c71d77dcc12914e872900789e6e9d4adbf51c35c015dea8e2bb05"
       },
       {
         "path": "vending_loot_bp/blocks/machine_loot_trial.json",
-        "sha256": "4b6522aaec95f7cbf36ed8f67d3fcd9e635a102570df4f54e524035ebd35ef1c"
+        "sha256": "4c0e816a7aba5fd947a8cb77bb2bda70b7ee86f37d7b9fc10f70760895aaae86"
       },
       {
         "path": "vending_loot_bp/entities/trader_loot_trial.json",
-        "sha256": "bbf8945b257e2c7fdb35b64fcb2793ade9c292774106e5ec0f135f7c88049e84"
+        "sha256": "be0a3fbfb036a6fc27fcae99a886bb173b68f672ff0af995467919efa89f21a3"
       }
     ],
-    "featureId": "vm:machine_loot_trial",
-    "id": "vm:machine_loot_trial/place",
+    "featureId": "tel_vending:machine_loot_trial",
+    "id": "tel_vending:machine_loot_trial/place",
     "text": "The machine is two blocks tall: place it on a floor with empty air above. Short grass or a snow layer in that space blocks it, so clear it first. Machines can stand right next to each other."
   },
   {
     "evidence": [
       {
         "path": "vending_bp/scripts/main.js",
-        "sha256": "3c71db07672b044aa89bdf0824f1dcc177600abb27fb056e758d42c9f941576e"
+        "sha256": "b0dab3469a8c71d77dcc12914e872900789e6e9d4adbf51c35c015dea8e2bb05"
       },
       {
         "path": "vending_loot_bp/blocks/machine_loot_trial.json",
-        "sha256": "4b6522aaec95f7cbf36ed8f67d3fcd9e635a102570df4f54e524035ebd35ef1c"
+        "sha256": "4c0e816a7aba5fd947a8cb77bb2bda70b7ee86f37d7b9fc10f70760895aaae86"
       },
       {
         "path": "vending_loot_bp/entities/trader_loot_trial.json",
-        "sha256": "bbf8945b257e2c7fdb35b64fcb2793ade9c292774106e5ec0f135f7c88049e84"
+        "sha256": "be0a3fbfb036a6fc27fcae99a886bb173b68f672ff0af995467919efa89f21a3"
       }
     ],
-    "featureId": "vm:machine_loot_trial",
-    "id": "vm:machine_loot_trial/breaking",
+    "featureId": "tel_vending:machine_loot_trial",
+    "id": "tel_vending:machine_loot_trial/breaking",
     "text": "In Survival, mine the lower block (any tool or your hand) to get the machine back; the upper block cannot be mined. Breaking it removes its upgrade."
   },
   {
     "evidence": [
       {
         "path": "vending_loot_bp/blocks/machine_loot_trial.json",
-        "sha256": "4b6522aaec95f7cbf36ed8f67d3fcd9e635a102570df4f54e524035ebd35ef1c"
+        "sha256": "4c0e816a7aba5fd947a8cb77bb2bda70b7ee86f37d7b9fc10f70760895aaae86"
       },
       {
         "path": "vending_loot_bp/entities/trader_loot_trial.json",
-        "sha256": "bbf8945b257e2c7fdb35b64fcb2793ade9c292774106e5ec0f135f7c88049e84"
+        "sha256": "be0a3fbfb036a6fc27fcae99a886bb173b68f672ff0af995467919efa89f21a3"
       }
     ],
-    "featureId": "vm:machine_loot_trial",
-    "id": "vm:machine_loot_trial/upgrade",
+    "featureId": "tel_vending:machine_loot_trial",
+    "id": "tel_vending:machine_loot_trial/upgrade",
     "text": "Use an Upgrade Kit on the lower block to cut its prices by about 30% until the machine is broken. Survival uses up the kit; a machine that is already upgraded says so and keeps your kit."
   },
   {
     "evidence": [
       {
         "path": "vending_bp/scripts/main.js",
-        "sha256": "3c71db07672b044aa89bdf0824f1dcc177600abb27fb056e758d42c9f941576e"
+        "sha256": "b0dab3469a8c71d77dcc12914e872900789e6e9d4adbf51c35c015dea8e2bb05"
       },
       {
         "path": "vending_loot_bp/blocks/machine_loot_trial.json",
-        "sha256": "4b6522aaec95f7cbf36ed8f67d3fcd9e635a102570df4f54e524035ebd35ef1c"
+        "sha256": "4c0e816a7aba5fd947a8cb77bb2bda70b7ee86f37d7b9fc10f70760895aaae86"
       },
       {
         "path": "vending_loot_bp/entities/trader_loot_trial.json",
-        "sha256": "bbf8945b257e2c7fdb35b64fcb2793ade9c292774106e5ec0f135f7c88049e84"
+        "sha256": "be0a3fbfb036a6fc27fcae99a886bb173b68f672ff0af995467919efa89f21a3"
       }
     ],
-    "featureId": "vm:machine_loot_trial",
-    "id": "vm:machine_loot_trial/build",
+    "featureId": "tel_vending:machine_loot_trial",
+    "id": "tel_vending:machine_loot_trial/build",
     "text": "To place blocks or torches against the upper block, crouch while aiming at it (hold Sneak while flying in Creative), then stand up again to trade. If a click right after crouching does nothing, click again."
   },
   {
     "evidence": [
       {
         "path": "vending_loot_bp/blocks/machine_loot_end.json",
-        "sha256": "e9182b9e4a1a16a24432029cb68d3f3bc56867d58891bba617902ba1d51c7628"
+        "sha256": "1cefc498ea617c79584cf5b267c6f2115d92a48ccef0223b2f0016dd9d533695"
       },
       {
         "path": "vending_loot_bp/entities/trader_loot_end.json",
-        "sha256": "11f9f943f6bee8bbd5f0198788dcba748aaeac01f0ae25cf3c608f440487459f"
+        "sha256": "aa9b0e84a63ab3326010ed72327644f3c5f0d721359938fba519e62081599da2"
       }
     ],
-    "featureId": "vm:machine_loot_end",
-    "id": "vm:machine_loot_end/trade",
+    "featureId": "tel_vending:machine_loot_end",
+    "id": "tel_vending:machine_loot_end/trade",
     "text": "Use the machine to open its trade screen. Every offer is there from the start, and its stock never runs out."
   },
   {
     "evidence": [
       {
         "path": "vending_loot_bp/blocks/machine_loot_end.json",
-        "sha256": "e9182b9e4a1a16a24432029cb68d3f3bc56867d58891bba617902ba1d51c7628"
+        "sha256": "1cefc498ea617c79584cf5b267c6f2115d92a48ccef0223b2f0016dd9d533695"
       },
       {
         "path": "vending_loot_bp/entities/trader_loot_end.json",
-        "sha256": "11f9f943f6bee8bbd5f0198788dcba748aaeac01f0ae25cf3c608f440487459f"
+        "sha256": "aa9b0e84a63ab3326010ed72327644f3c5f0d721359938fba519e62081599da2"
       }
     ],
-    "featureId": "vm:machine_loot_end",
-    "id": "vm:machine_loot_end/nether-star",
+    "featureId": "tel_vending:machine_loot_end",
+    "id": "tel_vending:machine_loot_end/nether-star",
     "text": "The Nether Star costs two full stacks of emeralds, so put one stack in each payment slot of the trade screen."
   },
   {
     "evidence": [
       {
         "path": "vending_bp/scripts/main.js",
-        "sha256": "3c71db07672b044aa89bdf0824f1dcc177600abb27fb056e758d42c9f941576e"
+        "sha256": "b0dab3469a8c71d77dcc12914e872900789e6e9d4adbf51c35c015dea8e2bb05"
       },
       {
         "path": "vending_loot_bp/blocks/machine_loot_end.json",
-        "sha256": "e9182b9e4a1a16a24432029cb68d3f3bc56867d58891bba617902ba1d51c7628"
+        "sha256": "1cefc498ea617c79584cf5b267c6f2115d92a48ccef0223b2f0016dd9d533695"
       },
       {
         "path": "vending_loot_bp/entities/trader_loot_end.json",
-        "sha256": "11f9f943f6bee8bbd5f0198788dcba748aaeac01f0ae25cf3c608f440487459f"
+        "sha256": "aa9b0e84a63ab3326010ed72327644f3c5f0d721359938fba519e62081599da2"
       }
     ],
-    "featureId": "vm:machine_loot_end",
-    "id": "vm:machine_loot_end/place",
+    "featureId": "tel_vending:machine_loot_end",
+    "id": "tel_vending:machine_loot_end/place",
     "text": "The machine is two blocks tall: place it on a floor with empty air above. Short grass or a snow layer in that space blocks it, so clear it first. Machines can stand right next to each other."
   },
   {
     "evidence": [
       {
         "path": "vending_bp/scripts/main.js",
-        "sha256": "3c71db07672b044aa89bdf0824f1dcc177600abb27fb056e758d42c9f941576e"
+        "sha256": "b0dab3469a8c71d77dcc12914e872900789e6e9d4adbf51c35c015dea8e2bb05"
       },
       {
         "path": "vending_loot_bp/blocks/machine_loot_end.json",
-        "sha256": "e9182b9e4a1a16a24432029cb68d3f3bc56867d58891bba617902ba1d51c7628"
+        "sha256": "1cefc498ea617c79584cf5b267c6f2115d92a48ccef0223b2f0016dd9d533695"
       },
       {
         "path": "vending_loot_bp/entities/trader_loot_end.json",
-        "sha256": "11f9f943f6bee8bbd5f0198788dcba748aaeac01f0ae25cf3c608f440487459f"
+        "sha256": "aa9b0e84a63ab3326010ed72327644f3c5f0d721359938fba519e62081599da2"
       }
     ],
-    "featureId": "vm:machine_loot_end",
-    "id": "vm:machine_loot_end/breaking",
+    "featureId": "tel_vending:machine_loot_end",
+    "id": "tel_vending:machine_loot_end/breaking",
     "text": "In Survival, mine the lower block (any tool or your hand) to get the machine back; the upper block cannot be mined. Breaking it removes its upgrade."
   },
   {
     "evidence": [
       {
         "path": "vending_loot_bp/blocks/machine_loot_end.json",
-        "sha256": "e9182b9e4a1a16a24432029cb68d3f3bc56867d58891bba617902ba1d51c7628"
+        "sha256": "1cefc498ea617c79584cf5b267c6f2115d92a48ccef0223b2f0016dd9d533695"
       },
       {
         "path": "vending_loot_bp/entities/trader_loot_end.json",
-        "sha256": "11f9f943f6bee8bbd5f0198788dcba748aaeac01f0ae25cf3c608f440487459f"
+        "sha256": "aa9b0e84a63ab3326010ed72327644f3c5f0d721359938fba519e62081599da2"
       }
     ],
-    "featureId": "vm:machine_loot_end",
-    "id": "vm:machine_loot_end/upgrade",
+    "featureId": "tel_vending:machine_loot_end",
+    "id": "tel_vending:machine_loot_end/upgrade",
     "text": "Use an Upgrade Kit on the lower block to cut its prices by about 30% until the machine is broken. Survival uses up the kit; a machine that is already upgraded says so and keeps your kit."
   },
   {
     "evidence": [
       {
         "path": "vending_bp/scripts/main.js",
-        "sha256": "3c71db07672b044aa89bdf0824f1dcc177600abb27fb056e758d42c9f941576e"
+        "sha256": "b0dab3469a8c71d77dcc12914e872900789e6e9d4adbf51c35c015dea8e2bb05"
       },
       {
         "path": "vending_loot_bp/blocks/machine_loot_end.json",
-        "sha256": "e9182b9e4a1a16a24432029cb68d3f3bc56867d58891bba617902ba1d51c7628"
+        "sha256": "1cefc498ea617c79584cf5b267c6f2115d92a48ccef0223b2f0016dd9d533695"
       },
       {
         "path": "vending_loot_bp/entities/trader_loot_end.json",
-        "sha256": "11f9f943f6bee8bbd5f0198788dcba748aaeac01f0ae25cf3c608f440487459f"
+        "sha256": "aa9b0e84a63ab3326010ed72327644f3c5f0d721359938fba519e62081599da2"
       }
     ],
-    "featureId": "vm:machine_loot_end",
-    "id": "vm:machine_loot_end/build",
+    "featureId": "tel_vending:machine_loot_end",
+    "id": "tel_vending:machine_loot_end/build",
     "text": "To place blocks or torches against the upper block, crouch while aiming at it (hold Sneak while flying in Creative), then stand up again to trade. If a click right after crouching does nothing, click again."
   }
 ]

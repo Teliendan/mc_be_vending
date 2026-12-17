@@ -25,11 +25,11 @@ delete globalThis.__vendingLifecycle;
 const components = {};
 const registry = { registerCustomComponent: (name, component) => { components[name] = component; } };
 callbacks.startup({ blockComponentRegistry: registry, itemComponentRegistry: registry });
-const machineComponent = components["vm:machine"];
+const machineComponent = components["tel_vending:machine"];
 const player = { typeId: "minecraft:player" };
 
 const key = ({ x, y, z }) => `${x},${y},${z}`;
-const permutation = (typeId, half) => ({ type: { id: typeId }, getState: name => name === "vm:half" ? half : undefined });
+const permutation = (typeId, half) => ({ type: { id: typeId }, getState: name => name === "tel_vending:half" ? half : undefined });
 
 function scene() {
     const blocks = new Map(), traders = [], writes = [], commands = [];
@@ -48,7 +48,7 @@ function scene() {
             assert.ok(match, "only native support-loss destruction is used");
             const location = { x: Number(match[1]), y: Number(match[2]), z: Number(match[3]) };
             const current = this.getBlock(location);
-            assert.ok(current.typeId.startsWith("vm:machine_"), "never destroy a vanished or replacement base");
+            assert.ok(current.typeId.startsWith("tel_vending:machine_"), "never destroy a vanished or replacement base");
             const old = current.permutation;
             current.setType("minecraft:air");
             // `setblock ... destroy` fires the block's onBreak (d.ts); no actor.
@@ -64,13 +64,13 @@ function scene() {
     }
     function trader(base, profession = "farmer") {
         const entity = {
-            typeId: `vm:trader_${profession}`, location: { x: base.x + 0.5, y: base.y + 1, z: base.z + 0.5 },
+            typeId: `tel_vending:trader_${profession}`, location: { x: base.x + 0.5, y: base.y + 1, z: base.z + 0.5 },
             isValid: true, removals: 0, remove() { this.removals++; this.isValid = false; },
         };
         traders.push(entity); return entity;
     }
     function machine(base, profession = "farmer") {
-        const type = `vm:machine_${profession}`;
+        const type = `tel_vending:machine_${profession}`;
         const lower = put(type, 0, base);
         const upper = put(type, 1, { ...base, y: base.y + 1 });
         return { lower, upper, trader: trader(base, profession) };
@@ -145,13 +145,13 @@ test("adjacent and vertically stacked machines keep their own traders", () => {
     assert.equal(target.trader.removals, 1);
     for (const m of [nearby, above]) {
         assert.equal(m.trader.removals, 0);
-        assert.ok(m.lower.typeId.startsWith("vm:machine_"));
-        assert.ok(m.upper.typeId.startsWith("vm:machine_"));
+        assert.ok(m.lower.typeId.startsWith("tel_vending:machine_"));
+        assert.ok(m.upper.typeId.startsWith("tel_vending:machine_"));
     }
 });
 
 test("counterpart replacements and wrong-half blocks are preserved", () => {
-    for (const [type, half] of [["minecraft:stone", undefined], ["vm:machine_farmer", 0], ["vm:machine_cleric", 1]]) {
+    for (const [type, half] of [["minecraft:stone", undefined], ["tel_vending:machine_farmer", 0], ["tel_vending:machine_cleric", 1]]) {
         const s = scene(), m = s.machine({ x: 0, y: 0, z: 0 });
         const replacement = s.put(type, half, m.upper.location);
         s.destroy(m.lower);
@@ -194,7 +194,7 @@ test("all 19 definitions keep unconditional any-tool base loot and explicit empt
             if (!file.startsWith("machine_") || !file.endsWith(".json")) continue;
             const block = JSON.parse(await readFile(new URL(`blocks/${file}`, root), "utf8"))["minecraft:block"];
             const basePath = block.components["minecraft:loot"];
-            const upper = block.permutations.find(p => p.condition === "q.block_state('vm:half') == 1");
+            const upper = block.permutations.find(p => p.condition === "q.block_state('tel_vending:half') == 1");
             const base = JSON.parse(await readFile(new URL(basePath, root), "utf8"));
             assert.deepEqual(base, { pools: [{ rolls: 1, entries: [{ type: "item", name: block.description.identifier,
                 functions: [{ function: "explosion_decay" }] }] }] });
@@ -218,7 +218,7 @@ test("cleanup lets native destruction handle both halves before support-loss rem
     for (const order of [["upper", "lower"], ["lower", "upper"]]) {
         const s = scene(), m = s.machine({ x: 0, y: 0, z: 0 });
         s.destroy(m[order[0]], { settle: false });
-        assert.ok(m[order[1]].typeId.startsWith("vm:machine_"), "first event cannot intercept native destruction of the next half");
+        assert.ok(m[order[1]].typeId.startsWith("tel_vending:machine_"), "first event cannot intercept native destruction of the next half");
         assert.equal(s.commands.length, 0);
         assert.equal(s.writes.length, 0);
         assert.equal(m.trader.removals, 0);
@@ -234,7 +234,7 @@ test("upper-only destruction removes a genuinely surviving base exactly once aft
     const s = scene(), m = s.machine({ x: -3, y: 9, z: 7 });
     s.destroy(m.upper, { settle: false });
     assert.equal(s.commands.length, 0);
-    assert.equal(m.lower.typeId, "vm:machine_farmer");
+    assert.equal(m.lower.typeId, "tel_vending:machine_farmer");
     flush();
     assert.deepEqual(s.commands, ["setblock -3 9 7 air destroy"]);
     assert.equal(m.trader.removals, 1);
@@ -247,8 +247,8 @@ test("queued cleanup preserves a replacement placed before settlement", () => {
     flush();
     assert.equal(s.writes.length, 0);
     assert.equal(s.commands.length, 0);
-    assert.equal(replacement.lower.typeId, "vm:machine_cleric");
-    assert.equal(replacement.upper.typeId, "vm:machine_cleric");
+    assert.equal(replacement.lower.typeId, "tel_vending:machine_cleric");
+    assert.equal(replacement.upper.typeId, "tel_vending:machine_cleric");
     assert.equal(replacement.trader.removals, 0);
 });
 

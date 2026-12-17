@@ -242,7 +242,7 @@
     "vending_rp": {
       "kind": "resource",
       "entries": {
-        "tile.vm:machine_farmer.name": {
+        "tile.tel_vending:machine_farmer.name": {
           "source": "Farmer Machine",
           "context": {
             "meaning": "Automated trade shop using the Farmer villager profession trade table. Block and hidden trading entity share the same display name. Do not translate as a worker operating a machine.",
@@ -296,7 +296,7 @@
             }
           }
         },
-        "entity.vm:trader_farmer.name": {
+        "entity.tel_vending:trader_farmer.name": {
           "source": "Farmer Machine",
           "context": {
             "meaning": "Automated trade shop using the Farmer villager profession trade table. Block and hidden trading entity share the same display name. Do not translate as a worker operating a machine.",
@@ -350,7 +350,7 @@
             }
           }
         },
-        "tile.vm:machine_fisherman.name": {
+        "tile.tel_vending:machine_fisherman.name": {
           "source": "Fisherman Machine",
           "context": {
             "meaning": "Automated trade shop using the Fisherman villager profession trade table. Block and hidden trading entity share the same display name. Do not translate as a worker operating a machine.",
@@ -404,7 +404,7 @@
             }
           }
         },
-        "entity.vm:trader_fisherman.name": {
+        "entity.tel_vending:trader_fisherman.name": {
           "source": "Fisherman Machine",
           "context": {
             "meaning": "Automated trade shop using the Fisherman villager profession trade table. Block and hidden trading entity share the same display name. Do not translate as a worker operating a machine.",
@@ -458,7 +458,7 @@
             }
           }
         },
-        "tile.vm:machine_shepherd.name": {
+        "tile.tel_vending:machine_shepherd.name": {
           "source": "Shepherd Machine",
           "context": {
             "meaning": "Automated trade shop using the Shepherd villager profession trade table. Block and hidden trading entity share the same display name. Do not translate as a worker operating a machine.",
@@ -512,7 +512,7 @@
             }
           }
         },
-        "entity.vm:trader_shepherd.name": {
+        "entity.tel_vending:trader_shepherd.name": {
           "source": "Shepherd Machine",
           "context": {
             "meaning": "Automated trade shop using the Shepherd villager profession trade table. Block and hidden trading entity share the same display name. Do not translate as a worker operating a machine.",
@@ -566,7 +566,7 @@
             }
           }
         },
-        "tile.vm:machine_fletcher.name": {
+        "tile.tel_vending:machine_fletcher.name": {
           "source": "Fletcher Machine",
           "context": {
             "meaning": "Automated trade shop using the Fletcher villager profession trade table. Block and hidden trading entity share the same display name. Do not translate as a worker operating a machine.",
@@ -620,7 +620,7 @@
             }
           }
         },
-        "entity.vm:trader_fletcher.name": {
+        "entity.tel_vending:trader_fletcher.name": {
           "source": "Fletcher Machine",
           "context": {
             "meaning": "Automated trade shop using the Fletcher villager profession trade table. Block and hidden trading entity share the same display name. Do not translate as a worker operating a machine.",
@@ -674,7 +674,7 @@
             }
           }
         },
-        "tile.vm:machine_librarian.name": {
+        "tile.tel_vending:machine_librarian.name": {
           "source": "Librarian Machine",
           "context": {
             "meaning": "Automated trade shop using the Librarian villager profession trade table. Block and hidden trading entity share the same display name. Do not translate as a worker operating a machine.",
@@ -728,7 +728,7 @@
             }
           }
         },
-        "entity.vm:trader_librarian.name": {
+        "entity.tel_vending:trader_librarian.name": {
           "source": "Librarian Machine",
           "context": {
             "meaning": "Automated trade shop using the Librarian villager profession trade table. Block and hidden trading entity share the same display name. Do not translate as a worker operating a machine.",
@@ -782,7 +782,7 @@
             }
           }
         },
-        "tile.vm:machine_cartographer.name": {
+        "tile.tel_vending:machine_cartographer.name": {
           "source": "Cartographer Machine",
           "context": {
             "meaning": "Automated trade shop using the Cartographer villager profession trade table. Block and hidden trading entity share the same display name. Do not translate as a worker operating a machine.",
@@ -836,7 +836,7 @@
             }
           }
         },
-        "entity.vm:trader_cartographer.name": {
+        "entity.tel_vending:trader_cartographer.name": {
           "source": "Cartographer Machine",
           "context": {
             "meaning": "Automated trade shop using the Cartographer villager profession trade table. Block and hidden trading entity share the same display name. Do not translate as a worker operating a machine.",
@@ -890,7 +890,7 @@
             }
           }
         },
-        "tile.vm:machine_cleric.name": {
+        "tile.tel_vending:machine_cleric.name": {
           "source": "Cleric Machine",
           "context": {
             "meaning": "Automated trade shop using the Cleric villager profession trade table. Block and hidden trading entity share the same display name. Do not translate as a worker operating a machine.",
@@ -944,7 +944,7 @@
             }
           }
         },
-        "entity.vm:trader_cleric.name": {
+        "entity.tel_vending:trader_cleric.name": {
           "source": "Cleric Machine",
           "context": {
             "meaning": "Automated trade shop using the Cleric villager profession trade table. Block and hidden trading entity share the same display name. Do not translate as a worker operating a machine.",
@@ -998,7 +998,7 @@
             }
           }
         },
-        "tile.vm:machine_armorer.name": {
+        "tile.tel_vending:machine_armorer.name": {
           "source": "Armorer Machine",
           "context": {
             "meaning": "Automated trade shop using the Armorer villager profession trade table. Block and hidden trading entity share the same display name. Do not translate as a worker operating a machine.",
@@ -1052,7 +1052,7 @@
             }
           }
         },
-        "entity.vm:trader_armorer.name": {
+        "entity.tel_vending:trader_armorer.name": {
           "source": "Armorer Machine",
           "context": {
             "meaning": "Automated trade shop using the Armorer villager profession trade table. Block and hidden trading entity share the same display name. Do not translate as a worker operating a machine.",
@@ -1106,7 +1106,7 @@
             }
           }
         },
-        "tile.vm:machine_weapon_smith.name": {
+        "tile.tel_vending:machine_weapon_smith.name": {
           "source": "Weapon Smith Machine",
           "context": {
             "meaning": "Automated trade shop using the Weapon Smith villager profession trade table. Block and hidden trading entity share the same display name. Do not translate as a worker operating a machine.",
@@ -1160,7 +1160,7 @@
             }
           }
         },
-        "entity.vm:trader_weapon_smith.name": {
+        "entity.tel_vending:trader_weapon_smith.name": {
           "source": "Weapon Smith Machine",
           "context": {
             "meaning": "Automated trade shop using the Weapon Smith villager profession trade table. Block and hidden trading entity share the same display name. Do not translate as a worker operating a machine.",
@@ -1214,7 +1214,7 @@
             }
           }
         },
-        "tile.vm:machine_tool_smith.name": {
+        "tile.tel_vending:machine_tool_smith.name": {
           "source": "Tool Smith Machine",
           "context": {
             "meaning": "Automated trade shop using the Tool Smith villager profession trade table. Block and hidden trading entity share the same display name. Do not translate as a worker operating a machine.",
@@ -1268,7 +1268,7 @@
             }
           }
         },
-        "entity.vm:trader_tool_smith.name": {
+        "entity.tel_vending:trader_tool_smith.name": {
           "source": "Tool Smith Machine",
           "context": {
             "meaning": "Automated trade shop using the Tool Smith villager profession trade table. Block and hidden trading entity share the same display name. Do not translate as a worker operating a machine.",
@@ -1322,7 +1322,7 @@
             }
           }
         },
-        "tile.vm:machine_butcher.name": {
+        "tile.tel_vending:machine_butcher.name": {
           "source": "Butcher Machine",
           "context": {
             "meaning": "Automated trade shop using the Butcher villager profession trade table. Block and hidden trading entity share the same display name. Do not translate as a worker operating a machine.",
@@ -1376,7 +1376,7 @@
             }
           }
         },
-        "entity.vm:trader_butcher.name": {
+        "entity.tel_vending:trader_butcher.name": {
           "source": "Butcher Machine",
           "context": {
             "meaning": "Automated trade shop using the Butcher villager profession trade table. Block and hidden trading entity share the same display name. Do not translate as a worker operating a machine.",
@@ -1430,7 +1430,7 @@
             }
           }
         },
-        "tile.vm:machine_leather_worker.name": {
+        "tile.tel_vending:machine_leather_worker.name": {
           "source": "Leather Worker Machine",
           "context": {
             "meaning": "Automated trade shop using the Leatherworker villager profession trade table. Block and hidden trading entity share the same display name. Do not translate as a worker operating a machine.",
@@ -1484,7 +1484,7 @@
             }
           }
         },
-        "entity.vm:trader_leather_worker.name": {
+        "entity.tel_vending:trader_leather_worker.name": {
           "source": "Leather Worker Machine",
           "context": {
             "meaning": "Automated trade shop using the Leatherworker villager profession trade table. Block and hidden trading entity share the same display name. Do not translate as a worker operating a machine.",
@@ -1538,7 +1538,7 @@
             }
           }
         },
-        "tile.vm:machine_stone_mason.name": {
+        "tile.tel_vending:machine_stone_mason.name": {
           "source": "Stone Mason Machine",
           "context": {
             "meaning": "Automated trade shop using the Mason villager profession trade table. Block and hidden trading entity share the same display name. Do not translate as a worker operating a machine.",
@@ -1592,7 +1592,7 @@
             }
           }
         },
-        "entity.vm:trader_stone_mason.name": {
+        "entity.tel_vending:trader_stone_mason.name": {
           "source": "Stone Mason Machine",
           "context": {
             "meaning": "Automated trade shop using the Mason villager profession trade table. Block and hidden trading entity share the same display name. Do not translate as a worker operating a machine.",
@@ -1646,7 +1646,7 @@
             }
           }
         },
-        "item.vm:upgrade_kit": {
+        "item.tel_vending:upgrade_kit": {
           "source": "Upgrade Kit",
           "context": {
             "meaning": "Consumable vending-machine upgrade which grants discounted trades, not a machine-level increment.",
@@ -1700,7 +1700,7 @@
             }
           }
         },
-        "tile.vm:machine_wandering_trader.name": {
+        "tile.tel_vending:machine_wandering_trader.name": {
           "source": "Wandering Trader Machine",
           "context": {
             "meaning": "Automated trade shop using the Wandering Trader villager profession trade table. Block and hidden trading entity share the same display name. Do not translate as a worker operating a machine.",
@@ -1754,7 +1754,7 @@
             }
           }
         },
-        "entity.vm:trader_wandering_trader.name": {
+        "entity.tel_vending:trader_wandering_trader.name": {
           "source": "Wandering Trader Machine",
           "context": {
             "meaning": "Automated trade shop using the Wandering Trader villager profession trade table. Block and hidden trading entity share the same display name. Do not translate as a worker operating a machine.",
@@ -1808,7 +1808,7 @@
             }
           }
         },
-        "tile.vm:machine_shulker.name": {
+        "tile.tel_vending:machine_shulker.name": {
           "source": "Shulker Machine",
           "context": {
             "meaning": "Shulker Machine.",
@@ -1862,7 +1862,7 @@
             }
           }
         },
-        "entity.vm:trader_shulker.name": {
+        "entity.tel_vending:trader_shulker.name": {
           "source": "Shulker Machine",
           "context": {
             "meaning": "Shulker Machine.",
@@ -1916,7 +1916,7 @@
             }
           }
         },
-        "item.vm:shulker_core": {
+        "item.tel_vending:shulker_core": {
           "source": "Shulker Core",
           "context": {
             "meaning": "Shulker Core.",
@@ -1970,7 +1970,7 @@
             }
           }
         },
-        "vending.message.upgraded": {
+        "tel_vending.message.upgraded": {
           "source": "§eThis machine is already upgraded.",
           "context": {
             "meaning": "Discount upgrade is already applied; item is not consumed again.",
@@ -2027,7 +2027,7 @@
             }
           }
         },
-        "vending.message.upgrade": {
+        "tel_vending.message.upgrade": {
           "source": "§aUpgraded — this machine now trades at a discount.",
           "context": {
             "meaning": "Upgrade Kit consumed successfully; this machine now offers discounted trades.",
@@ -2192,7 +2192,7 @@
             }
           }
         },
-        "tile.vm:machine_loot_overworld.name": {
+        "tile.tel_vending:machine_loot_overworld.name": {
           "source": "Overworld Loot Machine",
           "context": {
             "meaning": "Overworld Loot Machine: an automated trade shop that sells the mob loot of the Overworld stage for emeralds, for players whose world cannot produce it (Peaceful difficulty). Block and hidden trading entity share the same display name. \"Loot Machine\" is the machine, not a person; do not translate as a worker or a thief.",
@@ -2246,7 +2246,7 @@
             }
           }
         },
-        "entity.vm:trader_loot_overworld.name": {
+        "entity.tel_vending:trader_loot_overworld.name": {
           "source": "Overworld Loot Machine",
           "context": {
             "meaning": "Overworld Loot Machine: an automated trade shop that sells the mob loot of the Overworld stage for emeralds, for players whose world cannot produce it (Peaceful difficulty). Block and hidden trading entity share the same display name. \"Loot Machine\" is the machine, not a person; do not translate as a worker or a thief.",
@@ -2300,7 +2300,7 @@
             }
           }
         },
-        "tile.vm:machine_loot_nether.name": {
+        "tile.tel_vending:machine_loot_nether.name": {
           "source": "Nether Loot Machine",
           "context": {
             "meaning": "Nether Loot Machine: an automated trade shop that sells the mob loot of the Nether stage for emeralds, for players whose world cannot produce it (Peaceful difficulty). Block and hidden trading entity share the same display name. \"Loot Machine\" is the machine, not a person; do not translate as a worker or a thief.",
@@ -2354,7 +2354,7 @@
             }
           }
         },
-        "entity.vm:trader_loot_nether.name": {
+        "entity.tel_vending:trader_loot_nether.name": {
           "source": "Nether Loot Machine",
           "context": {
             "meaning": "Nether Loot Machine: an automated trade shop that sells the mob loot of the Nether stage for emeralds, for players whose world cannot produce it (Peaceful difficulty). Block and hidden trading entity share the same display name. \"Loot Machine\" is the machine, not a person; do not translate as a worker or a thief.",
@@ -2408,7 +2408,7 @@
             }
           }
         },
-        "tile.vm:machine_loot_trial.name": {
+        "tile.tel_vending:machine_loot_trial.name": {
           "source": "Trial Loot Machine",
           "context": {
             "meaning": "Trial Loot Machine: an automated trade shop that sells the mob loot of the Trial stage for emeralds, for players whose world cannot produce it (Peaceful difficulty). Block and hidden trading entity share the same display name. \"Loot Machine\" is the machine, not a person; do not translate as a worker or a thief.",
@@ -2462,7 +2462,7 @@
             }
           }
         },
-        "entity.vm:trader_loot_trial.name": {
+        "entity.tel_vending:trader_loot_trial.name": {
           "source": "Trial Loot Machine",
           "context": {
             "meaning": "Trial Loot Machine: an automated trade shop that sells the mob loot of the Trial stage for emeralds, for players whose world cannot produce it (Peaceful difficulty). Block and hidden trading entity share the same display name. \"Loot Machine\" is the machine, not a person; do not translate as a worker or a thief.",
@@ -2516,7 +2516,7 @@
             }
           }
         },
-        "tile.vm:machine_loot_end.name": {
+        "tile.tel_vending:machine_loot_end.name": {
           "source": "End Loot Machine",
           "context": {
             "meaning": "End Loot Machine: an automated trade shop that sells the mob loot of the End stage for emeralds, for players whose world cannot produce it (Peaceful difficulty). Block and hidden trading entity share the same display name. \"Loot Machine\" is the machine, not a person; do not translate as a worker or a thief.",
@@ -2570,7 +2570,7 @@
             }
           }
         },
-        "entity.vm:trader_loot_end.name": {
+        "entity.tel_vending:trader_loot_end.name": {
           "source": "End Loot Machine",
           "context": {
             "meaning": "End Loot Machine: an automated trade shop that sells the mob loot of the End stage for emeralds, for players whose world cannot produce it (Peaceful difficulty). Block and hidden trading entity share the same display name. \"Loot Machine\" is the machine, not a person; do not translate as a worker or a thief.",

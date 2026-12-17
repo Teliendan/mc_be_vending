@@ -2,7 +2,7 @@
     "format_version": "1.20.10",
     "minecraft:recipe_shaped": {
         "description": {
-            "identifier": "vm:machine_tool_smith_recipe"
+            "identifier": "tel_vending:machine_tool_smith_recipe"
         },
         "tags": [
             "crafting_table"
@@ -35,7 +35,7 @@
             }
         ],
         "result": {
-            "item": "vm:machine_tool_smith",
+            "item": "tel_vending:machine_tool_smith",
             "count": 1
         }
     }

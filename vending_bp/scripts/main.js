@@ -5,10 +5,10 @@ import { createBuildModeController, hasSneakIntent } from "./build_mode.js";
 // ---------------------------------------------------------------------------
 // Vending machine: block + hidden trader
 //
-// A machine is one custom block occupying two positions -- vm:half 0 (solid,
-// selectable, breakable) and vm:half 1 (solid, normally selection_box:false so
+// A machine is one custom block occupying two positions -- tel_vending:half 0 (solid,
+// selectable, breakable) and tel_vending:half 1 (solid, normally selection_box:false so
 // clicks reach the trader; selectable while crouching to build against it) --
-// with an invisible vm:trader_<prof> entity
+// with an invisible tel_vending:trader_<prof> entity
 // standing inside the upper half. The entity owns the trade table; the block
 // owns collision, placement and breaking.
 //
@@ -17,9 +17,9 @@ import { createBuildModeController, hasSneakIntent } from "./build_mode.js";
 // tier -- it cannot.
 // ---------------------------------------------------------------------------
 
-const BLOCK_PREFIX = "vm:machine_";
-const TRADER_PREFIX = "vm:trader_";
-const TRADER_FAMILY = "vm_trader";
+const BLOCK_PREFIX = "tel_vending:machine_";
+const TRADER_PREFIX = "tel_vending:trader_";
+const TRADER_FAMILY = "tel_vending_trader";
 const buildMode = createBuildModeController(world);
 
 world.afterEvents.worldLoad.subscribe(() => {
@@ -62,7 +62,7 @@ world.afterEvents.entityLoad.subscribe(({ entity }) => {
     const l = entity.location;
     const head = entity.dimension.getBlock({ x: Math.floor(l.x), y: Math.floor(l.y), z: Math.floor(l.z) });
     if (!head) return;
-    if (head.typeId !== BLOCK_PREFIX + entity.typeId.slice(TRADER_PREFIX.length) || head.permutation.getState("vm:half") !== 1) {
+    if (head.typeId !== BLOCK_PREFIX + entity.typeId.slice(TRADER_PREFIX.length) || head.permutation.getState("tel_vending:half") !== 1) {
         entity.remove();
         return;
     }
@@ -74,8 +74,8 @@ world.afterEvents.entityLoad.subscribe(({ entity }) => {
 // It is only ever set, never cleared: breaking the machine removes it anyway.
 function showUpgraded(head) {
     for (const block of [head.below(), head]) {
-        if (block.typeId !== head.typeId || block.permutation.getState("vm:upgraded") === true) continue;
-        block.setPermutation(block.permutation.withState("vm:upgraded", true));
+        if (block.typeId !== head.typeId || block.permutation.getState("tel_vending:upgraded") === true) continue;
+        block.setPermutation(block.permutation.withState("tel_vending:upgraded", true));
     }
 }
 
@@ -106,8 +106,8 @@ function headroom(base) {
 
 // Scripted arm swing (RP animations/swing.animation.json): the engine does not swing for a custom item's onUseOn. Others and
 // F5 see it, the player's own first-person view does not (bedrock-scripting arm-swing.md).
-const SWING = "animation.vm.swing";
-const SWING_OPTIONS = { controller: "vm.swing", stopExpression: "query.all_animations_finished", blendOutTime: 0 };
+const SWING = "animation.tel_vending.swing";
+const SWING_OPTIONS = { controller: "tel_vending.swing", stopExpression: "query.all_animations_finished", blendOutTime: 0 };
 
 // One-off burst of green villager sparkles over the whole machine.
 function sparkle(baseBlock) {
@@ -129,18 +129,18 @@ function tradersAt(dimension, baseBlock, profession) {
 }
 
 // --- placement: raise the upper half and spawn the trader ------------------
-// vm:machine beforeOnPlayerPlace already cancelled placement without headroom
-// in this tick, and an item always places the base (vm:half 0).
+// tel_vending:machine beforeOnPlayerPlace already cancelled placement without headroom
+// in this tick, and an item always places the base (tel_vending:half 0).
 world.afterEvents.playerPlaceBlock.subscribe(({ block }) => {
     if (!block.typeId.startsWith(BLOCK_PREFIX)) return;
-    block.above().setPermutation(BlockPermutation.resolve(block.typeId, { "vm:half": 1 }));
+    block.above().setPermutation(BlockPermutation.resolve(block.typeId, { "tel_vending:half": 1 }));
     hideShadow(block.dimension.spawnEntity(TRADER_PREFIX + professionOf(block.typeId), traderSpot(block)));
 });
 
 // --- destruction: the block's onBreak, deferred one tick --------------------
 function removeMachine(dimension, location, oldPermutation, { dropBase }) {
     const typeId = oldPermutation.type.id;
-    const half = oldPermutation.getState("vm:half");
+    const half = oldPermutation.getState("tel_vending:half");
     const base = { location: { ...location, y: location.y - half } };
     const counterpartLocation = { ...location, y: location.y + (half === 0 ? 1 : -1) };
     try {
@@ -149,7 +149,7 @@ function removeMachine(dimension, location, oldPermutation, { dropBase }) {
         const current = dimension.getBlock(location);
         if (current?.typeId.startsWith(BLOCK_PREFIX)) return;
         const counterpart = dimension.getBlock(counterpartLocation);
-        if (counterpart?.typeId === typeId && counterpart.permutation.getState("vm:half") === 1 - half) {
+        if (counterpart?.typeId === typeId && counterpart.permutation.getState("tel_vending:half") === 1 - half) {
             if (half === 1 && dropBase) {
                 // The upper half has no loot. Its surviving base falls as a
                 // native support-loss drop, outside the original blast context.
@@ -169,7 +169,7 @@ function removeMachine(dimension, location, oldPermutation, { dropBase }) {
 
 // --- custom components -----------------------------------------------------
 system.beforeEvents.startup.subscribe((init) => {
-    init.blockComponentRegistry.registerCustomComponent("vm:machine", {
+    init.blockComponentRegistry.registerCustomComponent("tel_vending:machine", {
         beforeOnPlayerPlace(event) {
             if (!headroom(event.block)) event.cancel = true;
         },
@@ -186,25 +186,25 @@ system.beforeEvents.startup.subscribe((init) => {
             system.run(() => removeMachine(dimension, location, oldPermutation, { dropBase }));
         },
     });
-    init.itemComponentRegistry.registerCustomComponent("vm:upgrade_kit", {
-        // Right-click the base with it. One kit per machine. The flag is the vm:upgraded
+    init.itemComponentRegistry.registerCustomComponent("tel_vending:upgrade_kit", {
+        // Right-click the base with it. One kit per machine. The flag is the tel_vending:upgraded
         // block state of both halves, so it travels with the machine and dies with it.
         // Custom item onUseOn is privileged: finish in this callback.
         onUseOn(event) {
             const block = event.block;
             const player = event.source;
             // Only the base: the head is selectable only while building against it.
-            if (!block.typeId.startsWith(BLOCK_PREFIX) || block.permutation.getState("vm:half") !== 0) return;
+            if (!block.typeId.startsWith(BLOCK_PREFIX) || block.permutation.getState("tel_vending:half") !== 0) return;
             const head = block.above();
             const trader = tradersAt(block.dimension, block, professionOf(block.typeId))[0];
             if (!trader) return;
 
-            if (block.permutation.getState("vm:upgraded") === true) {
+            if (block.permutation.getState("tel_vending:upgraded") === true) {
                 player.sendMessage(message("upgraded"));
                 return;
             }
 
-            trader.triggerEvent("vm:apply_upgrade");
+            trader.triggerEvent("tel_vending:apply_upgrade");
             // The kit is the used item; it does not stack and has no off-hand use.
             if (player.getGameMode() !== "Creative") player.getComponent("minecraft:equippable").setEquipment("Mainhand");
             showUpgraded(head);

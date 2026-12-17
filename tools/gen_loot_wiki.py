@@ -1,6 +1,6 @@
 """Generate the player-wiki records of the four Loot Machines.
 
-Owns, inside mods/vending/wiki/: the `vm:machine_loot_*` entries of features.json and media.json
+Owns, inside mods/vending/wiki/: the `tel_vending:machine_loot_*` entries of features.json and media.json
 (other entries are kept byte for byte), plus behavior/loot-machines.json and
 player/loot-machines.json. Loot Machines have no limitations: no storage and blocking water are
 intended machine behaviour, not limitations (owner, 2026-11-22; docs/wiki.md). The per-item "why is this sold" sentences come from
@@ -180,13 +180,13 @@ def build():
 
     features, behavior, media, player = [], [], [], []
     for stage, suffix, name in STAGES:
-        fid = 'vm:machine_loot_' + suffix
+        fid = 'tel_vending:machine_loot_' + suffix
         pack = 'vending_loot_bp/'
         shipped = [pack + 'blocks/machine_loot_%s.json' % suffix, pack + 'entities/trader_loot_%s.json' % suffix]
         recipe = pack + 'recipes/machine_loot_%s.json' % suffix
         features.append({
             'id': fid, 'slug': 'machine_loot_' + suffix, 'name': name, 'kind': 'block',
-            'aliases': [], 'nativeIds': ['vm:machine_loot_' + suffix, 'vm:trader_loot_' + suffix],
+            'aliases': [], 'nativeIds': ['tel_vending:machine_loot_' + suffix, 'tel_vending:trader_loot_' + suffix],
             'obtaining': [{'id': fid + '/obtain', 'kind': 'crafting',
                            'text': obtain_text(suffix, recipe), 'related': []}],
             'relations': [], 'evidence': pin(*shipped, recipe),
@@ -204,7 +204,7 @@ def build():
             behavior.insert(len(behavior) - 4, {'evidence': ev, 'featureId': fid, 'id': fid + '/nether-star',
                              'text': 'The Nether Star costs two full stacks of emeralds, so put one stack in each payment slot of the trade screen.'})
         media.append({'id': fid + '/icon', 'featureId': fid,
-                      'source': 'vending_rp/textures/blocks/vm_machine_head_loot_%s.png' % suffix,
+                      'source': 'vending_rp/textures/tel/vending/machine_head_loot_%s.png' % suffix,
                       'kind': 'texture', 'alt': name,
                       'render': {'blockId': fid} | MACHINE_RENDER})
 
@@ -246,9 +246,9 @@ def build():
 
 # Placed and upgraded pictures of a two-block machine (tools/wiki declarative scene render): the lower half
 # body and the upper half head, drawn in each upgrade state.
-MACHINE_RENDER = {'parts': [{'offset': [0, 0, 0], 'states': {'vm:half': 0}}, {'offset': [0, 16, 0], 'states': {'vm:half': 1}}],
-                  'variants': {'placed': {'label': 'Placed machine', 'states': {'vm:upgraded': False}},
-                               'upgraded': {'label': 'Upgraded machine', 'states': {'vm:upgraded': True}}}}
+MACHINE_RENDER = {'parts': [{'offset': [0, 0, 0], 'states': {'tel_vending:half': 0}}, {'offset': [0, 16, 0], 'states': {'tel_vending:half': 1}}],
+                  'variants': {'placed': {'label': 'Placed machine', 'states': {'tel_vending:upgraded': False}},
+                               'upgraded': {'label': 'Upgraded machine', 'states': {'tel_vending:upgraded': True}}}}
 
 
 def dumps(data):
@@ -270,8 +270,8 @@ def merge(path, new, key, prefix, section=None):
 def outputs():
     features, behavior, media, player = build()
     return {
-        'features.json': dumps(merge('features.json', features, 'id', 'vm:machine_loot_', 'features')),
-        'media.json': dumps(merge('media.json', media, 'id', 'vm:machine_loot_')),
+        'features.json': dumps(merge('features.json', features, 'id', 'tel_vending:machine_loot_', 'features')),
+        'media.json': dumps(merge('media.json', media, 'id', 'tel_vending:machine_loot_')),
         'behavior/loot-machines.json': dumps(behavior),
         'player/loot-machines.json': dumps(player),
     }

@@ -1,6 +1,6 @@
 [
   {
-    "featureId": "vm:machine_loot_overworld",
+    "featureId": "tel_vending:machine_loot_overworld",
     "details": {
       "summary": "Sells mob loot for emeralds. It is made for Peaceful worlds, where these mobs never appear, and also saves you farming them on other difficulties. Anyone can craft and use it, on any difficulty.",
       "sections": [
@@ -85,16 +85,16 @@
       },
       {
         "path": "vending_loot_bp/blocks/machine_loot_overworld.json",
-        "sha256": "47f3b485aa5d4f43ea39c96f600f3959959c23ac8a0675a1ee5b39f270578d62"
+        "sha256": "a590755b6fb614222c49d6a90d27fa0648899e16ee0e27e9a0cd2e579bf014c1"
       },
       {
         "path": "vending_loot_bp/entities/trader_loot_overworld.json",
-        "sha256": "62a530afef6741c2c32bf00cf2d287cc2a6d21856f17922f2c02df212bb97946"
+        "sha256": "b555ac994ffaf3cabc1cc41eb09624b9c7c32eeafe923b11da99f414848d24d0"
       }
     ]
   },
   {
-    "featureId": "vm:machine_loot_nether",
+    "featureId": "tel_vending:machine_loot_nether",
     "details": {
       "summary": "Sells mob loot for emeralds. It is made for Peaceful worlds, where these mobs never appear, and also saves you farming them on other difficulties. Anyone can craft and use it, on any difficulty.",
       "sections": [
@@ -143,16 +143,16 @@
       },
       {
         "path": "vending_loot_bp/blocks/machine_loot_nether.json",
-        "sha256": "34a8774494e7e013ed0ab06923b393747cfdedc5b4fa54867b33bfd01e86747f"
+        "sha256": "a95629e9c39ecb983ca17c1658afb78980fc52f201534cdee695f2650c564735"
       },
       {
         "path": "vending_loot_bp/entities/trader_loot_nether.json",
-        "sha256": "40962c48e9c4cfc9549282b7b606b8e50abe2a5b90c83c764a2a9578da51d0b4"
+        "sha256": "3c0d858ae71c4a8e808cbdde5a72b4a9debf5d4719f4ab9cfd6f9d5266f6176c"
       }
     ]
   },
   {
-    "featureId": "vm:machine_loot_trial",
+    "featureId": "tel_vending:machine_loot_trial",
     "details": {
       "summary": "Sells mob loot for emeralds. It is made for Peaceful worlds, where these mobs never appear, and also saves you farming them on other difficulties. Anyone can craft and use it, on any difficulty.",
       "sections": [
@@ -193,16 +193,16 @@
       },
       {
         "path": "vending_loot_bp/blocks/machine_loot_trial.json",
-        "sha256": "4b6522aaec95f7cbf36ed8f67d3fcd9e635a102570df4f54e524035ebd35ef1c"
+        "sha256": "4c0e816a7aba5fd947a8cb77bb2bda70b7ee86f37d7b9fc10f70760895aaae86"
       },
       {
         "path": "vending_loot_bp/entities/trader_loot_trial.json",
-        "sha256": "bbf8945b257e2c7fdb35b64fcb2793ade9c292774106e5ec0f135f7c88049e84"
+        "sha256": "be0a3fbfb036a6fc27fcae99a886bb173b68f672ff0af995467919efa89f21a3"
       }
     ]
   },
   {
-    "featureId": "vm:machine_loot_end",
+    "featureId": "tel_vending:machine_loot_end",
     "details": {
       "summary": "Sells mob loot for emeralds. It is made for Peaceful worlds, where these mobs never appear, and also saves you farming them on other difficulties. Anyone can craft and use it, on any difficulty.",
       "sections": [
@@ -227,11 +227,11 @@
       },
       {
         "path": "vending_loot_bp/blocks/machine_loot_end.json",
-        "sha256": "e9182b9e4a1a16a24432029cb68d3f3bc56867d58891bba617902ba1d51c7628"
+        "sha256": "1cefc498ea617c79584cf5b267c6f2115d92a48ccef0223b2f0016dd9d533695"
       },
       {
         "path": "vending_loot_bp/entities/trader_loot_end.json",
-        "sha256": "11f9f943f6bee8bbd5f0198788dcba748aaeac01f0ae25cf3c608f440487459f"
+        "sha256": "aa9b0e84a63ab3326010ed72327644f3c5f0d721359938fba519e62081599da2"
       }
     ]
   }

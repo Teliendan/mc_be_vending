@@ -2,15 +2,15 @@
   "format_version": "1.10.0",
   "minecraft:client_entity": {
     "description": {
-      "identifier": "vm:trader_loot_end",
+      "identifier": "tel_vending:trader_loot_end",
       "materials": {
         "default": "entity_alphatest"
       },
       "textures": {
-        "default": "textures/blocks/vm_machine_head_loot_end"
+        "default": "textures/tel/vending/machine_head_loot_end"
       },
       "geometry": {
-        "default": "geometry.vm_invisible"
+        "default": "geometry.tel_vending.invisible"
       },
       "render_controllers": [
         "controller.render.default"

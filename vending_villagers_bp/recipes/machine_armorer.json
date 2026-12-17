@@ -2,7 +2,7 @@
     "format_version": "1.20.10",
     "minecraft:recipe_shaped": {
         "description": {
-            "identifier": "vm:machine_armorer_recipe"
+            "identifier": "tel_vending:machine_armorer_recipe"
         },
         "tags": [
             "crafting_table"
@@ -35,7 +35,7 @@
             }
         ],
         "result": {
-            "item": "vm:machine_armorer",
+            "item": "tel_vending:machine_armorer",
             "count": 1
         }
     }

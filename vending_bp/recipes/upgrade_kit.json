@@ -2,7 +2,7 @@
     "format_version": "1.20.10",
     "minecraft:recipe_shaped": {
         "description": {
-            "identifier": "vm:upgrade_kit"
+            "identifier": "tel_vending:upgrade_kit"
         },
         "tags": [
             "crafting_table"
@@ -35,7 +35,7 @@
             }
         ],
         "result": {
-            "item": "vm:upgrade_kit",
+            "item": "tel_vending:upgrade_kit",
             "count": 1
         }
     }

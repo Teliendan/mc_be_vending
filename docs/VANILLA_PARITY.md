@@ -6,7 +6,7 @@ Marks: `[in game]` = the owner saw it; unmarked behaviour is proven by offline t
 
 ## Machine block
 
-One custom block in two positions: `vm:half` 0 (base: selectable, mineable, owns the loot) and `vm:half` 1 (head: holds the
+One custom block in two positions: `tel_vending:half` 0 (base: selectable, mineable, owns the loot) and `tel_vending:half` 1 (head: holds the
 trader, selection box only while crouch-building). Counterparts: Block of Iron for material, a door for paired ownership, a
 villager for trading. All 19 machines (13 villagers, wandering trader, shulker, 4 Loot Machines) come from
 `gen_machine_blocks.py`; `gen_extra_machines.py` clones the farmer machine for the non-villager ones.
@@ -17,9 +17,9 @@ villager for trading. All 19 machines (13 villagers, wandering trader, shulker, 
   `block_materials.json`. Owner: any tool or the bare hand collects a machine; mining 8 and blast 1200 stay, so TNT cannot
   destroy a machine.
 - Water: both halves are solid and block water (`liquid_detection` blocking), no waterlogging, like solid workstations.
-- Tags: blocks carry only `minecraft:is_pickaxe_item_destructible`. Traders carry only the private family `vm_trader`, never
+- Tags: blocks carry only `minecraft:is_pickaxe_item_destructible`. Traders carry only the private family `tel_vending_trader`, never
   `mob`, `villager`, `wandering_trader`, `shulker` or `monster`: mobs ignore machines [in game 1.26.63].
-- Placement: Core's `vm:machine` `beforeOnPlayerPlace` cancels before the item is used when the head cell is not air, is above
+- Placement: Core's `tel_vending:machine` `beforeOnPlayerPlace` cancels before the item is used when the head cell is not air, is above
   the build limit, or holds an actor (hidden machine traders, dropped items, XP, projectiles and spectators do not count).
   The after-place handler then sets the head and spawns the trader, with no fallback path. Machines may touch side by side or
   diagonally; a neighbour's invisible trader never blocks placement, a real mob does [in game].
@@ -31,15 +31,15 @@ villager for trading. All 19 machines (13 villagers, wandering trader, shulker, 
 
 ## Trader and upgrade
 
-The trader (`vm:trader_<profession>`) is an invisible, persistent, damage-immune exchange fixture: no biological villager or
+The trader (`tel_vending:trader_<profession>`) is an invisible, persistent, damage-immune exchange fixture: no biological villager or
 shulker behaviour, no stored stock (no hopper, comparator or chest logic). Spawn eggs are hidden (`is_spawnable: false`, still
 summonable). Invisibility removes the shadow and is re-applied on every load. Traders have no hurt, death, step or eat sounds
 and no poses, on purpose: they are invisible, take no damage, do not move and are not fed.
 
-- Upgrade Kit (stack 1): use on the base. The item callback is privileged, so the upgrade (`vm:apply_upgrade`, `vm:upgraded`
+- Upgrade Kit (stack 1): use on the base. The item callback is privileged, so the upgrade (`tel_vending:apply_upgrade`, `tel_vending:upgraded`
   block state on both halves) and the Survival payment happen in that callback. Creative keeps the kit; an already-upgraded
   machine costs nothing. [in game: Survival pays once, Creative keeps the kit, a second use says "already upgraded"]
-- A successful upgrade also plays `animation.vm.swing` (RP `animations/swing.animation.json`, from `bedrock-scripting`
+- A successful upgrade also plays `animation.tel_vending.swing` (RP `animations/swing.animation.json`, from `bedrock-scripting`
   `gen_swing_animation.py`): other players and F5 see it, the own first-person view does not; a refused kit does not swing.
   Offline only, not seen in game.
 - On `entityLoad` a trader whose head block is not its own machine is removed (orphan); otherwise its shadow and build mode
@@ -48,7 +48,7 @@ and no poses, on purpose: they are invisible, take no damage, do not move and ar
 ## Build mode: crouch placement against the head
 
 WORKAROUND (`docs/workarounds.md`, row "Crouch placement on vending heads"): the head is entity-backed and entity use cannot
-pass through to the block behind. `vending_bp/scripts/build_mode.js` exposes the head's full selection box (`vm:build_mode`)
+pass through to the block behind. `vending_bp/scripts/build_mode.js` exposes the head's full selection box (`tel_vending:build_mode`)
 once per tick while a player crouches, or holds Sneak in Creative flight, and aims at it within 6 blocks with no block in
 between. Minecraft itself then places the block or torch (faces, orientation, item use): the script places nothing. The head
 keeps full collision and stays unmineable. Standing, looking away or leaving restores the hidden box for trading.
@@ -60,7 +60,7 @@ keeps full collision and stays unmineable. Standing, looking away or leaving res
 - Loaded traders reset saved temporary state; heads in unloaded chunks reset when loaded. Multiplayer priority and unload
   are tested offline only (`tests/build_mode.test.mjs`).
 - Deferred engine options (re-check after a Minecraft update): native `minecraft:multi_block` with `Block.getParts()` could
-  replace the manual head (owner: deferred; needs migration from `vm:half`, item and loot changes, in-game tests).
+  replace the manual head (owner: deferred; needs migration from `tel_vending:half`, item and loot changes, in-game tests).
   `entityStartSneaking`/`entityStopSneaking` cannot replace the tick loop, because `hasSneakIntent` also reads the raw Sneak
   button. 2.12.0 has no native passthrough or per-player selection box; `playerItemAttackEntity` is attack only; an
   `entity_storage` block removes the stored trader from the world, so it cannot host a tradeable trader.

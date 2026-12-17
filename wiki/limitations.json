@@ -1,58 +1,58 @@
 [
   {
-    "featureId": "vm:machine_leather_worker",
-    "id": "vm:machine_leather_worker/undyed",
+    "featureId": "tel_vending:machine_leather_worker",
+    "id": "tel_vending:machine_leather_worker/undyed",
     "text": "Leather armour is sold undyed, unlike a leather worker villager’s coloured pieces. Dye it yourself after buying it.",
     "evidence": [
       {
         "path": "vending_villagers_bp/blocks/machine_leather_worker.json",
-        "sha256": "dedf66b38fa89c3b938d8efc734dc060b18b2052ea6e8ccd9dceddbd7fb3f0b4"
+        "sha256": "390ada77ffd9e0bc033eec3c45b4cc49a29b65c2ebacfb3faa549479d5393a65"
       },
       {
         "path": "vending_villagers_bp/entities/trader_leather_worker.json",
-        "sha256": "b4acd0ed2a368d5a40438f1c323588321ae225e8ebb9b52cf155fb372d71b628"
+        "sha256": "3b7ee76e8f663fdc67d7614abd41dddf216961a9afb36e991836ae172057ecd9"
       },
       {
-        "path": "vending_villagers_bp/trading/vm/leather_worker.json",
+        "path": "vending_villagers_bp/trading/tel/vending/leather_worker.json",
         "sha256": "bfbca8e319160965b94640d9b908f0d1c896952fc2da156c9f8c334fbdaca331"
       }
     ]
   },
   {
-    "featureId": "vm:machine_wandering_trader",
-    "id": "vm:machine_wandering_trader/minimum-buyback",
+    "featureId": "tel_vending:machine_wandering_trader",
+    "id": "tel_vending:machine_wandering_trader/minimum-buyback",
     "text": "After an Upgrade Kit, the Wandering Trader Machine pays more for most goods, but a few one-emerald goods, such as a Water Bottle, still pay one emerald.",
     "evidence": [
       {
         "path": "vending_wandering_bp/blocks/machine_wandering_trader.json",
-        "sha256": "7b2ab5412f4dee9fa7d650819f097dc9980fb8f4f26800a8f474ceb5eeb163b0"
+        "sha256": "01745b0159f9ceadeb5426d9f8692810b39046c7742b53fcaacbd794182c2061"
       },
       {
         "path": "vending_wandering_bp/entities/trader_wandering_trader.json",
-        "sha256": "954fa46973aeca3741eb8864e6947859b943042bd02ec327c6850c288ce0d368"
+        "sha256": "a049c493a45306117fca2310a8f75bb25283a104e14d751cd422802a6c049c96"
       },
       {
-        "path": "vending_wandering_bp/trading/vm/wandering_trader.json",
+        "path": "vending_wandering_bp/trading/tel/vending/wandering_trader.json",
         "sha256": "14e7fdef0f84084db37dea75d384502f5f294f90d3d54f9bfa8732f8be1748a1"
       },
       {
-        "path": "vending_wandering_bp/trading/vm/wandering_trader_cured.json",
+        "path": "vending_wandering_bp/trading/tel/vending/wandering_trader_cured.json",
         "sha256": "5823b25dab64637a79a32b3f4fbce4a30ac21f87d9ce23973a17c615b1b9228b"
       }
     ]
   },
   {
-    "featureId": "vm:machine_wandering_trader",
-    "id": "vm:machine_wandering_trader/slow-trade-screen",
+    "featureId": "tel_vending:machine_wandering_trader",
+    "id": "tel_vending:machine_wandering_trader/slow-trade-screen",
     "text": "Opening the Wandering Trader Machine's trade screen freezes the game for about two seconds on a PC, because it lists over a hundred offers. The first opening is the slowest. Villager machines with many offers freeze less, mostly on the first opening.",
     "evidence": [
       {
         "path": "docs/VANILLA_PARITY.md",
-        "sha256": "b1befe91e6e0939760c3d9aa07d21129a9ca2281a78ecbc15e917e5afd727749"
+        "sha256": "2773e913ae804d59436abf621bd51033891cafd03cd10df07076b554d13cead7"
       },
       {
         "path": "vending_wandering_bp/entities/trader_wandering_trader.json",
-        "sha256": "954fa46973aeca3741eb8864e6947859b943042bd02ec327c6850c288ce0d368"
+        "sha256": "a049c493a45306117fca2310a8f75bb25283a104e14d751cd422802a6c049c96"
       }
     ]
   }

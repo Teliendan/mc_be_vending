@@ -5,7 +5,7 @@ standing inside it, whose client entity is empty, so this tool writes:
 
   * RP/models/entity/vm_invisible.geo.json        -- one [0,0,0] cube that renders nothing. A bone
     list with NO cube at all fails the validator, so the zero cube is mandatory, not cosmetic.
-  * RP/entity/trader_<prof>.entity.json x13       -- vm:trader_<prof>, points at the empty geo.
+  * RP/entity/trader_<prof>.entity.json x13       -- tel_vending:trader_<prof>, points at the empty geo.
   * RP/textures/terrain_texture.json              -- body, top and the 13 head panels.
   * merge into RP/textures/item_texture.json      -- the upgrade_kit icon.
   * RP/texts/en_US.lang                           -- tile.<block>.name, entity.<trader>.name,
@@ -50,7 +50,7 @@ GEO_DEST = os.path.join(MODEL_DIR, "vm_invisible.geo.json")
 INVISIBLE_GEO = {
     "format_version": "1.12.0",
     "minecraft:geometry": [{
-        "description": {"identifier": "geometry.vm_invisible", "texture_width": 16, "texture_height": 16},
+        "description": {"identifier": "geometry.tel_vending.invisible", "texture_width": 16, "texture_height": 16},
         "bones": [{"name": "root", "pivot": [0, 0, 0],
                    "cubes": [{"origin": [0, 0, 0], "size": [0, 0, 0], "uv": [0, 0]}]}],
     }],
@@ -66,12 +66,12 @@ def write_json(path, data):
 def verify_textures():
     """Fail loudly before anything is written: a shortname with no PNG behind it is silent."""
     locations = {
-        "vm_machine_body.png": os.path.join(TEXTURES_DIR, "blocks"),
-        "vm_machine_top.png": os.path.join(TEXTURES_DIR, "blocks"),
-        "vm_upgrade_kit.png": os.path.join(TEXTURES_DIR, "items"),
+        "machine_body.png": os.path.join(TEXTURES_DIR, "tel", "vending"),
+        "machine_top.png": os.path.join(TEXTURES_DIR, "tel", "vending"),
+        "upgrade_kit.png": os.path.join(TEXTURES_DIR, "tel", "vending"),
     }
     for prof in PROFESSIONS:
-        locations["vm_machine_head_%s.png" % prof] = os.path.join(TEXTURES_DIR, "blocks")
+        locations["machine_head_%s.png" % prof] = os.path.join(TEXTURES_DIR, "tel", "vending")
     gone = [name for name in locations if not os.path.exists(os.path.join(locations[name], name))]
     if gone:
         sys.exit("texture verification FAILED -- these PNGs are not on disk:\n  "
@@ -91,15 +91,15 @@ def write_geo(force):
 def write_traders(force):
     written = []
     for prof in PROFESSIONS:
-        ident = "vm:trader_%s" % prof
+        ident = "tel_vending:trader_%s" % prof
         data = {
             "format_version": ENTITY_FORMAT_VERSION,
             "minecraft:client_entity": {
                 "description": {
                     "identifier": ident,
                     "materials": {"default": "entity_alphatest"},
-                    "textures": {"default": "textures/blocks/vm_machine_head_%s" % prof},
-                    "geometry": {"default": "geometry.vm_invisible"},
+                    "textures": {"default": "textures/tel/vending/machine_head_%s" % prof},
+                    "geometry": {"default": "geometry.tel_vending.invisible"},
                     "render_controllers": ["controller.render.default"],
                 }
             },
@@ -124,11 +124,11 @@ def write_terrain():
     data.setdefault("resource_pack_name", "vending_rp")
     data["texture_name"] = "atlas.terrain"
     data.setdefault("texture_data", {})
-    for name in ("vm_machine_body", "vm_machine_top"):
-        data["texture_data"][name] = {"textures": "textures/blocks/%s" % name}
+    for name in ("machine_body", "machine_top"):
+        data["texture_data"]["tel_vending:" + name] = {"textures": "textures/tel/vending/%s" % name}
     for prof in PROFESSIONS:
-        short = "vm_machine_head_%s" % prof
-        data["texture_data"][short] = {"textures": "textures/blocks/%s" % short}
+        name = "machine_head_%s" % prof
+        data["texture_data"]["tel_vending:" + name] = {"textures": "textures/tel/vending/%s" % name}
     write_json(path, data)
     return len(data["texture_data"])
 
@@ -142,9 +142,9 @@ def merge_kit():
     if not isinstance(data, dict):
         sys.exit("%s top-level JSON is not an object; refusing to write" % path)
     data.setdefault("texture_data", {})
-    data["texture_data"]["vm_upgrade_kit"] = {"textures": "textures/items/vm_upgrade_kit"}
+    data["texture_data"]["tel_vending:upgrade_kit"] = {"textures": "textures/tel/vending/upgrade_kit"}
     write_json(path, data)
-    return "vm_upgrade_kit" in data["texture_data"]
+    return "tel_vending:upgrade_kit" in data["texture_data"]
 
 
 def write_lang(force):
@@ -152,11 +152,11 @@ def write_lang(force):
     for prof in PROFESSIONS:
         # Blocks: key "tile.<ns>:<id>.name" -- blocks DO take the .name suffix (items do not).
         # Entities: key "entity.<ns>:<id>.name" WITH the .name suffix.
-        ident = "vm:machine_%s" % prof
+        ident = "tel_vending:machine_%s" % prof
         lines.append("tile.%s.name=%s Machine" % (ident, prof.title()))
-        lines.append("entity.vm:trader_%s.name=%s Machine" % (prof, prof.title()))
+        lines.append("entity.tel_vending:trader_%s.name=%s Machine" % (prof, prof.title()))
     # Item: key "item.<ns>:<id>" WITHOUT the .name suffix -- see bedrock-items skill.
-    lines.append("item.vm:upgrade_kit=Upgrade Kit")
+    lines.append("item.tel_vending:upgrade_kit=Upgrade Kit")
     from localization_support import merge_localized_names
     return merge_localized_names(lines)
 
@@ -174,7 +174,7 @@ def main():
     has_kit = merge_kit()
     nl = write_lang(args.force)
 
-    print("geo:       wrote {} (geometry.vm_invisible)".format(geo))
+    print("geo:       wrote {} (geometry.tel_vending.invisible)".format(geo))
     print("traders:   {} written to {}".format(len(traders), ENTITY_DIR))
     for prof in PROFESSIONS:
         print("  trader_{}".format(prof))

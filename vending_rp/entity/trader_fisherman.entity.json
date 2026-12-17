@@ -2,15 +2,15 @@
     "format_version": "1.10.0",
     "minecraft:client_entity": {
         "description": {
-            "identifier": "vm:trader_fisherman",
+            "identifier": "tel_vending:trader_fisherman",
             "materials": {
                 "default": "entity_alphatest"
             },
             "textures": {
-                "default": "textures/blocks/vm_machine_head_fisherman"
+                "default": "textures/tel/vending/machine_head_fisherman"
             },
             "geometry": {
-                "default": "geometry.vm_invisible"
+                "default": "geometry.tel_vending.invisible"
             },
             "render_controllers": [
                 "controller.render.default"
