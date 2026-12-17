@@ -2,6 +2,19 @@
 
 Player-facing changes of each published release, newest first.
 
+## 0.10.0 (2026-12-17)
+
+> ⚠ Changes marked ⚠ change or remove content in existing worlds. Back up your worlds first.
+
+### Changed
+
+- Vending machines now show on maps in one of the greys of vanilla maps.
+- All internal names changed. Convert existing worlds with the world converter linked at the top before you update, or machines placed in them disappear. New worlds are not affected. ⚠
+
+### Fixed
+
+- **Upgrade Kit**: Other players now see your arm swing when you upgrade a machine.
+
 ## 0.9.2 (2026-12-14)
 
 ### New

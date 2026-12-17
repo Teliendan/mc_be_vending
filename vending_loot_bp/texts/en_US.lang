@@ -2,4 +2,4 @@
 ## Context: Pack title or description for vending_loot_bp. BP means behavior pack; RP means resource pack. Keep mod brands unchanged.
 pack.name=Vending Machines — Loot
 ## Context: Pack title or description for vending_loot_bp. BP means behavior pack; RP means resource pack. Keep mod brands unchanged. Starts with where to find updates and the wiki: keep the domain teliendan.com exactly as written, translate only the words before it.
-pack.description=v0.9.2 · Updates & wiki: teliendan.com · Four Loot Machines (Overworld, Nether, Trial, End) selling the mob loot a Peaceful world cannot produce. Requires Vending Machines core.
+pack.description=v0.10.0 · Updates & wiki: teliendan.com · Four Loot Machines (Overworld, Nether, Trial, End) selling the mob loot a Peaceful world cannot produce. Requires Vending Machines core.
