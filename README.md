@@ -25,6 +25,8 @@ Craftable machines that trade like villagers and the wandering trader, or sell s
 2. Open the file with Minecraft on Windows, Android or iPhone/iPad; it imports all the packs.
 3. In the world's Behavior Packs settings, turn on **Vending Machines — Core** plus the machine packs you want. Turning on Core also turns on the resource pack. Each machine pack needs Core, but none needs another.
 
+**Updating a world from before the December 2026 update?** The add-on's internal names changed then, so convert the world with the [world converter](https://teliendan.com/world-converter/?utm_source=github&utm_medium=referral&utm_campaign=profile&utm_content=readme) before you update; otherwise what the add-on added to it disappears.
+
 Xbox, PlayStation and Switch can't import add-on files directly, but console players can join a world that already has them.
 
 Requirements: needs Minecraft Bedrock 1.26.70 or newer (tested on 1.26.70). No experimental toggles are needed. It works on its own and needs none of my other add-ons.
