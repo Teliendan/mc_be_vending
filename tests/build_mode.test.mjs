@@ -32,9 +32,9 @@ function scene() {
 
 const enabled = (s) => s.head.permutation.getState("vm:build_mode");
 
-test("all 15 machine definitions expose only the head and keep it unmineable", async () => {
+test("all 19 machine definitions expose only the head and keep it unmineable", async () => {
     let machines = 0;
-    for (const pack of ["vending_villagers_bp", "vending_wandering_bp", "vending_shulker_bp"]) {
+    for (const pack of ["vending_villagers_bp", "vending_wandering_bp", "vending_shulker_bp", "vending_loot_bp"]) {
         const directory = new URL(`../${pack}/blocks/`, import.meta.url);
         for (const file of await readdir(directory)) {
             if (!file.startsWith("machine_") || !file.endsWith(".json")) continue;
@@ -49,7 +49,7 @@ test("all 15 machine definitions expose only the head and keep it unmineable", a
             machines++;
         }
     }
-    assert.equal(machines, 15);
+    assert.equal(machines, 19);
 });
 
 test("whole-head ray handles top, side, parallel miss and reach limit", () => {

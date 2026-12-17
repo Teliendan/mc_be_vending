@@ -186,9 +186,9 @@ test("one destroy of both halves (blast or fill) in either order cleans the trad
     }
 });
 
-test("all 15 definitions keep unconditional any-tool base loot and explicit empty upper loot", async () => {
+test("all 19 definitions keep unconditional any-tool base loot and explicit empty upper loot", async () => {
     let checked = 0;
-    for (const pack of ["vending_villagers_bp", "vending_wandering_bp", "vending_shulker_bp"]) {
+    for (const pack of ["vending_villagers_bp", "vending_wandering_bp", "vending_shulker_bp", "vending_loot_bp"]) {
         const root = new URL(`../${pack}/`, import.meta.url);
         for (const file of await readdir(new URL("blocks/", root))) {
             if (!file.startsWith("machine_") || !file.endsWith(".json")) continue;
@@ -203,7 +203,7 @@ test("all 15 definitions keep unconditional any-tool base loot and explicit empt
             checked++;
         }
     }
-    assert.equal(checked, 15);
+    assert.equal(checked, 19);
 });
 
 test("all matching orphan traders are removed; different professions stay", () => {
