@@ -52,8 +52,8 @@ PROFESSIONS = [
 ]
 
 # Five levels, as a villager has. Their XP thresholds come from the vanilla source file itself
-# (total_exp_required, 0/10/70/150/250 in 1.26.60): until 0.9.1 this was a fixed 0/10/60/160/310, the
-# pre-1.14 layer VANILLA_PARITY.md warns about (owner 2026-12-06: match the villagers).
+# (total_exp_required, 0/10/70/150/250 in 1.26.60), never from the unversioned
+# behavior_packs/vanilla layer (pre-1.14 economy); owner: match the villagers.
 TIER_COUNT = 5
 VANILLA_TIER_XP = [0, 10, 70, 150, 250]  # 1.26.60, for a source tier that does not say
 

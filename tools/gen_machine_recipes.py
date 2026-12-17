@@ -8,9 +8,7 @@ vending_villagers_bp/recipes/machine_<prof>.json:
     E E E      E  emerald block
 
 It reproduces the files in the pack byte for byte -- check with
-`--out temp/recipes_check` and a diff before overwriting anything. An earlier
-version of this tool emitted an older III/IWE/III layout and had drifted from
-the real files; the layout above is the one in play.
+`--out temp/recipes_check` and a diff before overwriting anything.
 
 The workstation is also the unlock. A crafting recipe with no `unlock` is silent:
 there is no error, creative cannot disprove it (Bedrock's creative crafting

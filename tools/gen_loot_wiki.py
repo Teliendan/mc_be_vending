@@ -50,8 +50,8 @@ MOB_PLURALS = {
 }
 MOB_ALIAS = {'zombie_villager_v2': 'zombie_villager'}
 
-# One wording per mechanic on every machine page (player-wiki skill, rule 8). The hand-owned records in
-# behavior/player-actions.json and features.json use these same sentences; keep them equal when you change one.
+# One wording per mechanic on every machine page (player-wiki skill, rule 8).
+# Keep these sentences equal to the matching hand-owned records in behavior/player-actions.json.
 # Obtaining names a machine's own two ingredients (recipe keys W and T), then the frame every machine shares.
 OBTAIN_TEXT = 'Craft it at a crafting table from {own}, plus 3 Blocks of Emerald, 2 Blocks of Gold and 2 Blocks of Iron.'
 OBTAIN_FRAME = {'E': 'minecraft:emerald_block', 'G': 'minecraft:gold_block', 'I': 'minecraft:iron_block'}
@@ -62,9 +62,6 @@ OBTAIN_OWN = {  # machine suffix: ((W item, in-game words), (T item, in-game wor
     'trial': (('minecraft:trial_key', 'a Trial Key'), ('minecraft:copper_grate', 'a Copper Grate')),
     'end': (('minecraft:shulker_shell', 'a Shulker Shell'), ('minecraft:end_crystal', 'an End Crystal')),
 }
-TRADE_LEVELS_TEXT = ('Use the machine to open its trade screen and trade as with a villager. Its stock never runs out. '
-                     'Each trade earns the machine trading XP, which unlocks its next level of offers; '
-                     'the table below shows how much each trade gives.')
 TRADE_ALL_TEXT = 'Use the machine to open its trade screen. Every offer is there from the start, and its stock never runs out.'
 BUILD_TEXT = ('To place blocks or torches against the upper block, crouch while aiming at it (hold Sneak while flying in Creative), '
               'then stand up again to trade. If a click right after crouching does nothing, click again.')
@@ -75,13 +72,6 @@ BREAK_TEXT = ('In Survival, mine the lower block (any tool or your hand) to get 
               'Breaking it removes its upgrade.')
 UPGRADE_TEXT = ('Use an Upgrade Kit on the lower block to cut its prices by about 30% until the machine is broken. '
                 'Survival uses up the kit; a machine that is already upgraded says so and keeps your kit.')
-UPGRADE_WANDERING_TEXT = ('Use an Upgrade Kit on the lower block to cut its prices by about 30% and make it pay more for the goods it '
-                          'buys, until the machine is broken. Survival uses up the kit; a machine that is already upgraded says so '
-                          'and keeps your kit.')
-KIT_TEXT = ('Use it on the lower block of any machine to upgrade that machine: its prices drop by about 30%, never below one item. '
-            'The Wandering Trader Machine also pays more for the goods it buys. On a villager machine the kit stands in for '
-            'curing a zombie villager. The upgrade lasts until the machine is broken; a machine that is already upgraded '
-            'says so and keeps your kit.')
 LOOT_SUMMARY = ('Sells mob loot for emeralds. It is made for Peaceful worlds, where these mobs never appear, and also saves you '
                 'farming them on other difficulties. Anyone can craft and use it, on any difficulty.')
 HEAD_MOB = {'creeper_head': 'creeper', 'skeleton_skull': 'skeleton', 'zombie_head': 'zombie', 'piglin_head': 'piglin'}

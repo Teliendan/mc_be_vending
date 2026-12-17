@@ -6,15 +6,12 @@ standing inside it, whose client entity is empty, so this tool writes:
   * RP/models/entity/vm_invisible.geo.json        -- one [0,0,0] cube that renders nothing. A bone
     list with NO cube at all fails the validator, so the zero cube is mandatory, not cosmetic.
   * RP/entity/trader_<prof>.entity.json x13       -- vm:trader_<prof>, points at the empty geo.
-  * RP/textures/terrain_texture.json              -- body, top and the 13 head panels (new file).
-  * merge into RP/textures/item_texture.json      -- the upgrade_kit icon (new shortname).
+  * RP/textures/terrain_texture.json              -- body, top and the 13 head panels.
+  * merge into RP/textures/item_texture.json      -- the upgrade_kit icon.
   * RP/texts/en_US.lang                           -- tile.<block>.name, entity.<trader>.name,
-    item.<kit>. The old item/entity vm:machine_* keys are gone.
+    item.<kit>.
 
-It also deletes the dead artefacts: the 13 old machine_<prof>.entity.json and the old
-vm_machine.geo.json geometry.
-
-Every PNG this pack ships already exists on disk (see "Textures are already built" in the plan).
+Every PNG this pack ships already exists on disk.
 This tool only writes atlas ENTRIES that name them, so it verifies each PNG exists BEFORE writing;
 a shortname with no PNG behind it is silent until you see the purple-black texture in-game, and
 verify_addon.py names the missing file so the entry is fixed, never the art.
@@ -45,7 +42,6 @@ ENTITY_DIR = os.path.join(RP_ROOT, "entity")
 TEXTURES_DIR = os.path.join(RP_ROOT, "textures")
 LANG_FILE = os.path.join(RP_ROOT, "texts", "en_US.lang")
 
-OLD_GEO = os.path.join(MODEL_DIR, "vm_machine.geo.json")
 GEO_DEST = os.path.join(MODEL_DIR, "vm_invisible.geo.json")
 
 # The trader's empty model: one [0,0,0] cube. A bone with NO cube fails the
@@ -165,19 +161,6 @@ def write_lang(force):
     return merge_localized_names(lines)
 
 
-def delete_dead():
-    removed = []
-    for prof in PROFESSIONS:
-        old = os.path.join(ENTITY_DIR, "machine_%s.entity.json" % prof)
-        if os.path.exists(old):
-            os.remove(old)
-            removed.append(old)
-    if os.path.exists(OLD_GEO):
-        os.remove(OLD_GEO)
-        removed.append(OLD_GEO)
-    return removed
-
-
 def main():
     ap = argparse.ArgumentParser(__doc__)
     ap.add_argument("--force", action="store_true",
@@ -190,7 +173,6 @@ def main():
     nt = write_terrain()
     has_kit = merge_kit()
     nl = write_lang(args.force)
-    removed = delete_dead()
 
     print("geo:       wrote {} (geometry.vm_invisible)".format(geo))
     print("traders:   {} written to {}".format(len(traders), ENTITY_DIR))
@@ -199,9 +181,6 @@ def main():
     print("terrain:   {} entries in {}".format(nt, os.path.join(TEXTURES_DIR, "terrain_texture.json")))
     print("kit icon:  %s into item_texture.json" % ("added" if has_kit else "already present"))
     print("lang:      {} keys in {}".format(nl, LANG_FILE))
-    print("removed:   %d dead files" % len(removed))
-    for path in removed:
-        print("  {}".format(os.path.relpath(path)))
 
 
 if __name__ == "__main__":

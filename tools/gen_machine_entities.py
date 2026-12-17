@@ -1,20 +1,19 @@
-r"""Generate the 13 vending-machine trader entities for the vending_bp behaviour pack.
+r"""Generate the 13 vending-machine trader entities for the vending_villagers_bp behaviour pack.
 
 Each machine is one custom block with a hidden trader standing inside its upper half. The
 trader is a separate entity -- the block owns collision and breaking, the trader owns the
 trade table -- so the two must not share an identifier: the block is `vm:machine_<prof>`,
 this tool emits `vm:trader_<prof>`.
 
-The trader is the proven-minimum entity the spike (vending_spike_bp/entities/swap_trader.json)
-ran: a `minecraft:economy_trade_table` on the base components plus one `component_group` that
-swaps the table for the cured variant, driven by a single event. The engine levels the trader
+One trade table on the base components (`minecraft:economy_trade_table`) plus one component
+group `vm:upgraded` that swaps in the _cured table (event vm:apply_upgrade). The engine levels the trader
 natively from the five tiers in that table -- like a villager -- so the script never touches a
 tier. The base components keep it put: a small collision box, no physics so it hangs motionless,
 immovable by knockback and piston, and a damage sensor that swallows every hit.
 
 Each table holds exactly one group (`vm:upgraded`) and each event adds only that one group, so
 a trader can never carry two trade tables at once and a second Upgrade Kit simply finds none to
-add. This is the same single-table shape the spike used; the trade-table files themselves are
+add. The trade-table files themselves are
 produced by gen_trade_tables.py.
 
 Run:  python mods\vending\tools\gen_machine_entities.py [--force]
@@ -113,25 +112,10 @@ def _write(profession, force):
     return path
 
 
-def _remove_stale(force):
-    # The old pack emitted machine_<prof>.json; the block now owns that name, so the entity
-    # files must go. One by one, never a recursive delete.
-    removed = 0
-    for profession in PROFESSIONS:
-        path = os.path.join(OUTPUT_DIR, "machine_{}.json".format(profession))
-        if os.path.exists(path):
-            if force:
-                os.remove(path)
-                removed += 1
-            else:
-                sys.exit("{} still exists; pass --force to remove it".format(path))
-    return removed
-
-
 def main():
     ap = argparse.ArgumentParser(description=__doc__)
     ap.add_argument("--force", action="store_true",
-                    help="overwrite trader_*.json and remove stale machine_*.json")
+                    help="overwrite trader_*.json")
     args = ap.parse_args()
 
     if not PROFESSIONS:
@@ -141,13 +125,9 @@ def main():
     for profession in PROFESSIONS:
         _write(profession, args.force)
 
-    removed = _remove_stale(args.force)
-
     print("wrote {} trader entities to {}".format(len(PROFESSIONS), OUTPUT_DIR))
     for profession in PROFESSIONS:
         print("  trader_{}".format(profession))
-    if removed:
-        print("  removed {} stale machine_*.json".format(removed))
 
 
 if __name__ == "__main__":

@@ -13,7 +13,7 @@ Writes  tools/peaceful_catalog.json  (machine-readable: included items, quantity
                                       craft check and price derivation, plus what needs the owner's review)
 Output is deterministic (sorted, LF). Nothing in a pack is touched.
 
-The engine (docs/peaceful-machine.md has the owner decisions; temp plan "B. Tooling"):
+The engine (docs/peaceful-machine.md has the owner decisions):
  1. Candidates: items in the loot/equipment tables of `peaceful_mobs.absent` mobs, plus the keys of `special`.
  2. Sources per candidate: automatic (mob tables, chests, vaults, fishing, gifts, archaeology, barter, ...)
     plus the hand-written `sources` of the rules. Each source has a class: EASY, LIMITED or UNAVAILABLE.
