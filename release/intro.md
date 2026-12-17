@@ -1,4 +1,4 @@
-> **Test build.** This is a pre-release for testing. Things may still change before the public release, so back up any world you care about. Feedback is welcome.
+> **Stable.** Safe to play in your worlds. I may still add a few trades now and then. Feedback is welcome.
 
 Vending Machines adds craftable machines that trade like villagers and the wandering trader, or sell shulker boxes and mob loot. Place one and trade with it like with a villager.
 
