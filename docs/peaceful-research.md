@@ -7,7 +7,7 @@ layered, newest wins). Labels: **[disk]** read from vanilla data; **[wiki]** wik
 
 These are the citations behind `tools/peaceful_rules.json`. Proposals in sections 4-7 are the researcher's
 first pass; the owner decisions in [peaceful-machine.md](peaceful-machine.md) and the `decisions` /
-`price_overrides` in the rules file supersede them. Current result: [peaceful-catalog.md](peaceful-catalog.md).
+`price_overrides` in the rules file supersede them. Current result: [peaceful-catalog.md](../tools/peaceful-catalog.md).
 
 ## 1. Peaceful facts (Bedrock)
 
@@ -82,7 +82,7 @@ emeralds 5.13 + 0.14 blocks. [wiki "Vault"]: each player opens each vault once.
 
 ## 4. Per item: sources and proposal
 
-Included (38): see `docs/peaceful-catalog.md` table. Notes per group:
+Included (38): see `tools/peaceful-catalog.md` table. Notes per group:
 
 - **Overworld common**: bone (fish 25 %, fishing junk, chests: all LIMITED; needed to tame wolves), rotten flesh
   (cat gifts, fishing, chests; low value, proposal include at 4 for 1 em via a zombie-yield override, owner may drop it), spider eye (desert pyramid

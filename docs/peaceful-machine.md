@@ -61,7 +61,7 @@ break/drop were checked in game.
 - `tools/peaceful_rules.json`: hand-kept knowledge, every entry with reason and ref; the single source of truth.
   Prices change only here (`price_overrides`), then `python tools/build.py`.
 - `tools/gen_peaceful_catalog.py` (+ `peaceful_sources.py`): reads the layered vanilla data, writes
-  `tools/peaceful_catalog.json` and the audit [peaceful-catalog.md](peaceful-catalog.md); run by `build.py`,
+  `tools/peaceful_catalog.json` and the audit [peaceful-catalog.md](../tools/peaceful-catalog.md); run by `build.py`,
   `--check` by suite `generated`. Rerun after a game update.
 - `tools/gen_extra_machines.py`: the four machines (`LOOT_STAGES`), their trade tables from the catalogue and
   the offer order (`loot_offer_order`, `LOOT_FAMILIES`). Test: suite `catalogs`.

@@ -3,13 +3,13 @@ r"""Evaluate which items a "Peaceful resource" vending machine should sell.
     python -I mods\vending\tools\gen_peaceful_catalog.py            # write the catalogue and the audit report
     python -I mods\vending\tools\gen_peaceful_catalog.py --check    # exit 1 if the written files would change
     python -I mods\vending\tools\gen_peaceful_catalog.py --rules PATH   # another rules file (testing);
-                                                                        # writes to <PATH minus .json>_out/, never to tools/ or docs/
+                                                                        # writes to <PATH minus .json>_out/, never to tools/
     ... --out DIR                    # write both files into DIR instead
 
 Reads   tools/peaceful_rules.json (hand-maintained knowledge; keys starting with "_" are ignored)
         and the layered vanilla game data via peaceful_sources.py.
 Writes  tools/peaceful_catalog.json  (machine-readable: included items, quantity, price, upgraded price, stage)
-        docs/peaceful-catalog.md     (audit report: every evaluated item with decision, reasons, sources,
+        tools/peaceful-catalog.md    (audit report: every evaluated item with decision, reasons, sources,
                                       craft check and price derivation, plus what needs the owner's review)
 Output is deterministic (sorted, LF). Nothing in a pack is touched.
 
@@ -57,7 +57,7 @@ from peaceful_sources import DEFAULT_CLASS, display_id, load_game_data, normalis
 MOD = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))  # this mod's repo root
 RULES_PATH = os.path.join(MOD, "tools", "peaceful_rules.json")
 CATALOG_PATH = os.path.join(MOD, "tools", "peaceful_catalog.json")
-REPORT_PATH = os.path.join(MOD, "docs", "peaceful-catalog.md")
+REPORT_PATH = os.path.join(MOD, "tools", "peaceful-catalog.md")
 
 CLASSES = ("EASY", "LIMITED", "UNAVAILABLE")
 MAX_QUANTITY = 64          # one trade gives at most one stack
@@ -786,7 +786,7 @@ def read_text(path):
 def main():
     parser = argparse.ArgumentParser(description=__doc__.split("\n")[0])
     parser.add_argument("--rules", default=RULES_PATH, help="rules file (default tools/peaceful_rules.json)")
-    parser.add_argument("--out", help="output folder for both files (default: tools/ and docs/; with --rules: <rules folder>/<rules name>_out)")
+    parser.add_argument("--out", help="output folder for both files (default: tools/; with --rules: <rules folder>/<rules name>_out)")
     parser.add_argument("--check", action="store_true", help="exit 1 if the written files would change; write nothing")
     args = parser.parse_args()
     catalog_path, report_path = CATALOG_PATH, REPORT_PATH
