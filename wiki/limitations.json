@@ -48,7 +48,7 @@
     "evidence": [
       {
         "path": "docs/VANILLA_PARITY.md",
-        "sha256": "d1e10d6cbeb4d3fbef3e9ccab0b8841f13a0bc76378bcb50087bdf258736fff2"
+        "sha256": "b1befe91e6e0939760c3d9aa07d21129a9ca2281a78ecbc15e917e5afd727749"
       },
       {
         "path": "vending_wandering_bp/entities/trader_wandering_trader.json",

@@ -1,12 +1,17 @@
-# Vending backlog
+# Vending: status
 
-Content Log cleanup (`d22417c`) accepted by the owner 2026-12-04 (Bedrock 1.26.65, log clean). Otherwise ready for release (owner, 2026-11-21, Bedrock 1.26.63).
+Released 0.9.2 on Bedrock 1.26.70; no release blocker. Known issues: README "Known issues" and VANILLA_PARITY "Known limits",
+"Trade screen hitch".
 
-The 2026-10-25 follow-ups passed the owner's retest: Creative and Survival crouch-building, machines
-side by side and diagonally (different professions, upgraded), and a real mob still blocking head placement.
-Loot Machines are accepted (`peaceful-machine.md`). Details: [test feedback](TEST_FEEDBACK_2026-10-25.md).
+## Open in-game checks
 
-## Later (owner, 2026-11-22)
+| Check | How | Why still open |
+|---|---|---|
+| Destroy-mode commands | `/setblock <head or base> air destroy`: one item, rest gone. `/fill` over both halves `air destroy`: one item, trader gone. Plain `/setblock <head> air`, leave and re-enter: base stays, trader gone | never tested in game (offline tests pass) |
+| Upgrade Kit swing | use a kit while a second player watches, and in F5 | unreleased change, offline only |
+| Machines on a map | hold a map near machines: they show grey | unreleased change (`changes/map-colors.md`) |
 
-- Maybe an in-game manual (guide book item or a form opened from an item) explaining the modules and the
-  Upgrade Kit; lower priority than Starstone's, since the trade screen explains itself.
+## Later (owner)
+
+- Maybe an in-game manual (guide item or form) explaining the modules and the Upgrade Kit; lower priority than Starstone's,
+  since the trade screen explains itself.

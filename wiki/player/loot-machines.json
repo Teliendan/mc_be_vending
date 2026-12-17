@@ -81,7 +81,7 @@
       },
       {
         "path": "tools/peaceful_rules.json",
-        "sha256": "7f5d8ccc7d178b58c0c0f99f61ae0c1ef835e127d8eef5040a5af9654f7b86b3"
+        "sha256": "930acc2f7d4dd9ca122dd3cde7bc94c1c126f4e358ecac033065a75153106d46"
       },
       {
         "path": "vending_loot_bp/blocks/machine_loot_overworld.json",
@@ -139,7 +139,7 @@
       },
       {
         "path": "tools/peaceful_rules.json",
-        "sha256": "7f5d8ccc7d178b58c0c0f99f61ae0c1ef835e127d8eef5040a5af9654f7b86b3"
+        "sha256": "930acc2f7d4dd9ca122dd3cde7bc94c1c126f4e358ecac033065a75153106d46"
       },
       {
         "path": "vending_loot_bp/blocks/machine_loot_nether.json",
@@ -189,7 +189,7 @@
       },
       {
         "path": "tools/peaceful_rules.json",
-        "sha256": "7f5d8ccc7d178b58c0c0f99f61ae0c1ef835e127d8eef5040a5af9654f7b86b3"
+        "sha256": "930acc2f7d4dd9ca122dd3cde7bc94c1c126f4e358ecac033065a75153106d46"
       },
       {
         "path": "vending_loot_bp/blocks/machine_loot_trial.json",
@@ -223,7 +223,7 @@
       },
       {
         "path": "tools/peaceful_rules.json",
-        "sha256": "7f5d8ccc7d178b58c0c0f99f61ae0c1ef835e127d8eef5040a5af9654f7b86b3"
+        "sha256": "930acc2f7d4dd9ca122dd3cde7bc94c1c126f4e358ecac033065a75153106d46"
       },
       {
         "path": "vending_loot_bp/blocks/machine_loot_end.json",
