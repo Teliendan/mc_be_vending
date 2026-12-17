@@ -5,20 +5,16 @@
     "text": "Leather armour is sold undyed, unlike a leather worker villager’s coloured pieces. Dye it yourself after buying it.",
     "evidence": [
       {
-        "path": "docs/INTERACTIONS.md",
-        "sha256": "ec29db847e8200557d2898c8d38688ee91043e2af4abb89d00ea2980225ba836"
-      },
-      {
-        "path": "docs/VANILLA_PARITY.md",
-        "sha256": "d1e10d6cbeb4d3fbef3e9ccab0b8841f13a0bc76378bcb50087bdf258736fff2"
-      },
-      {
         "path": "vending_villagers_bp/blocks/machine_leather_worker.json",
         "sha256": "dedf66b38fa89c3b938d8efc734dc060b18b2052ea6e8ccd9dceddbd7fb3f0b4"
       },
       {
         "path": "vending_villagers_bp/entities/trader_leather_worker.json",
         "sha256": "b4acd0ed2a368d5a40438f1c323588321ae225e8ebb9b52cf155fb372d71b628"
+      },
+      {
+        "path": "vending_villagers_bp/trading/vm/leather_worker.json",
+        "sha256": "bfbca8e319160965b94640d9b908f0d1c896952fc2da156c9f8c334fbdaca331"
       }
     ]
   },
@@ -28,20 +24,20 @@
     "text": "After an Upgrade Kit, the Wandering Trader Machine pays more for most goods, but a few one-emerald goods, such as a Water Bottle, still pay one emerald.",
     "evidence": [
       {
-        "path": "docs/INTERACTIONS.md",
-        "sha256": "ec29db847e8200557d2898c8d38688ee91043e2af4abb89d00ea2980225ba836"
-      },
-      {
-        "path": "docs/VANILLA_PARITY.md",
-        "sha256": "d1e10d6cbeb4d3fbef3e9ccab0b8841f13a0bc76378bcb50087bdf258736fff2"
-      },
-      {
         "path": "vending_wandering_bp/blocks/machine_wandering_trader.json",
         "sha256": "7b2ab5412f4dee9fa7d650819f097dc9980fb8f4f26800a8f474ceb5eeb163b0"
       },
       {
         "path": "vending_wandering_bp/entities/trader_wandering_trader.json",
         "sha256": "954fa46973aeca3741eb8864e6947859b943042bd02ec327c6850c288ce0d368"
+      },
+      {
+        "path": "vending_wandering_bp/trading/vm/wandering_trader.json",
+        "sha256": "14e7fdef0f84084db37dea75d384502f5f294f90d3d54f9bfa8732f8be1748a1"
+      },
+      {
+        "path": "vending_wandering_bp/trading/vm/wandering_trader_cured.json",
+        "sha256": "5823b25dab64637a79a32b3f4fbce4a30ac21f87d9ce23973a17c615b1b9228b"
       }
     ]
   },

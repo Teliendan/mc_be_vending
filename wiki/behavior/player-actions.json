@@ -2,14 +2,6 @@
   {
     "evidence": [
       {
-        "path": "docs/INTERACTIONS.md",
-        "sha256": "ec29db847e8200557d2898c8d38688ee91043e2af4abb89d00ea2980225ba836"
-      },
-      {
-        "path": "docs/VANILLA_PARITY.md",
-        "sha256": "d1e10d6cbeb4d3fbef3e9ccab0b8841f13a0bc76378bcb50087bdf258736fff2"
-      },
-      {
         "path": "vending_bp/items/upgrade_kit.json",
         "sha256": "0a7885f08664bcf24b4fda90fef98336edb5738911dc43f0ab4232e317a4d43d"
       },
@@ -24,6 +16,10 @@
       {
         "path": "vending_bp/scripts/messages.js",
         "sha256": "a361f1c58ce7ca86f86c9e0d6f07ede4402c47e54bdb7cb701067b53b31a0ad9"
+      },
+      {
+        "path": "vending_wandering_bp/trading/vm/wandering_trader_cured.json",
+        "sha256": "5823b25dab64637a79a32b3f4fbce4a30ac21f87d9ce23973a17c615b1b9228b"
       }
     ],
     "featureId": "vm:upgrade_kit",
@@ -33,16 +29,16 @@
   {
     "evidence": [
       {
-        "path": "docs/INTERACTIONS.md",
-        "sha256": "ec29db847e8200557d2898c8d38688ee91043e2af4abb89d00ea2980225ba836"
-      },
-      {
-        "path": "docs/VANILLA_PARITY.md",
-        "sha256": "d1e10d6cbeb4d3fbef3e9ccab0b8841f13a0bc76378bcb50087bdf258736fff2"
-      },
-      {
         "path": "vending_shulker_bp/items/shulker_core.json",
         "sha256": "99d42b32ce8c3633b5b84c6b58bb9181f8dcb145df35100708899148509e81b0"
+      },
+      {
+        "path": "vending_shulker_bp/recipes/machine_shulker.json",
+        "sha256": "d32eb35157cdd0ac6689aa4e8b060a10bce971d553ef9ef183cf6bc418bd8db0"
+      },
+      {
+        "path": "vending_shulker_bp/recipes/shulker_core.json",
+        "sha256": "3fd3432f278a1233ebb7afc68d29c9ab903fbe7867ba802997d859edfe9e9f00"
       }
     ],
     "featureId": "vm:shulker_core",
@@ -52,20 +48,16 @@
   {
     "evidence": [
       {
-        "path": "docs/INTERACTIONS.md",
-        "sha256": "ec29db847e8200557d2898c8d38688ee91043e2af4abb89d00ea2980225ba836"
-      },
-      {
-        "path": "docs/VANILLA_PARITY.md",
-        "sha256": "d1e10d6cbeb4d3fbef3e9ccab0b8841f13a0bc76378bcb50087bdf258736fff2"
-      },
-      {
         "path": "vending_shulker_bp/blocks/machine_shulker.json",
         "sha256": "49a77207fe5d182ce79c3ee9f37ab243bb9b47f49aedfec940eb1a2b0c401664"
       },
       {
         "path": "vending_shulker_bp/entities/trader_shulker.json",
         "sha256": "d496a387bf6cffbce7e95f3d491942c0f0262188751a2c96c8af0f51c69efcd0"
+      },
+      {
+        "path": "vending_shulker_bp/trading/vm/shulker.json",
+        "sha256": "25953c475b506cd2fabc49640248a4dbd8eda3926bbcdeb421b7b63d591f9506"
       }
     ],
     "featureId": "vm:machine_shulker",
@@ -75,12 +67,8 @@
   {
     "evidence": [
       {
-        "path": "docs/INTERACTIONS.md",
-        "sha256": "ec29db847e8200557d2898c8d38688ee91043e2af4abb89d00ea2980225ba836"
-      },
-      {
-        "path": "docs/VANILLA_PARITY.md",
-        "sha256": "d1e10d6cbeb4d3fbef3e9ccab0b8841f13a0bc76378bcb50087bdf258736fff2"
+        "path": "vending_bp/scripts/main.js",
+        "sha256": "3c71db07672b044aa89bdf0824f1dcc177600abb27fb056e758d42c9f941576e"
       },
       {
         "path": "vending_shulker_bp/blocks/machine_shulker.json",
@@ -89,10 +77,6 @@
       {
         "path": "vending_shulker_bp/entities/trader_shulker.json",
         "sha256": "d496a387bf6cffbce7e95f3d491942c0f0262188751a2c96c8af0f51c69efcd0"
-      },
-      {
-        "path": "vending_bp/scripts/main.js",
-        "sha256": "3c71db07672b044aa89bdf0824f1dcc177600abb27fb056e758d42c9f941576e"
       }
     ],
     "featureId": "vm:machine_shulker",
@@ -102,12 +86,8 @@
   {
     "evidence": [
       {
-        "path": "docs/INTERACTIONS.md",
-        "sha256": "ec29db847e8200557d2898c8d38688ee91043e2af4abb89d00ea2980225ba836"
-      },
-      {
-        "path": "docs/VANILLA_PARITY.md",
-        "sha256": "d1e10d6cbeb4d3fbef3e9ccab0b8841f13a0bc76378bcb50087bdf258736fff2"
+        "path": "vending_bp/scripts/main.js",
+        "sha256": "3c71db07672b044aa89bdf0824f1dcc177600abb27fb056e758d42c9f941576e"
       },
       {
         "path": "vending_shulker_bp/blocks/machine_shulker.json",
@@ -118,8 +98,8 @@
         "sha256": "d496a387bf6cffbce7e95f3d491942c0f0262188751a2c96c8af0f51c69efcd0"
       },
       {
-        "path": "vending_bp/scripts/main.js",
-        "sha256": "3c71db07672b044aa89bdf0824f1dcc177600abb27fb056e758d42c9f941576e"
+        "path": "vending_shulker_bp/loot_tables/blocks/machine_shulker.json",
+        "sha256": "c1e47a3322b3d5d0670c1c4f96fc5fac4b63b1efe6cef99e558ddbfdc6abbe61"
       }
     ],
     "featureId": "vm:machine_shulker",
@@ -129,20 +109,16 @@
   {
     "evidence": [
       {
-        "path": "docs/INTERACTIONS.md",
-        "sha256": "ec29db847e8200557d2898c8d38688ee91043e2af4abb89d00ea2980225ba836"
-      },
-      {
-        "path": "docs/VANILLA_PARITY.md",
-        "sha256": "d1e10d6cbeb4d3fbef3e9ccab0b8841f13a0bc76378bcb50087bdf258736fff2"
-      },
-      {
         "path": "vending_shulker_bp/blocks/machine_shulker.json",
         "sha256": "49a77207fe5d182ce79c3ee9f37ab243bb9b47f49aedfec940eb1a2b0c401664"
       },
       {
         "path": "vending_shulker_bp/entities/trader_shulker.json",
         "sha256": "d496a387bf6cffbce7e95f3d491942c0f0262188751a2c96c8af0f51c69efcd0"
+      },
+      {
+        "path": "vending_shulker_bp/trading/vm/shulker_cured.json",
+        "sha256": "150c35c94cf3574fa17f0f23f04b4ae2427c9c43f975348c74163f17960195e3"
       }
     ],
     "featureId": "vm:machine_shulker",
@@ -155,12 +131,12 @@
     "text": "To place blocks or torches against the upper block, crouch while aiming at it (hold Sneak while flying in Creative), then stand up again to trade. If a click right after crouching does nothing, click again.",
     "evidence": [
       {
-        "path": "docs/INTERACTIONS.md",
-        "sha256": "ec29db847e8200557d2898c8d38688ee91043e2af4abb89d00ea2980225ba836"
+        "path": "vending_bp/scripts/build_mode.js",
+        "sha256": "71fd3b1d1010ca59caff0027bdf9e75c3fb92276f1a0b903bff40ce633a4cdae"
       },
       {
-        "path": "docs/VANILLA_PARITY.md",
-        "sha256": "d1e10d6cbeb4d3fbef3e9ccab0b8841f13a0bc76378bcb50087bdf258736fff2"
+        "path": "vending_bp/scripts/main.js",
+        "sha256": "3c71db07672b044aa89bdf0824f1dcc177600abb27fb056e758d42c9f941576e"
       },
       {
         "path": "vending_shulker_bp/blocks/machine_shulker.json",
@@ -169,23 +145,11 @@
       {
         "path": "vending_shulker_bp/entities/trader_shulker.json",
         "sha256": "d496a387bf6cffbce7e95f3d491942c0f0262188751a2c96c8af0f51c69efcd0"
-      },
-      {
-        "path": "vending_bp/scripts/main.js",
-        "sha256": "3c71db07672b044aa89bdf0824f1dcc177600abb27fb056e758d42c9f941576e"
       }
     ]
   },
   {
     "evidence": [
-      {
-        "path": "docs/INTERACTIONS.md",
-        "sha256": "ec29db847e8200557d2898c8d38688ee91043e2af4abb89d00ea2980225ba836"
-      },
-      {
-        "path": "docs/VANILLA_PARITY.md",
-        "sha256": "d1e10d6cbeb4d3fbef3e9ccab0b8841f13a0bc76378bcb50087bdf258736fff2"
-      },
       {
         "path": "vending_villagers_bp/blocks/machine_armorer.json",
         "sha256": "20fb9bf1f968ac72c4617d05cbd30e628e4fb9a56fd6380c9ebb2f7842573b36"
@@ -193,6 +157,10 @@
       {
         "path": "vending_villagers_bp/entities/trader_armorer.json",
         "sha256": "81a4b5a6ea333fc759a1969c9096d2dc5657d9ea1f7f659ca3b049f956c70264"
+      },
+      {
+        "path": "vending_villagers_bp/trading/vm/armorer.json",
+        "sha256": "7771a1defff03849f44fa0b677e1f199136152680650e1100398134ca606bc92"
       }
     ],
     "featureId": "vm:machine_armorer",
@@ -202,12 +170,8 @@
   {
     "evidence": [
       {
-        "path": "docs/INTERACTIONS.md",
-        "sha256": "ec29db847e8200557d2898c8d38688ee91043e2af4abb89d00ea2980225ba836"
-      },
-      {
-        "path": "docs/VANILLA_PARITY.md",
-        "sha256": "d1e10d6cbeb4d3fbef3e9ccab0b8841f13a0bc76378bcb50087bdf258736fff2"
+        "path": "vending_bp/scripts/main.js",
+        "sha256": "3c71db07672b044aa89bdf0824f1dcc177600abb27fb056e758d42c9f941576e"
       },
       {
         "path": "vending_villagers_bp/blocks/machine_armorer.json",
@@ -216,10 +180,6 @@
       {
         "path": "vending_villagers_bp/entities/trader_armorer.json",
         "sha256": "81a4b5a6ea333fc759a1969c9096d2dc5657d9ea1f7f659ca3b049f956c70264"
-      },
-      {
-        "path": "vending_bp/scripts/main.js",
-        "sha256": "3c71db07672b044aa89bdf0824f1dcc177600abb27fb056e758d42c9f941576e"
       }
     ],
     "featureId": "vm:machine_armorer",
@@ -229,12 +189,8 @@
   {
     "evidence": [
       {
-        "path": "docs/INTERACTIONS.md",
-        "sha256": "ec29db847e8200557d2898c8d38688ee91043e2af4abb89d00ea2980225ba836"
-      },
-      {
-        "path": "docs/VANILLA_PARITY.md",
-        "sha256": "d1e10d6cbeb4d3fbef3e9ccab0b8841f13a0bc76378bcb50087bdf258736fff2"
+        "path": "vending_bp/scripts/main.js",
+        "sha256": "3c71db07672b044aa89bdf0824f1dcc177600abb27fb056e758d42c9f941576e"
       },
       {
         "path": "vending_villagers_bp/blocks/machine_armorer.json",
@@ -245,8 +201,8 @@
         "sha256": "81a4b5a6ea333fc759a1969c9096d2dc5657d9ea1f7f659ca3b049f956c70264"
       },
       {
-        "path": "vending_bp/scripts/main.js",
-        "sha256": "3c71db07672b044aa89bdf0824f1dcc177600abb27fb056e758d42c9f941576e"
+        "path": "vending_villagers_bp/loot_tables/blocks/machine_armorer.json",
+        "sha256": "a52cb76b28fe5d8e0d774eb161b69c6df645ebda9381529a633acae85b708644"
       }
     ],
     "featureId": "vm:machine_armorer",
@@ -256,20 +212,16 @@
   {
     "evidence": [
       {
-        "path": "docs/INTERACTIONS.md",
-        "sha256": "ec29db847e8200557d2898c8d38688ee91043e2af4abb89d00ea2980225ba836"
-      },
-      {
-        "path": "docs/VANILLA_PARITY.md",
-        "sha256": "d1e10d6cbeb4d3fbef3e9ccab0b8841f13a0bc76378bcb50087bdf258736fff2"
-      },
-      {
         "path": "vending_villagers_bp/blocks/machine_armorer.json",
         "sha256": "20fb9bf1f968ac72c4617d05cbd30e628e4fb9a56fd6380c9ebb2f7842573b36"
       },
       {
         "path": "vending_villagers_bp/entities/trader_armorer.json",
         "sha256": "81a4b5a6ea333fc759a1969c9096d2dc5657d9ea1f7f659ca3b049f956c70264"
+      },
+      {
+        "path": "vending_villagers_bp/trading/vm/armorer_cured.json",
+        "sha256": "fffb32767cffdddfc3ef0403b0b4380b96c423784482d9047be9527b40d1003e"
       }
     ],
     "featureId": "vm:machine_armorer",
@@ -282,12 +234,12 @@
     "text": "To place blocks or torches against the upper block, crouch while aiming at it (hold Sneak while flying in Creative), then stand up again to trade. If a click right after crouching does nothing, click again.",
     "evidence": [
       {
-        "path": "docs/INTERACTIONS.md",
-        "sha256": "ec29db847e8200557d2898c8d38688ee91043e2af4abb89d00ea2980225ba836"
+        "path": "vending_bp/scripts/build_mode.js",
+        "sha256": "71fd3b1d1010ca59caff0027bdf9e75c3fb92276f1a0b903bff40ce633a4cdae"
       },
       {
-        "path": "docs/VANILLA_PARITY.md",
-        "sha256": "d1e10d6cbeb4d3fbef3e9ccab0b8841f13a0bc76378bcb50087bdf258736fff2"
+        "path": "vending_bp/scripts/main.js",
+        "sha256": "3c71db07672b044aa89bdf0824f1dcc177600abb27fb056e758d42c9f941576e"
       },
       {
         "path": "vending_villagers_bp/blocks/machine_armorer.json",
@@ -296,23 +248,11 @@
       {
         "path": "vending_villagers_bp/entities/trader_armorer.json",
         "sha256": "81a4b5a6ea333fc759a1969c9096d2dc5657d9ea1f7f659ca3b049f956c70264"
-      },
-      {
-        "path": "vending_bp/scripts/main.js",
-        "sha256": "3c71db07672b044aa89bdf0824f1dcc177600abb27fb056e758d42c9f941576e"
       }
     ]
   },
   {
     "evidence": [
-      {
-        "path": "docs/INTERACTIONS.md",
-        "sha256": "ec29db847e8200557d2898c8d38688ee91043e2af4abb89d00ea2980225ba836"
-      },
-      {
-        "path": "docs/VANILLA_PARITY.md",
-        "sha256": "d1e10d6cbeb4d3fbef3e9ccab0b8841f13a0bc76378bcb50087bdf258736fff2"
-      },
       {
         "path": "vending_villagers_bp/blocks/machine_butcher.json",
         "sha256": "be4cfd341b9024e62b54843864f2fcf689b9b818ad30663321620763692bb484"
@@ -320,6 +260,10 @@
       {
         "path": "vending_villagers_bp/entities/trader_butcher.json",
         "sha256": "cb1eb5a834bf3c601593fc9a06874128bebe0cf885539202569751b5e7e31f8d"
+      },
+      {
+        "path": "vending_villagers_bp/trading/vm/butcher.json",
+        "sha256": "87c693ec6bf3c2ae73ffde41503ee4a367b5dde02ec70033d2f9d906541bdb5d"
       }
     ],
     "featureId": "vm:machine_butcher",
@@ -329,12 +273,8 @@
   {
     "evidence": [
       {
-        "path": "docs/INTERACTIONS.md",
-        "sha256": "ec29db847e8200557d2898c8d38688ee91043e2af4abb89d00ea2980225ba836"
-      },
-      {
-        "path": "docs/VANILLA_PARITY.md",
-        "sha256": "d1e10d6cbeb4d3fbef3e9ccab0b8841f13a0bc76378bcb50087bdf258736fff2"
+        "path": "vending_bp/scripts/main.js",
+        "sha256": "3c71db07672b044aa89bdf0824f1dcc177600abb27fb056e758d42c9f941576e"
       },
       {
         "path": "vending_villagers_bp/blocks/machine_butcher.json",
@@ -343,10 +283,6 @@
       {
         "path": "vending_villagers_bp/entities/trader_butcher.json",
         "sha256": "cb1eb5a834bf3c601593fc9a06874128bebe0cf885539202569751b5e7e31f8d"
-      },
-      {
-        "path": "vending_bp/scripts/main.js",
-        "sha256": "3c71db07672b044aa89bdf0824f1dcc177600abb27fb056e758d42c9f941576e"
       }
     ],
     "featureId": "vm:machine_butcher",
@@ -356,12 +292,8 @@
   {
     "evidence": [
       {
-        "path": "docs/INTERACTIONS.md",
-        "sha256": "ec29db847e8200557d2898c8d38688ee91043e2af4abb89d00ea2980225ba836"
-      },
-      {
-        "path": "docs/VANILLA_PARITY.md",
-        "sha256": "d1e10d6cbeb4d3fbef3e9ccab0b8841f13a0bc76378bcb50087bdf258736fff2"
+        "path": "vending_bp/scripts/main.js",
+        "sha256": "3c71db07672b044aa89bdf0824f1dcc177600abb27fb056e758d42c9f941576e"
       },
       {
         "path": "vending_villagers_bp/blocks/machine_butcher.json",
@@ -372,8 +304,8 @@
         "sha256": "cb1eb5a834bf3c601593fc9a06874128bebe0cf885539202569751b5e7e31f8d"
       },
       {
-        "path": "vending_bp/scripts/main.js",
-        "sha256": "3c71db07672b044aa89bdf0824f1dcc177600abb27fb056e758d42c9f941576e"
+        "path": "vending_villagers_bp/loot_tables/blocks/machine_butcher.json",
+        "sha256": "10978b69e0345a76e5bdf115c60240a390c882d70cd4403382dac3ef04f99486"
       }
     ],
     "featureId": "vm:machine_butcher",
@@ -383,20 +315,16 @@
   {
     "evidence": [
       {
-        "path": "docs/INTERACTIONS.md",
-        "sha256": "ec29db847e8200557d2898c8d38688ee91043e2af4abb89d00ea2980225ba836"
-      },
-      {
-        "path": "docs/VANILLA_PARITY.md",
-        "sha256": "d1e10d6cbeb4d3fbef3e9ccab0b8841f13a0bc76378bcb50087bdf258736fff2"
-      },
-      {
         "path": "vending_villagers_bp/blocks/machine_butcher.json",
         "sha256": "be4cfd341b9024e62b54843864f2fcf689b9b818ad30663321620763692bb484"
       },
       {
         "path": "vending_villagers_bp/entities/trader_butcher.json",
         "sha256": "cb1eb5a834bf3c601593fc9a06874128bebe0cf885539202569751b5e7e31f8d"
+      },
+      {
+        "path": "vending_villagers_bp/trading/vm/butcher_cured.json",
+        "sha256": "2c24b7b02662cc37d8e9e1b856e8a5910fd4a3d68a2848639bcd4930a9b79fb0"
       }
     ],
     "featureId": "vm:machine_butcher",
@@ -409,12 +337,12 @@
     "text": "To place blocks or torches against the upper block, crouch while aiming at it (hold Sneak while flying in Creative), then stand up again to trade. If a click right after crouching does nothing, click again.",
     "evidence": [
       {
-        "path": "docs/INTERACTIONS.md",
-        "sha256": "ec29db847e8200557d2898c8d38688ee91043e2af4abb89d00ea2980225ba836"
+        "path": "vending_bp/scripts/build_mode.js",
+        "sha256": "71fd3b1d1010ca59caff0027bdf9e75c3fb92276f1a0b903bff40ce633a4cdae"
       },
       {
-        "path": "docs/VANILLA_PARITY.md",
-        "sha256": "d1e10d6cbeb4d3fbef3e9ccab0b8841f13a0bc76378bcb50087bdf258736fff2"
+        "path": "vending_bp/scripts/main.js",
+        "sha256": "3c71db07672b044aa89bdf0824f1dcc177600abb27fb056e758d42c9f941576e"
       },
       {
         "path": "vending_villagers_bp/blocks/machine_butcher.json",
@@ -423,23 +351,11 @@
       {
         "path": "vending_villagers_bp/entities/trader_butcher.json",
         "sha256": "cb1eb5a834bf3c601593fc9a06874128bebe0cf885539202569751b5e7e31f8d"
-      },
-      {
-        "path": "vending_bp/scripts/main.js",
-        "sha256": "3c71db07672b044aa89bdf0824f1dcc177600abb27fb056e758d42c9f941576e"
       }
     ]
   },
   {
     "evidence": [
-      {
-        "path": "docs/INTERACTIONS.md",
-        "sha256": "ec29db847e8200557d2898c8d38688ee91043e2af4abb89d00ea2980225ba836"
-      },
-      {
-        "path": "docs/VANILLA_PARITY.md",
-        "sha256": "d1e10d6cbeb4d3fbef3e9ccab0b8841f13a0bc76378bcb50087bdf258736fff2"
-      },
       {
         "path": "vending_villagers_bp/blocks/machine_cartographer.json",
         "sha256": "88e77c52db47b17cdb4f66d12749e14330b1d671789ca0f3c1338e0b1cc37f59"
@@ -447,6 +363,10 @@
       {
         "path": "vending_villagers_bp/entities/trader_cartographer.json",
         "sha256": "8aa74e4734e7bddd2807f4306bc63d972ab7c2c723ae86f99ef832c26d5cd4ae"
+      },
+      {
+        "path": "vending_villagers_bp/trading/vm/cartographer.json",
+        "sha256": "55be0996737d2e453417dbe943c2ee124791fadeb38b4b3050d092398430821a"
       }
     ],
     "featureId": "vm:machine_cartographer",
@@ -456,12 +376,8 @@
   {
     "evidence": [
       {
-        "path": "docs/INTERACTIONS.md",
-        "sha256": "ec29db847e8200557d2898c8d38688ee91043e2af4abb89d00ea2980225ba836"
-      },
-      {
-        "path": "docs/VANILLA_PARITY.md",
-        "sha256": "d1e10d6cbeb4d3fbef3e9ccab0b8841f13a0bc76378bcb50087bdf258736fff2"
+        "path": "vending_bp/scripts/main.js",
+        "sha256": "3c71db07672b044aa89bdf0824f1dcc177600abb27fb056e758d42c9f941576e"
       },
       {
         "path": "vending_villagers_bp/blocks/machine_cartographer.json",
@@ -470,10 +386,6 @@
       {
         "path": "vending_villagers_bp/entities/trader_cartographer.json",
         "sha256": "8aa74e4734e7bddd2807f4306bc63d972ab7c2c723ae86f99ef832c26d5cd4ae"
-      },
-      {
-        "path": "vending_bp/scripts/main.js",
-        "sha256": "3c71db07672b044aa89bdf0824f1dcc177600abb27fb056e758d42c9f941576e"
       }
     ],
     "featureId": "vm:machine_cartographer",
@@ -483,12 +395,8 @@
   {
     "evidence": [
       {
-        "path": "docs/INTERACTIONS.md",
-        "sha256": "ec29db847e8200557d2898c8d38688ee91043e2af4abb89d00ea2980225ba836"
-      },
-      {
-        "path": "docs/VANILLA_PARITY.md",
-        "sha256": "d1e10d6cbeb4d3fbef3e9ccab0b8841f13a0bc76378bcb50087bdf258736fff2"
+        "path": "vending_bp/scripts/main.js",
+        "sha256": "3c71db07672b044aa89bdf0824f1dcc177600abb27fb056e758d42c9f941576e"
       },
       {
         "path": "vending_villagers_bp/blocks/machine_cartographer.json",
@@ -499,8 +407,8 @@
         "sha256": "8aa74e4734e7bddd2807f4306bc63d972ab7c2c723ae86f99ef832c26d5cd4ae"
       },
       {
-        "path": "vending_bp/scripts/main.js",
-        "sha256": "3c71db07672b044aa89bdf0824f1dcc177600abb27fb056e758d42c9f941576e"
+        "path": "vending_villagers_bp/loot_tables/blocks/machine_cartographer.json",
+        "sha256": "9b1f2104686f04ddf66a3cf8c1302fcf43f4e99aa84820999b374922a587dbf1"
       }
     ],
     "featureId": "vm:machine_cartographer",
@@ -510,20 +418,16 @@
   {
     "evidence": [
       {
-        "path": "docs/INTERACTIONS.md",
-        "sha256": "ec29db847e8200557d2898c8d38688ee91043e2af4abb89d00ea2980225ba836"
-      },
-      {
-        "path": "docs/VANILLA_PARITY.md",
-        "sha256": "d1e10d6cbeb4d3fbef3e9ccab0b8841f13a0bc76378bcb50087bdf258736fff2"
-      },
-      {
         "path": "vending_villagers_bp/blocks/machine_cartographer.json",
         "sha256": "88e77c52db47b17cdb4f66d12749e14330b1d671789ca0f3c1338e0b1cc37f59"
       },
       {
         "path": "vending_villagers_bp/entities/trader_cartographer.json",
         "sha256": "8aa74e4734e7bddd2807f4306bc63d972ab7c2c723ae86f99ef832c26d5cd4ae"
+      },
+      {
+        "path": "vending_villagers_bp/trading/vm/cartographer_cured.json",
+        "sha256": "86820afac4dcf115e45da32eb6e3840de4271295b067a5e3424b645ecf7a56e3"
       }
     ],
     "featureId": "vm:machine_cartographer",
@@ -536,12 +440,12 @@
     "text": "To place blocks or torches against the upper block, crouch while aiming at it (hold Sneak while flying in Creative), then stand up again to trade. If a click right after crouching does nothing, click again.",
     "evidence": [
       {
-        "path": "docs/INTERACTIONS.md",
-        "sha256": "ec29db847e8200557d2898c8d38688ee91043e2af4abb89d00ea2980225ba836"
+        "path": "vending_bp/scripts/build_mode.js",
+        "sha256": "71fd3b1d1010ca59caff0027bdf9e75c3fb92276f1a0b903bff40ce633a4cdae"
       },
       {
-        "path": "docs/VANILLA_PARITY.md",
-        "sha256": "d1e10d6cbeb4d3fbef3e9ccab0b8841f13a0bc76378bcb50087bdf258736fff2"
+        "path": "vending_bp/scripts/main.js",
+        "sha256": "3c71db07672b044aa89bdf0824f1dcc177600abb27fb056e758d42c9f941576e"
       },
       {
         "path": "vending_villagers_bp/blocks/machine_cartographer.json",
@@ -550,23 +454,11 @@
       {
         "path": "vending_villagers_bp/entities/trader_cartographer.json",
         "sha256": "8aa74e4734e7bddd2807f4306bc63d972ab7c2c723ae86f99ef832c26d5cd4ae"
-      },
-      {
-        "path": "vending_bp/scripts/main.js",
-        "sha256": "3c71db07672b044aa89bdf0824f1dcc177600abb27fb056e758d42c9f941576e"
       }
     ]
   },
   {
     "evidence": [
-      {
-        "path": "docs/INTERACTIONS.md",
-        "sha256": "ec29db847e8200557d2898c8d38688ee91043e2af4abb89d00ea2980225ba836"
-      },
-      {
-        "path": "docs/VANILLA_PARITY.md",
-        "sha256": "d1e10d6cbeb4d3fbef3e9ccab0b8841f13a0bc76378bcb50087bdf258736fff2"
-      },
       {
         "path": "vending_villagers_bp/blocks/machine_cleric.json",
         "sha256": "0518cb66ca3683b1224182d32b16d6f56da15502f519016ad3963805d82ed2d6"
@@ -574,6 +466,10 @@
       {
         "path": "vending_villagers_bp/entities/trader_cleric.json",
         "sha256": "6e6b3676e5508458f51b0a79f07662db5db8d9ca3dd9b629e2e53d8e34a2338f"
+      },
+      {
+        "path": "vending_villagers_bp/trading/vm/cleric.json",
+        "sha256": "87668e320c2972f36fb3f9eeae3b84dceaacf84815e0e0531a9900d20a07f579"
       }
     ],
     "featureId": "vm:machine_cleric",
@@ -583,12 +479,8 @@
   {
     "evidence": [
       {
-        "path": "docs/INTERACTIONS.md",
-        "sha256": "ec29db847e8200557d2898c8d38688ee91043e2af4abb89d00ea2980225ba836"
-      },
-      {
-        "path": "docs/VANILLA_PARITY.md",
-        "sha256": "d1e10d6cbeb4d3fbef3e9ccab0b8841f13a0bc76378bcb50087bdf258736fff2"
+        "path": "vending_bp/scripts/main.js",
+        "sha256": "3c71db07672b044aa89bdf0824f1dcc177600abb27fb056e758d42c9f941576e"
       },
       {
         "path": "vending_villagers_bp/blocks/machine_cleric.json",
@@ -597,10 +489,6 @@
       {
         "path": "vending_villagers_bp/entities/trader_cleric.json",
         "sha256": "6e6b3676e5508458f51b0a79f07662db5db8d9ca3dd9b629e2e53d8e34a2338f"
-      },
-      {
-        "path": "vending_bp/scripts/main.js",
-        "sha256": "3c71db07672b044aa89bdf0824f1dcc177600abb27fb056e758d42c9f941576e"
       }
     ],
     "featureId": "vm:machine_cleric",
@@ -610,12 +498,8 @@
   {
     "evidence": [
       {
-        "path": "docs/INTERACTIONS.md",
-        "sha256": "ec29db847e8200557d2898c8d38688ee91043e2af4abb89d00ea2980225ba836"
-      },
-      {
-        "path": "docs/VANILLA_PARITY.md",
-        "sha256": "d1e10d6cbeb4d3fbef3e9ccab0b8841f13a0bc76378bcb50087bdf258736fff2"
+        "path": "vending_bp/scripts/main.js",
+        "sha256": "3c71db07672b044aa89bdf0824f1dcc177600abb27fb056e758d42c9f941576e"
       },
       {
         "path": "vending_villagers_bp/blocks/machine_cleric.json",
@@ -626,8 +510,8 @@
         "sha256": "6e6b3676e5508458f51b0a79f07662db5db8d9ca3dd9b629e2e53d8e34a2338f"
       },
       {
-        "path": "vending_bp/scripts/main.js",
-        "sha256": "3c71db07672b044aa89bdf0824f1dcc177600abb27fb056e758d42c9f941576e"
+        "path": "vending_villagers_bp/loot_tables/blocks/machine_cleric.json",
+        "sha256": "448c11040b75f47a11dc170bc61fdf516bc605bba05632506c4296dbae560880"
       }
     ],
     "featureId": "vm:machine_cleric",
@@ -637,20 +521,16 @@
   {
     "evidence": [
       {
-        "path": "docs/INTERACTIONS.md",
-        "sha256": "ec29db847e8200557d2898c8d38688ee91043e2af4abb89d00ea2980225ba836"
-      },
-      {
-        "path": "docs/VANILLA_PARITY.md",
-        "sha256": "d1e10d6cbeb4d3fbef3e9ccab0b8841f13a0bc76378bcb50087bdf258736fff2"
-      },
-      {
         "path": "vending_villagers_bp/blocks/machine_cleric.json",
         "sha256": "0518cb66ca3683b1224182d32b16d6f56da15502f519016ad3963805d82ed2d6"
       },
       {
         "path": "vending_villagers_bp/entities/trader_cleric.json",
         "sha256": "6e6b3676e5508458f51b0a79f07662db5db8d9ca3dd9b629e2e53d8e34a2338f"
+      },
+      {
+        "path": "vending_villagers_bp/trading/vm/cleric_cured.json",
+        "sha256": "15a1d35417dde6bf59e08db80c46ee1fd34b6436e2797d6cfeccf82cf1ec0eed"
       }
     ],
     "featureId": "vm:machine_cleric",
@@ -663,12 +543,12 @@
     "text": "To place blocks or torches against the upper block, crouch while aiming at it (hold Sneak while flying in Creative), then stand up again to trade. If a click right after crouching does nothing, click again.",
     "evidence": [
       {
-        "path": "docs/INTERACTIONS.md",
-        "sha256": "ec29db847e8200557d2898c8d38688ee91043e2af4abb89d00ea2980225ba836"
+        "path": "vending_bp/scripts/build_mode.js",
+        "sha256": "71fd3b1d1010ca59caff0027bdf9e75c3fb92276f1a0b903bff40ce633a4cdae"
       },
       {
-        "path": "docs/VANILLA_PARITY.md",
-        "sha256": "d1e10d6cbeb4d3fbef3e9ccab0b8841f13a0bc76378bcb50087bdf258736fff2"
+        "path": "vending_bp/scripts/main.js",
+        "sha256": "3c71db07672b044aa89bdf0824f1dcc177600abb27fb056e758d42c9f941576e"
       },
       {
         "path": "vending_villagers_bp/blocks/machine_cleric.json",
@@ -677,23 +557,11 @@
       {
         "path": "vending_villagers_bp/entities/trader_cleric.json",
         "sha256": "6e6b3676e5508458f51b0a79f07662db5db8d9ca3dd9b629e2e53d8e34a2338f"
-      },
-      {
-        "path": "vending_bp/scripts/main.js",
-        "sha256": "3c71db07672b044aa89bdf0824f1dcc177600abb27fb056e758d42c9f941576e"
       }
     ]
   },
   {
     "evidence": [
-      {
-        "path": "docs/INTERACTIONS.md",
-        "sha256": "ec29db847e8200557d2898c8d38688ee91043e2af4abb89d00ea2980225ba836"
-      },
-      {
-        "path": "docs/VANILLA_PARITY.md",
-        "sha256": "d1e10d6cbeb4d3fbef3e9ccab0b8841f13a0bc76378bcb50087bdf258736fff2"
-      },
       {
         "path": "vending_villagers_bp/blocks/machine_farmer.json",
         "sha256": "8db560532eb254b02ea41993396e133fc4c19f9685142bbee5ea9154572d6737"
@@ -701,6 +569,10 @@
       {
         "path": "vending_villagers_bp/entities/trader_farmer.json",
         "sha256": "e662b911044b88fd59ce7261a60cdc552fd0ce02717952d4ee2f7536b290ae74"
+      },
+      {
+        "path": "vending_villagers_bp/trading/vm/farmer.json",
+        "sha256": "b83805b315ad699ba3b8edc110fa4ebb3d736ff992dae2a7b0baed098e1555a7"
       }
     ],
     "featureId": "vm:machine_farmer",
@@ -710,12 +582,8 @@
   {
     "evidence": [
       {
-        "path": "docs/INTERACTIONS.md",
-        "sha256": "ec29db847e8200557d2898c8d38688ee91043e2af4abb89d00ea2980225ba836"
-      },
-      {
-        "path": "docs/VANILLA_PARITY.md",
-        "sha256": "d1e10d6cbeb4d3fbef3e9ccab0b8841f13a0bc76378bcb50087bdf258736fff2"
+        "path": "vending_bp/scripts/main.js",
+        "sha256": "3c71db07672b044aa89bdf0824f1dcc177600abb27fb056e758d42c9f941576e"
       },
       {
         "path": "vending_villagers_bp/blocks/machine_farmer.json",
@@ -724,10 +592,6 @@
       {
         "path": "vending_villagers_bp/entities/trader_farmer.json",
         "sha256": "e662b911044b88fd59ce7261a60cdc552fd0ce02717952d4ee2f7536b290ae74"
-      },
-      {
-        "path": "vending_bp/scripts/main.js",
-        "sha256": "3c71db07672b044aa89bdf0824f1dcc177600abb27fb056e758d42c9f941576e"
       }
     ],
     "featureId": "vm:machine_farmer",
@@ -737,12 +601,8 @@
   {
     "evidence": [
       {
-        "path": "docs/INTERACTIONS.md",
-        "sha256": "ec29db847e8200557d2898c8d38688ee91043e2af4abb89d00ea2980225ba836"
-      },
-      {
-        "path": "docs/VANILLA_PARITY.md",
-        "sha256": "d1e10d6cbeb4d3fbef3e9ccab0b8841f13a0bc76378bcb50087bdf258736fff2"
+        "path": "vending_bp/scripts/main.js",
+        "sha256": "3c71db07672b044aa89bdf0824f1dcc177600abb27fb056e758d42c9f941576e"
       },
       {
         "path": "vending_villagers_bp/blocks/machine_farmer.json",
@@ -753,8 +613,8 @@
         "sha256": "e662b911044b88fd59ce7261a60cdc552fd0ce02717952d4ee2f7536b290ae74"
       },
       {
-        "path": "vending_bp/scripts/main.js",
-        "sha256": "3c71db07672b044aa89bdf0824f1dcc177600abb27fb056e758d42c9f941576e"
+        "path": "vending_villagers_bp/loot_tables/blocks/machine_farmer.json",
+        "sha256": "35691e8eb8f1fcc57fae87e892094f7121202b002ca81d1cb3a9631e17a49506"
       }
     ],
     "featureId": "vm:machine_farmer",
@@ -764,20 +624,16 @@
   {
     "evidence": [
       {
-        "path": "docs/INTERACTIONS.md",
-        "sha256": "ec29db847e8200557d2898c8d38688ee91043e2af4abb89d00ea2980225ba836"
-      },
-      {
-        "path": "docs/VANILLA_PARITY.md",
-        "sha256": "d1e10d6cbeb4d3fbef3e9ccab0b8841f13a0bc76378bcb50087bdf258736fff2"
-      },
-      {
         "path": "vending_villagers_bp/blocks/machine_farmer.json",
         "sha256": "8db560532eb254b02ea41993396e133fc4c19f9685142bbee5ea9154572d6737"
       },
       {
         "path": "vending_villagers_bp/entities/trader_farmer.json",
         "sha256": "e662b911044b88fd59ce7261a60cdc552fd0ce02717952d4ee2f7536b290ae74"
+      },
+      {
+        "path": "vending_villagers_bp/trading/vm/farmer_cured.json",
+        "sha256": "4ef7d0e01bad811cfe784f54cf6359736ff37a0be49f439bc4623ca96f1d4d70"
       }
     ],
     "featureId": "vm:machine_farmer",
@@ -790,12 +646,12 @@
     "text": "To place blocks or torches against the upper block, crouch while aiming at it (hold Sneak while flying in Creative), then stand up again to trade. If a click right after crouching does nothing, click again.",
     "evidence": [
       {
-        "path": "docs/INTERACTIONS.md",
-        "sha256": "ec29db847e8200557d2898c8d38688ee91043e2af4abb89d00ea2980225ba836"
+        "path": "vending_bp/scripts/build_mode.js",
+        "sha256": "71fd3b1d1010ca59caff0027bdf9e75c3fb92276f1a0b903bff40ce633a4cdae"
       },
       {
-        "path": "docs/VANILLA_PARITY.md",
-        "sha256": "d1e10d6cbeb4d3fbef3e9ccab0b8841f13a0bc76378bcb50087bdf258736fff2"
+        "path": "vending_bp/scripts/main.js",
+        "sha256": "3c71db07672b044aa89bdf0824f1dcc177600abb27fb056e758d42c9f941576e"
       },
       {
         "path": "vending_villagers_bp/blocks/machine_farmer.json",
@@ -804,23 +660,11 @@
       {
         "path": "vending_villagers_bp/entities/trader_farmer.json",
         "sha256": "e662b911044b88fd59ce7261a60cdc552fd0ce02717952d4ee2f7536b290ae74"
-      },
-      {
-        "path": "vending_bp/scripts/main.js",
-        "sha256": "3c71db07672b044aa89bdf0824f1dcc177600abb27fb056e758d42c9f941576e"
       }
     ]
   },
   {
     "evidence": [
-      {
-        "path": "docs/INTERACTIONS.md",
-        "sha256": "ec29db847e8200557d2898c8d38688ee91043e2af4abb89d00ea2980225ba836"
-      },
-      {
-        "path": "docs/VANILLA_PARITY.md",
-        "sha256": "d1e10d6cbeb4d3fbef3e9ccab0b8841f13a0bc76378bcb50087bdf258736fff2"
-      },
       {
         "path": "vending_villagers_bp/blocks/machine_fisherman.json",
         "sha256": "20d684662969c5343a1b6e6a95260fbdebc853a563b4a682efd9c6c8429ce6f3"
@@ -828,6 +672,10 @@
       {
         "path": "vending_villagers_bp/entities/trader_fisherman.json",
         "sha256": "4ff9f61b556d2c47426dafb7d95ce3b6890c375c0046942f03ec933c02541ce5"
+      },
+      {
+        "path": "vending_villagers_bp/trading/vm/fisherman.json",
+        "sha256": "e270055b4ac96512ab069321984e0a9d8dc4b27243bda7780e36884c50ad1577"
       }
     ],
     "featureId": "vm:machine_fisherman",
@@ -837,12 +685,8 @@
   {
     "evidence": [
       {
-        "path": "docs/INTERACTIONS.md",
-        "sha256": "ec29db847e8200557d2898c8d38688ee91043e2af4abb89d00ea2980225ba836"
-      },
-      {
-        "path": "docs/VANILLA_PARITY.md",
-        "sha256": "d1e10d6cbeb4d3fbef3e9ccab0b8841f13a0bc76378bcb50087bdf258736fff2"
+        "path": "vending_bp/scripts/main.js",
+        "sha256": "3c71db07672b044aa89bdf0824f1dcc177600abb27fb056e758d42c9f941576e"
       },
       {
         "path": "vending_villagers_bp/blocks/machine_fisherman.json",
@@ -851,10 +695,6 @@
       {
         "path": "vending_villagers_bp/entities/trader_fisherman.json",
         "sha256": "4ff9f61b556d2c47426dafb7d95ce3b6890c375c0046942f03ec933c02541ce5"
-      },
-      {
-        "path": "vending_bp/scripts/main.js",
-        "sha256": "3c71db07672b044aa89bdf0824f1dcc177600abb27fb056e758d42c9f941576e"
       }
     ],
     "featureId": "vm:machine_fisherman",
@@ -864,12 +704,8 @@
   {
     "evidence": [
       {
-        "path": "docs/INTERACTIONS.md",
-        "sha256": "ec29db847e8200557d2898c8d38688ee91043e2af4abb89d00ea2980225ba836"
-      },
-      {
-        "path": "docs/VANILLA_PARITY.md",
-        "sha256": "d1e10d6cbeb4d3fbef3e9ccab0b8841f13a0bc76378bcb50087bdf258736fff2"
+        "path": "vending_bp/scripts/main.js",
+        "sha256": "3c71db07672b044aa89bdf0824f1dcc177600abb27fb056e758d42c9f941576e"
       },
       {
         "path": "vending_villagers_bp/blocks/machine_fisherman.json",
@@ -880,8 +716,8 @@
         "sha256": "4ff9f61b556d2c47426dafb7d95ce3b6890c375c0046942f03ec933c02541ce5"
       },
       {
-        "path": "vending_bp/scripts/main.js",
-        "sha256": "3c71db07672b044aa89bdf0824f1dcc177600abb27fb056e758d42c9f941576e"
+        "path": "vending_villagers_bp/loot_tables/blocks/machine_fisherman.json",
+        "sha256": "9deaf3c3c8db5597c874c3b68e8bd22042e32c6a8b67d52c322a5ec630fcfa47"
       }
     ],
     "featureId": "vm:machine_fisherman",
@@ -891,20 +727,16 @@
   {
     "evidence": [
       {
-        "path": "docs/INTERACTIONS.md",
-        "sha256": "ec29db847e8200557d2898c8d38688ee91043e2af4abb89d00ea2980225ba836"
-      },
-      {
-        "path": "docs/VANILLA_PARITY.md",
-        "sha256": "d1e10d6cbeb4d3fbef3e9ccab0b8841f13a0bc76378bcb50087bdf258736fff2"
-      },
-      {
         "path": "vending_villagers_bp/blocks/machine_fisherman.json",
         "sha256": "20d684662969c5343a1b6e6a95260fbdebc853a563b4a682efd9c6c8429ce6f3"
       },
       {
         "path": "vending_villagers_bp/entities/trader_fisherman.json",
         "sha256": "4ff9f61b556d2c47426dafb7d95ce3b6890c375c0046942f03ec933c02541ce5"
+      },
+      {
+        "path": "vending_villagers_bp/trading/vm/fisherman_cured.json",
+        "sha256": "c455b3e166c236bbe2054792e1c86f5fb6e5595942017817b149c44d58a6178b"
       }
     ],
     "featureId": "vm:machine_fisherman",
@@ -917,12 +749,12 @@
     "text": "To place blocks or torches against the upper block, crouch while aiming at it (hold Sneak while flying in Creative), then stand up again to trade. If a click right after crouching does nothing, click again.",
     "evidence": [
       {
-        "path": "docs/INTERACTIONS.md",
-        "sha256": "ec29db847e8200557d2898c8d38688ee91043e2af4abb89d00ea2980225ba836"
+        "path": "vending_bp/scripts/build_mode.js",
+        "sha256": "71fd3b1d1010ca59caff0027bdf9e75c3fb92276f1a0b903bff40ce633a4cdae"
       },
       {
-        "path": "docs/VANILLA_PARITY.md",
-        "sha256": "d1e10d6cbeb4d3fbef3e9ccab0b8841f13a0bc76378bcb50087bdf258736fff2"
+        "path": "vending_bp/scripts/main.js",
+        "sha256": "3c71db07672b044aa89bdf0824f1dcc177600abb27fb056e758d42c9f941576e"
       },
       {
         "path": "vending_villagers_bp/blocks/machine_fisherman.json",
@@ -931,23 +763,11 @@
       {
         "path": "vending_villagers_bp/entities/trader_fisherman.json",
         "sha256": "4ff9f61b556d2c47426dafb7d95ce3b6890c375c0046942f03ec933c02541ce5"
-      },
-      {
-        "path": "vending_bp/scripts/main.js",
-        "sha256": "3c71db07672b044aa89bdf0824f1dcc177600abb27fb056e758d42c9f941576e"
       }
     ]
   },
   {
     "evidence": [
-      {
-        "path": "docs/INTERACTIONS.md",
-        "sha256": "ec29db847e8200557d2898c8d38688ee91043e2af4abb89d00ea2980225ba836"
-      },
-      {
-        "path": "docs/VANILLA_PARITY.md",
-        "sha256": "d1e10d6cbeb4d3fbef3e9ccab0b8841f13a0bc76378bcb50087bdf258736fff2"
-      },
       {
         "path": "vending_villagers_bp/blocks/machine_fletcher.json",
         "sha256": "7498cf795e9933210378dc5d493cb33de365937e0d3745eb030afd31abb52704"
@@ -955,6 +775,10 @@
       {
         "path": "vending_villagers_bp/entities/trader_fletcher.json",
         "sha256": "48c08eb7506ad05154662651d2c4b167220c5f80ceebd8f51c452a2a61bb51ad"
+      },
+      {
+        "path": "vending_villagers_bp/trading/vm/fletcher.json",
+        "sha256": "749de96ddd8b3d522e3a7fa098dd9d280df852fe8bb9d897320aa29543abcf91"
       }
     ],
     "featureId": "vm:machine_fletcher",
@@ -964,12 +788,8 @@
   {
     "evidence": [
       {
-        "path": "docs/INTERACTIONS.md",
-        "sha256": "ec29db847e8200557d2898c8d38688ee91043e2af4abb89d00ea2980225ba836"
-      },
-      {
-        "path": "docs/VANILLA_PARITY.md",
-        "sha256": "d1e10d6cbeb4d3fbef3e9ccab0b8841f13a0bc76378bcb50087bdf258736fff2"
+        "path": "vending_bp/scripts/main.js",
+        "sha256": "3c71db07672b044aa89bdf0824f1dcc177600abb27fb056e758d42c9f941576e"
       },
       {
         "path": "vending_villagers_bp/blocks/machine_fletcher.json",
@@ -978,10 +798,6 @@
       {
         "path": "vending_villagers_bp/entities/trader_fletcher.json",
         "sha256": "48c08eb7506ad05154662651d2c4b167220c5f80ceebd8f51c452a2a61bb51ad"
-      },
-      {
-        "path": "vending_bp/scripts/main.js",
-        "sha256": "3c71db07672b044aa89bdf0824f1dcc177600abb27fb056e758d42c9f941576e"
       }
     ],
     "featureId": "vm:machine_fletcher",
@@ -991,12 +807,8 @@
   {
     "evidence": [
       {
-        "path": "docs/INTERACTIONS.md",
-        "sha256": "ec29db847e8200557d2898c8d38688ee91043e2af4abb89d00ea2980225ba836"
-      },
-      {
-        "path": "docs/VANILLA_PARITY.md",
-        "sha256": "d1e10d6cbeb4d3fbef3e9ccab0b8841f13a0bc76378bcb50087bdf258736fff2"
+        "path": "vending_bp/scripts/main.js",
+        "sha256": "3c71db07672b044aa89bdf0824f1dcc177600abb27fb056e758d42c9f941576e"
       },
       {
         "path": "vending_villagers_bp/blocks/machine_fletcher.json",
@@ -1007,8 +819,8 @@
         "sha256": "48c08eb7506ad05154662651d2c4b167220c5f80ceebd8f51c452a2a61bb51ad"
       },
       {
-        "path": "vending_bp/scripts/main.js",
-        "sha256": "3c71db07672b044aa89bdf0824f1dcc177600abb27fb056e758d42c9f941576e"
+        "path": "vending_villagers_bp/loot_tables/blocks/machine_fletcher.json",
+        "sha256": "5f48c379ba12d9b117a570ceb9c830e1be4101df42b4c86f89ceecb793a0755b"
       }
     ],
     "featureId": "vm:machine_fletcher",
@@ -1018,20 +830,16 @@
   {
     "evidence": [
       {
-        "path": "docs/INTERACTIONS.md",
-        "sha256": "ec29db847e8200557d2898c8d38688ee91043e2af4abb89d00ea2980225ba836"
-      },
-      {
-        "path": "docs/VANILLA_PARITY.md",
-        "sha256": "d1e10d6cbeb4d3fbef3e9ccab0b8841f13a0bc76378bcb50087bdf258736fff2"
-      },
-      {
         "path": "vending_villagers_bp/blocks/machine_fletcher.json",
         "sha256": "7498cf795e9933210378dc5d493cb33de365937e0d3745eb030afd31abb52704"
       },
       {
         "path": "vending_villagers_bp/entities/trader_fletcher.json",
         "sha256": "48c08eb7506ad05154662651d2c4b167220c5f80ceebd8f51c452a2a61bb51ad"
+      },
+      {
+        "path": "vending_villagers_bp/trading/vm/fletcher_cured.json",
+        "sha256": "f1a06fb618885606a643eeb271d2eaecab2e5d61e95215908c66f5a6fc4cca3e"
       }
     ],
     "featureId": "vm:machine_fletcher",
@@ -1044,12 +852,12 @@
     "text": "To place blocks or torches against the upper block, crouch while aiming at it (hold Sneak while flying in Creative), then stand up again to trade. If a click right after crouching does nothing, click again.",
     "evidence": [
       {
-        "path": "docs/INTERACTIONS.md",
-        "sha256": "ec29db847e8200557d2898c8d38688ee91043e2af4abb89d00ea2980225ba836"
+        "path": "vending_bp/scripts/build_mode.js",
+        "sha256": "71fd3b1d1010ca59caff0027bdf9e75c3fb92276f1a0b903bff40ce633a4cdae"
       },
       {
-        "path": "docs/VANILLA_PARITY.md",
-        "sha256": "d1e10d6cbeb4d3fbef3e9ccab0b8841f13a0bc76378bcb50087bdf258736fff2"
+        "path": "vending_bp/scripts/main.js",
+        "sha256": "3c71db07672b044aa89bdf0824f1dcc177600abb27fb056e758d42c9f941576e"
       },
       {
         "path": "vending_villagers_bp/blocks/machine_fletcher.json",
@@ -1058,23 +866,11 @@
       {
         "path": "vending_villagers_bp/entities/trader_fletcher.json",
         "sha256": "48c08eb7506ad05154662651d2c4b167220c5f80ceebd8f51c452a2a61bb51ad"
-      },
-      {
-        "path": "vending_bp/scripts/main.js",
-        "sha256": "3c71db07672b044aa89bdf0824f1dcc177600abb27fb056e758d42c9f941576e"
       }
     ]
   },
   {
     "evidence": [
-      {
-        "path": "docs/INTERACTIONS.md",
-        "sha256": "ec29db847e8200557d2898c8d38688ee91043e2af4abb89d00ea2980225ba836"
-      },
-      {
-        "path": "docs/VANILLA_PARITY.md",
-        "sha256": "d1e10d6cbeb4d3fbef3e9ccab0b8841f13a0bc76378bcb50087bdf258736fff2"
-      },
       {
         "path": "vending_villagers_bp/blocks/machine_leather_worker.json",
         "sha256": "dedf66b38fa89c3b938d8efc734dc060b18b2052ea6e8ccd9dceddbd7fb3f0b4"
@@ -1082,6 +878,10 @@
       {
         "path": "vending_villagers_bp/entities/trader_leather_worker.json",
         "sha256": "b4acd0ed2a368d5a40438f1c323588321ae225e8ebb9b52cf155fb372d71b628"
+      },
+      {
+        "path": "vending_villagers_bp/trading/vm/leather_worker.json",
+        "sha256": "bfbca8e319160965b94640d9b908f0d1c896952fc2da156c9f8c334fbdaca331"
       }
     ],
     "featureId": "vm:machine_leather_worker",
@@ -1091,12 +891,8 @@
   {
     "evidence": [
       {
-        "path": "docs/INTERACTIONS.md",
-        "sha256": "ec29db847e8200557d2898c8d38688ee91043e2af4abb89d00ea2980225ba836"
-      },
-      {
-        "path": "docs/VANILLA_PARITY.md",
-        "sha256": "d1e10d6cbeb4d3fbef3e9ccab0b8841f13a0bc76378bcb50087bdf258736fff2"
+        "path": "vending_bp/scripts/main.js",
+        "sha256": "3c71db07672b044aa89bdf0824f1dcc177600abb27fb056e758d42c9f941576e"
       },
       {
         "path": "vending_villagers_bp/blocks/machine_leather_worker.json",
@@ -1105,10 +901,6 @@
       {
         "path": "vending_villagers_bp/entities/trader_leather_worker.json",
         "sha256": "b4acd0ed2a368d5a40438f1c323588321ae225e8ebb9b52cf155fb372d71b628"
-      },
-      {
-        "path": "vending_bp/scripts/main.js",
-        "sha256": "3c71db07672b044aa89bdf0824f1dcc177600abb27fb056e758d42c9f941576e"
       }
     ],
     "featureId": "vm:machine_leather_worker",
@@ -1118,12 +910,8 @@
   {
     "evidence": [
       {
-        "path": "docs/INTERACTIONS.md",
-        "sha256": "ec29db847e8200557d2898c8d38688ee91043e2af4abb89d00ea2980225ba836"
-      },
-      {
-        "path": "docs/VANILLA_PARITY.md",
-        "sha256": "d1e10d6cbeb4d3fbef3e9ccab0b8841f13a0bc76378bcb50087bdf258736fff2"
+        "path": "vending_bp/scripts/main.js",
+        "sha256": "3c71db07672b044aa89bdf0824f1dcc177600abb27fb056e758d42c9f941576e"
       },
       {
         "path": "vending_villagers_bp/blocks/machine_leather_worker.json",
@@ -1134,8 +922,8 @@
         "sha256": "b4acd0ed2a368d5a40438f1c323588321ae225e8ebb9b52cf155fb372d71b628"
       },
       {
-        "path": "vending_bp/scripts/main.js",
-        "sha256": "3c71db07672b044aa89bdf0824f1dcc177600abb27fb056e758d42c9f941576e"
+        "path": "vending_villagers_bp/loot_tables/blocks/machine_leather_worker.json",
+        "sha256": "219d0959aeb0e81bc319618350026810271bc71ead69e986a495078a7e716bf3"
       }
     ],
     "featureId": "vm:machine_leather_worker",
@@ -1145,20 +933,16 @@
   {
     "evidence": [
       {
-        "path": "docs/INTERACTIONS.md",
-        "sha256": "ec29db847e8200557d2898c8d38688ee91043e2af4abb89d00ea2980225ba836"
-      },
-      {
-        "path": "docs/VANILLA_PARITY.md",
-        "sha256": "d1e10d6cbeb4d3fbef3e9ccab0b8841f13a0bc76378bcb50087bdf258736fff2"
-      },
-      {
         "path": "vending_villagers_bp/blocks/machine_leather_worker.json",
         "sha256": "dedf66b38fa89c3b938d8efc734dc060b18b2052ea6e8ccd9dceddbd7fb3f0b4"
       },
       {
         "path": "vending_villagers_bp/entities/trader_leather_worker.json",
         "sha256": "b4acd0ed2a368d5a40438f1c323588321ae225e8ebb9b52cf155fb372d71b628"
+      },
+      {
+        "path": "vending_villagers_bp/trading/vm/leather_worker_cured.json",
+        "sha256": "aa9a623f20b92c3c8fd5d1ff41b7d48eb672b4308fdbc369ab244737aee39a99"
       }
     ],
     "featureId": "vm:machine_leather_worker",
@@ -1171,12 +955,12 @@
     "text": "To place blocks or torches against the upper block, crouch while aiming at it (hold Sneak while flying in Creative), then stand up again to trade. If a click right after crouching does nothing, click again.",
     "evidence": [
       {
-        "path": "docs/INTERACTIONS.md",
-        "sha256": "ec29db847e8200557d2898c8d38688ee91043e2af4abb89d00ea2980225ba836"
+        "path": "vending_bp/scripts/build_mode.js",
+        "sha256": "71fd3b1d1010ca59caff0027bdf9e75c3fb92276f1a0b903bff40ce633a4cdae"
       },
       {
-        "path": "docs/VANILLA_PARITY.md",
-        "sha256": "d1e10d6cbeb4d3fbef3e9ccab0b8841f13a0bc76378bcb50087bdf258736fff2"
+        "path": "vending_bp/scripts/main.js",
+        "sha256": "3c71db07672b044aa89bdf0824f1dcc177600abb27fb056e758d42c9f941576e"
       },
       {
         "path": "vending_villagers_bp/blocks/machine_leather_worker.json",
@@ -1185,23 +969,11 @@
       {
         "path": "vending_villagers_bp/entities/trader_leather_worker.json",
         "sha256": "b4acd0ed2a368d5a40438f1c323588321ae225e8ebb9b52cf155fb372d71b628"
-      },
-      {
-        "path": "vending_bp/scripts/main.js",
-        "sha256": "3c71db07672b044aa89bdf0824f1dcc177600abb27fb056e758d42c9f941576e"
       }
     ]
   },
   {
     "evidence": [
-      {
-        "path": "docs/INTERACTIONS.md",
-        "sha256": "ec29db847e8200557d2898c8d38688ee91043e2af4abb89d00ea2980225ba836"
-      },
-      {
-        "path": "docs/VANILLA_PARITY.md",
-        "sha256": "d1e10d6cbeb4d3fbef3e9ccab0b8841f13a0bc76378bcb50087bdf258736fff2"
-      },
       {
         "path": "vending_villagers_bp/blocks/machine_librarian.json",
         "sha256": "ebb10260e231109f688bbcbada121300dc391ef453df48c03147f75e101ead56"
@@ -1209,6 +981,10 @@
       {
         "path": "vending_villagers_bp/entities/trader_librarian.json",
         "sha256": "1dfd5bc2e0c0161264841ed59fc942eeac0bd93c9ee013ce0027870c24c612b1"
+      },
+      {
+        "path": "vending_villagers_bp/trading/vm/librarian.json",
+        "sha256": "0f606c1ae3b1f72ba84ac46678e38fbcf5727368e8481fc1118fb4b3ccd8eb68"
       }
     ],
     "featureId": "vm:machine_librarian",
@@ -1218,12 +994,8 @@
   {
     "evidence": [
       {
-        "path": "docs/INTERACTIONS.md",
-        "sha256": "ec29db847e8200557d2898c8d38688ee91043e2af4abb89d00ea2980225ba836"
-      },
-      {
-        "path": "docs/VANILLA_PARITY.md",
-        "sha256": "d1e10d6cbeb4d3fbef3e9ccab0b8841f13a0bc76378bcb50087bdf258736fff2"
+        "path": "vending_bp/scripts/main.js",
+        "sha256": "3c71db07672b044aa89bdf0824f1dcc177600abb27fb056e758d42c9f941576e"
       },
       {
         "path": "vending_villagers_bp/blocks/machine_librarian.json",
@@ -1232,10 +1004,6 @@
       {
         "path": "vending_villagers_bp/entities/trader_librarian.json",
         "sha256": "1dfd5bc2e0c0161264841ed59fc942eeac0bd93c9ee013ce0027870c24c612b1"
-      },
-      {
-        "path": "vending_bp/scripts/main.js",
-        "sha256": "3c71db07672b044aa89bdf0824f1dcc177600abb27fb056e758d42c9f941576e"
       }
     ],
     "featureId": "vm:machine_librarian",
@@ -1245,12 +1013,8 @@
   {
     "evidence": [
       {
-        "path": "docs/INTERACTIONS.md",
-        "sha256": "ec29db847e8200557d2898c8d38688ee91043e2af4abb89d00ea2980225ba836"
-      },
-      {
-        "path": "docs/VANILLA_PARITY.md",
-        "sha256": "d1e10d6cbeb4d3fbef3e9ccab0b8841f13a0bc76378bcb50087bdf258736fff2"
+        "path": "vending_bp/scripts/main.js",
+        "sha256": "3c71db07672b044aa89bdf0824f1dcc177600abb27fb056e758d42c9f941576e"
       },
       {
         "path": "vending_villagers_bp/blocks/machine_librarian.json",
@@ -1261,8 +1025,8 @@
         "sha256": "1dfd5bc2e0c0161264841ed59fc942eeac0bd93c9ee013ce0027870c24c612b1"
       },
       {
-        "path": "vending_bp/scripts/main.js",
-        "sha256": "3c71db07672b044aa89bdf0824f1dcc177600abb27fb056e758d42c9f941576e"
+        "path": "vending_villagers_bp/loot_tables/blocks/machine_librarian.json",
+        "sha256": "4dc3f6cb7e5b576f4d4e32b5d737f7fd052f277216d6b09932cf29b63089a933"
       }
     ],
     "featureId": "vm:machine_librarian",
@@ -1272,20 +1036,16 @@
   {
     "evidence": [
       {
-        "path": "docs/INTERACTIONS.md",
-        "sha256": "ec29db847e8200557d2898c8d38688ee91043e2af4abb89d00ea2980225ba836"
-      },
-      {
-        "path": "docs/VANILLA_PARITY.md",
-        "sha256": "d1e10d6cbeb4d3fbef3e9ccab0b8841f13a0bc76378bcb50087bdf258736fff2"
-      },
-      {
         "path": "vending_villagers_bp/blocks/machine_librarian.json",
         "sha256": "ebb10260e231109f688bbcbada121300dc391ef453df48c03147f75e101ead56"
       },
       {
         "path": "vending_villagers_bp/entities/trader_librarian.json",
         "sha256": "1dfd5bc2e0c0161264841ed59fc942eeac0bd93c9ee013ce0027870c24c612b1"
+      },
+      {
+        "path": "vending_villagers_bp/trading/vm/librarian_cured.json",
+        "sha256": "8e23ed29c087e68fdeb19a03189c05d6352930c28d26b913272422858852f100"
       }
     ],
     "featureId": "vm:machine_librarian",
@@ -1298,12 +1058,12 @@
     "text": "To place blocks or torches against the upper block, crouch while aiming at it (hold Sneak while flying in Creative), then stand up again to trade. If a click right after crouching does nothing, click again.",
     "evidence": [
       {
-        "path": "docs/INTERACTIONS.md",
-        "sha256": "ec29db847e8200557d2898c8d38688ee91043e2af4abb89d00ea2980225ba836"
+        "path": "vending_bp/scripts/build_mode.js",
+        "sha256": "71fd3b1d1010ca59caff0027bdf9e75c3fb92276f1a0b903bff40ce633a4cdae"
       },
       {
-        "path": "docs/VANILLA_PARITY.md",
-        "sha256": "d1e10d6cbeb4d3fbef3e9ccab0b8841f13a0bc76378bcb50087bdf258736fff2"
+        "path": "vending_bp/scripts/main.js",
+        "sha256": "3c71db07672b044aa89bdf0824f1dcc177600abb27fb056e758d42c9f941576e"
       },
       {
         "path": "vending_villagers_bp/blocks/machine_librarian.json",
@@ -1312,23 +1072,11 @@
       {
         "path": "vending_villagers_bp/entities/trader_librarian.json",
         "sha256": "1dfd5bc2e0c0161264841ed59fc942eeac0bd93c9ee013ce0027870c24c612b1"
-      },
-      {
-        "path": "vending_bp/scripts/main.js",
-        "sha256": "3c71db07672b044aa89bdf0824f1dcc177600abb27fb056e758d42c9f941576e"
       }
     ]
   },
   {
     "evidence": [
-      {
-        "path": "docs/INTERACTIONS.md",
-        "sha256": "ec29db847e8200557d2898c8d38688ee91043e2af4abb89d00ea2980225ba836"
-      },
-      {
-        "path": "docs/VANILLA_PARITY.md",
-        "sha256": "d1e10d6cbeb4d3fbef3e9ccab0b8841f13a0bc76378bcb50087bdf258736fff2"
-      },
       {
         "path": "vending_villagers_bp/blocks/machine_shepherd.json",
         "sha256": "6cf04ea749e3f371c85ed526fb136b105452a43f689e9484e988a5dd20c42afe"
@@ -1336,6 +1084,10 @@
       {
         "path": "vending_villagers_bp/entities/trader_shepherd.json",
         "sha256": "f34b0be09545fa1bf4ed3d44b7be2f332ac4dcdc1e0ebdf14c4ac262946e9634"
+      },
+      {
+        "path": "vending_villagers_bp/trading/vm/shepherd.json",
+        "sha256": "abacdf632cb90fed37353f0c78e1bcc55d5f2ccf3a4a4717f9707cade07925d0"
       }
     ],
     "featureId": "vm:machine_shepherd",
@@ -1345,12 +1097,8 @@
   {
     "evidence": [
       {
-        "path": "docs/INTERACTIONS.md",
-        "sha256": "ec29db847e8200557d2898c8d38688ee91043e2af4abb89d00ea2980225ba836"
-      },
-      {
-        "path": "docs/VANILLA_PARITY.md",
-        "sha256": "d1e10d6cbeb4d3fbef3e9ccab0b8841f13a0bc76378bcb50087bdf258736fff2"
+        "path": "vending_bp/scripts/main.js",
+        "sha256": "3c71db07672b044aa89bdf0824f1dcc177600abb27fb056e758d42c9f941576e"
       },
       {
         "path": "vending_villagers_bp/blocks/machine_shepherd.json",
@@ -1359,10 +1107,6 @@
       {
         "path": "vending_villagers_bp/entities/trader_shepherd.json",
         "sha256": "f34b0be09545fa1bf4ed3d44b7be2f332ac4dcdc1e0ebdf14c4ac262946e9634"
-      },
-      {
-        "path": "vending_bp/scripts/main.js",
-        "sha256": "3c71db07672b044aa89bdf0824f1dcc177600abb27fb056e758d42c9f941576e"
       }
     ],
     "featureId": "vm:machine_shepherd",
@@ -1372,12 +1116,8 @@
   {
     "evidence": [
       {
-        "path": "docs/INTERACTIONS.md",
-        "sha256": "ec29db847e8200557d2898c8d38688ee91043e2af4abb89d00ea2980225ba836"
-      },
-      {
-        "path": "docs/VANILLA_PARITY.md",
-        "sha256": "d1e10d6cbeb4d3fbef3e9ccab0b8841f13a0bc76378bcb50087bdf258736fff2"
+        "path": "vending_bp/scripts/main.js",
+        "sha256": "3c71db07672b044aa89bdf0824f1dcc177600abb27fb056e758d42c9f941576e"
       },
       {
         "path": "vending_villagers_bp/blocks/machine_shepherd.json",
@@ -1388,8 +1128,8 @@
         "sha256": "f34b0be09545fa1bf4ed3d44b7be2f332ac4dcdc1e0ebdf14c4ac262946e9634"
       },
       {
-        "path": "vending_bp/scripts/main.js",
-        "sha256": "3c71db07672b044aa89bdf0824f1dcc177600abb27fb056e758d42c9f941576e"
+        "path": "vending_villagers_bp/loot_tables/blocks/machine_shepherd.json",
+        "sha256": "d2979170c4fd6b80eeb7075d9fad4b190f95cae4ec71c0d319190008848b0ab2"
       }
     ],
     "featureId": "vm:machine_shepherd",
@@ -1399,20 +1139,16 @@
   {
     "evidence": [
       {
-        "path": "docs/INTERACTIONS.md",
-        "sha256": "ec29db847e8200557d2898c8d38688ee91043e2af4abb89d00ea2980225ba836"
-      },
-      {
-        "path": "docs/VANILLA_PARITY.md",
-        "sha256": "d1e10d6cbeb4d3fbef3e9ccab0b8841f13a0bc76378bcb50087bdf258736fff2"
-      },
-      {
         "path": "vending_villagers_bp/blocks/machine_shepherd.json",
         "sha256": "6cf04ea749e3f371c85ed526fb136b105452a43f689e9484e988a5dd20c42afe"
       },
       {
         "path": "vending_villagers_bp/entities/trader_shepherd.json",
         "sha256": "f34b0be09545fa1bf4ed3d44b7be2f332ac4dcdc1e0ebdf14c4ac262946e9634"
+      },
+      {
+        "path": "vending_villagers_bp/trading/vm/shepherd_cured.json",
+        "sha256": "3a82cca524a3094d09752efa5ae14dc57724e19f49cf02d68a2625394abe5401"
       }
     ],
     "featureId": "vm:machine_shepherd",
@@ -1425,12 +1161,12 @@
     "text": "To place blocks or torches against the upper block, crouch while aiming at it (hold Sneak while flying in Creative), then stand up again to trade. If a click right after crouching does nothing, click again.",
     "evidence": [
       {
-        "path": "docs/INTERACTIONS.md",
-        "sha256": "ec29db847e8200557d2898c8d38688ee91043e2af4abb89d00ea2980225ba836"
+        "path": "vending_bp/scripts/build_mode.js",
+        "sha256": "71fd3b1d1010ca59caff0027bdf9e75c3fb92276f1a0b903bff40ce633a4cdae"
       },
       {
-        "path": "docs/VANILLA_PARITY.md",
-        "sha256": "d1e10d6cbeb4d3fbef3e9ccab0b8841f13a0bc76378bcb50087bdf258736fff2"
+        "path": "vending_bp/scripts/main.js",
+        "sha256": "3c71db07672b044aa89bdf0824f1dcc177600abb27fb056e758d42c9f941576e"
       },
       {
         "path": "vending_villagers_bp/blocks/machine_shepherd.json",
@@ -1439,23 +1175,11 @@
       {
         "path": "vending_villagers_bp/entities/trader_shepherd.json",
         "sha256": "f34b0be09545fa1bf4ed3d44b7be2f332ac4dcdc1e0ebdf14c4ac262946e9634"
-      },
-      {
-        "path": "vending_bp/scripts/main.js",
-        "sha256": "3c71db07672b044aa89bdf0824f1dcc177600abb27fb056e758d42c9f941576e"
       }
     ]
   },
   {
     "evidence": [
-      {
-        "path": "docs/INTERACTIONS.md",
-        "sha256": "ec29db847e8200557d2898c8d38688ee91043e2af4abb89d00ea2980225ba836"
-      },
-      {
-        "path": "docs/VANILLA_PARITY.md",
-        "sha256": "d1e10d6cbeb4d3fbef3e9ccab0b8841f13a0bc76378bcb50087bdf258736fff2"
-      },
       {
         "path": "vending_villagers_bp/blocks/machine_stone_mason.json",
         "sha256": "a0afffeae8571d2eed100e8b1eccf9b47d5706f56581d10604e6946a435a2fc7"
@@ -1463,6 +1187,10 @@
       {
         "path": "vending_villagers_bp/entities/trader_stone_mason.json",
         "sha256": "7a6a80a1b740665d11856c3ee62828a524c56c770deefa4d7761bd7289d303fa"
+      },
+      {
+        "path": "vending_villagers_bp/trading/vm/stone_mason.json",
+        "sha256": "a7c0f2771ebf2f661e7575b11f2093fb2f684df3f762711d9fbe73e151a05348"
       }
     ],
     "featureId": "vm:machine_stone_mason",
@@ -1472,12 +1200,8 @@
   {
     "evidence": [
       {
-        "path": "docs/INTERACTIONS.md",
-        "sha256": "ec29db847e8200557d2898c8d38688ee91043e2af4abb89d00ea2980225ba836"
-      },
-      {
-        "path": "docs/VANILLA_PARITY.md",
-        "sha256": "d1e10d6cbeb4d3fbef3e9ccab0b8841f13a0bc76378bcb50087bdf258736fff2"
+        "path": "vending_bp/scripts/main.js",
+        "sha256": "3c71db07672b044aa89bdf0824f1dcc177600abb27fb056e758d42c9f941576e"
       },
       {
         "path": "vending_villagers_bp/blocks/machine_stone_mason.json",
@@ -1486,10 +1210,6 @@
       {
         "path": "vending_villagers_bp/entities/trader_stone_mason.json",
         "sha256": "7a6a80a1b740665d11856c3ee62828a524c56c770deefa4d7761bd7289d303fa"
-      },
-      {
-        "path": "vending_bp/scripts/main.js",
-        "sha256": "3c71db07672b044aa89bdf0824f1dcc177600abb27fb056e758d42c9f941576e"
       }
     ],
     "featureId": "vm:machine_stone_mason",
@@ -1499,12 +1219,8 @@
   {
     "evidence": [
       {
-        "path": "docs/INTERACTIONS.md",
-        "sha256": "ec29db847e8200557d2898c8d38688ee91043e2af4abb89d00ea2980225ba836"
-      },
-      {
-        "path": "docs/VANILLA_PARITY.md",
-        "sha256": "d1e10d6cbeb4d3fbef3e9ccab0b8841f13a0bc76378bcb50087bdf258736fff2"
+        "path": "vending_bp/scripts/main.js",
+        "sha256": "3c71db07672b044aa89bdf0824f1dcc177600abb27fb056e758d42c9f941576e"
       },
       {
         "path": "vending_villagers_bp/blocks/machine_stone_mason.json",
@@ -1515,8 +1231,8 @@
         "sha256": "7a6a80a1b740665d11856c3ee62828a524c56c770deefa4d7761bd7289d303fa"
       },
       {
-        "path": "vending_bp/scripts/main.js",
-        "sha256": "3c71db07672b044aa89bdf0824f1dcc177600abb27fb056e758d42c9f941576e"
+        "path": "vending_villagers_bp/loot_tables/blocks/machine_stone_mason.json",
+        "sha256": "da3a94f7a7e01ec3fb0c7d6492f7c3bd8303b534344c0dc390ec44bd8b3d1c8a"
       }
     ],
     "featureId": "vm:machine_stone_mason",
@@ -1526,20 +1242,16 @@
   {
     "evidence": [
       {
-        "path": "docs/INTERACTIONS.md",
-        "sha256": "ec29db847e8200557d2898c8d38688ee91043e2af4abb89d00ea2980225ba836"
-      },
-      {
-        "path": "docs/VANILLA_PARITY.md",
-        "sha256": "d1e10d6cbeb4d3fbef3e9ccab0b8841f13a0bc76378bcb50087bdf258736fff2"
-      },
-      {
         "path": "vending_villagers_bp/blocks/machine_stone_mason.json",
         "sha256": "a0afffeae8571d2eed100e8b1eccf9b47d5706f56581d10604e6946a435a2fc7"
       },
       {
         "path": "vending_villagers_bp/entities/trader_stone_mason.json",
         "sha256": "7a6a80a1b740665d11856c3ee62828a524c56c770deefa4d7761bd7289d303fa"
+      },
+      {
+        "path": "vending_villagers_bp/trading/vm/stone_mason_cured.json",
+        "sha256": "71c3109689e0863889cdb3f4d275081ed4239bd4606a1f02c95780792496dde8"
       }
     ],
     "featureId": "vm:machine_stone_mason",
@@ -1552,12 +1264,12 @@
     "text": "To place blocks or torches against the upper block, crouch while aiming at it (hold Sneak while flying in Creative), then stand up again to trade. If a click right after crouching does nothing, click again.",
     "evidence": [
       {
-        "path": "docs/INTERACTIONS.md",
-        "sha256": "ec29db847e8200557d2898c8d38688ee91043e2af4abb89d00ea2980225ba836"
+        "path": "vending_bp/scripts/build_mode.js",
+        "sha256": "71fd3b1d1010ca59caff0027bdf9e75c3fb92276f1a0b903bff40ce633a4cdae"
       },
       {
-        "path": "docs/VANILLA_PARITY.md",
-        "sha256": "d1e10d6cbeb4d3fbef3e9ccab0b8841f13a0bc76378bcb50087bdf258736fff2"
+        "path": "vending_bp/scripts/main.js",
+        "sha256": "3c71db07672b044aa89bdf0824f1dcc177600abb27fb056e758d42c9f941576e"
       },
       {
         "path": "vending_villagers_bp/blocks/machine_stone_mason.json",
@@ -1566,23 +1278,11 @@
       {
         "path": "vending_villagers_bp/entities/trader_stone_mason.json",
         "sha256": "7a6a80a1b740665d11856c3ee62828a524c56c770deefa4d7761bd7289d303fa"
-      },
-      {
-        "path": "vending_bp/scripts/main.js",
-        "sha256": "3c71db07672b044aa89bdf0824f1dcc177600abb27fb056e758d42c9f941576e"
       }
     ]
   },
   {
     "evidence": [
-      {
-        "path": "docs/INTERACTIONS.md",
-        "sha256": "ec29db847e8200557d2898c8d38688ee91043e2af4abb89d00ea2980225ba836"
-      },
-      {
-        "path": "docs/VANILLA_PARITY.md",
-        "sha256": "d1e10d6cbeb4d3fbef3e9ccab0b8841f13a0bc76378bcb50087bdf258736fff2"
-      },
       {
         "path": "vending_villagers_bp/blocks/machine_tool_smith.json",
         "sha256": "fa8e3cda118bd77cb942727e015d3adcc66737a46c8adb805fa90be2680ead7e"
@@ -1590,6 +1290,10 @@
       {
         "path": "vending_villagers_bp/entities/trader_tool_smith.json",
         "sha256": "9c95ecd35c35521f479c8dc3677f90bec49c6dd0bbe1764ea44f9c69c460ce34"
+      },
+      {
+        "path": "vending_villagers_bp/trading/vm/tool_smith.json",
+        "sha256": "569e7a0283c7b68eb7061c85e4708a8b1408a397d46a79efdf6de02e0c44fd66"
       }
     ],
     "featureId": "vm:machine_tool_smith",
@@ -1599,12 +1303,8 @@
   {
     "evidence": [
       {
-        "path": "docs/INTERACTIONS.md",
-        "sha256": "ec29db847e8200557d2898c8d38688ee91043e2af4abb89d00ea2980225ba836"
-      },
-      {
-        "path": "docs/VANILLA_PARITY.md",
-        "sha256": "d1e10d6cbeb4d3fbef3e9ccab0b8841f13a0bc76378bcb50087bdf258736fff2"
+        "path": "vending_bp/scripts/main.js",
+        "sha256": "3c71db07672b044aa89bdf0824f1dcc177600abb27fb056e758d42c9f941576e"
       },
       {
         "path": "vending_villagers_bp/blocks/machine_tool_smith.json",
@@ -1613,10 +1313,6 @@
       {
         "path": "vending_villagers_bp/entities/trader_tool_smith.json",
         "sha256": "9c95ecd35c35521f479c8dc3677f90bec49c6dd0bbe1764ea44f9c69c460ce34"
-      },
-      {
-        "path": "vending_bp/scripts/main.js",
-        "sha256": "3c71db07672b044aa89bdf0824f1dcc177600abb27fb056e758d42c9f941576e"
       }
     ],
     "featureId": "vm:machine_tool_smith",
@@ -1626,12 +1322,8 @@
   {
     "evidence": [
       {
-        "path": "docs/INTERACTIONS.md",
-        "sha256": "ec29db847e8200557d2898c8d38688ee91043e2af4abb89d00ea2980225ba836"
-      },
-      {
-        "path": "docs/VANILLA_PARITY.md",
-        "sha256": "d1e10d6cbeb4d3fbef3e9ccab0b8841f13a0bc76378bcb50087bdf258736fff2"
+        "path": "vending_bp/scripts/main.js",
+        "sha256": "3c71db07672b044aa89bdf0824f1dcc177600abb27fb056e758d42c9f941576e"
       },
       {
         "path": "vending_villagers_bp/blocks/machine_tool_smith.json",
@@ -1642,8 +1334,8 @@
         "sha256": "9c95ecd35c35521f479c8dc3677f90bec49c6dd0bbe1764ea44f9c69c460ce34"
       },
       {
-        "path": "vending_bp/scripts/main.js",
-        "sha256": "3c71db07672b044aa89bdf0824f1dcc177600abb27fb056e758d42c9f941576e"
+        "path": "vending_villagers_bp/loot_tables/blocks/machine_tool_smith.json",
+        "sha256": "7b5c7945dd3b24bc67251f7fbbe5f150d20a079c8433ff26c0742a1713c40596"
       }
     ],
     "featureId": "vm:machine_tool_smith",
@@ -1653,20 +1345,16 @@
   {
     "evidence": [
       {
-        "path": "docs/INTERACTIONS.md",
-        "sha256": "ec29db847e8200557d2898c8d38688ee91043e2af4abb89d00ea2980225ba836"
-      },
-      {
-        "path": "docs/VANILLA_PARITY.md",
-        "sha256": "d1e10d6cbeb4d3fbef3e9ccab0b8841f13a0bc76378bcb50087bdf258736fff2"
-      },
-      {
         "path": "vending_villagers_bp/blocks/machine_tool_smith.json",
         "sha256": "fa8e3cda118bd77cb942727e015d3adcc66737a46c8adb805fa90be2680ead7e"
       },
       {
         "path": "vending_villagers_bp/entities/trader_tool_smith.json",
         "sha256": "9c95ecd35c35521f479c8dc3677f90bec49c6dd0bbe1764ea44f9c69c460ce34"
+      },
+      {
+        "path": "vending_villagers_bp/trading/vm/tool_smith_cured.json",
+        "sha256": "59d1c57087fcedeeb8e6f1b119cf55a66c9d66f0b7f0f5181c3398495c2aa0ad"
       }
     ],
     "featureId": "vm:machine_tool_smith",
@@ -1679,12 +1367,12 @@
     "text": "To place blocks or torches against the upper block, crouch while aiming at it (hold Sneak while flying in Creative), then stand up again to trade. If a click right after crouching does nothing, click again.",
     "evidence": [
       {
-        "path": "docs/INTERACTIONS.md",
-        "sha256": "ec29db847e8200557d2898c8d38688ee91043e2af4abb89d00ea2980225ba836"
+        "path": "vending_bp/scripts/build_mode.js",
+        "sha256": "71fd3b1d1010ca59caff0027bdf9e75c3fb92276f1a0b903bff40ce633a4cdae"
       },
       {
-        "path": "docs/VANILLA_PARITY.md",
-        "sha256": "d1e10d6cbeb4d3fbef3e9ccab0b8841f13a0bc76378bcb50087bdf258736fff2"
+        "path": "vending_bp/scripts/main.js",
+        "sha256": "3c71db07672b044aa89bdf0824f1dcc177600abb27fb056e758d42c9f941576e"
       },
       {
         "path": "vending_villagers_bp/blocks/machine_tool_smith.json",
@@ -1693,23 +1381,11 @@
       {
         "path": "vending_villagers_bp/entities/trader_tool_smith.json",
         "sha256": "9c95ecd35c35521f479c8dc3677f90bec49c6dd0bbe1764ea44f9c69c460ce34"
-      },
-      {
-        "path": "vending_bp/scripts/main.js",
-        "sha256": "3c71db07672b044aa89bdf0824f1dcc177600abb27fb056e758d42c9f941576e"
       }
     ]
   },
   {
     "evidence": [
-      {
-        "path": "docs/INTERACTIONS.md",
-        "sha256": "ec29db847e8200557d2898c8d38688ee91043e2af4abb89d00ea2980225ba836"
-      },
-      {
-        "path": "docs/VANILLA_PARITY.md",
-        "sha256": "d1e10d6cbeb4d3fbef3e9ccab0b8841f13a0bc76378bcb50087bdf258736fff2"
-      },
       {
         "path": "vending_villagers_bp/blocks/machine_weapon_smith.json",
         "sha256": "044a7bc9a1ebf984f7be4904d77c3c5cda260af238ecc87f462b296388ad9b4d"
@@ -1717,6 +1393,10 @@
       {
         "path": "vending_villagers_bp/entities/trader_weapon_smith.json",
         "sha256": "31c1cd62f72013b556f133f5f2eb1c3ed837340fc434ef5aef1e0ee498f12406"
+      },
+      {
+        "path": "vending_villagers_bp/trading/vm/weapon_smith.json",
+        "sha256": "688bc1da271d55c1fe8507c652a9ab02a41b73fe1f6db463d2a41911e0658deb"
       }
     ],
     "featureId": "vm:machine_weapon_smith",
@@ -1726,12 +1406,8 @@
   {
     "evidence": [
       {
-        "path": "docs/INTERACTIONS.md",
-        "sha256": "ec29db847e8200557d2898c8d38688ee91043e2af4abb89d00ea2980225ba836"
-      },
-      {
-        "path": "docs/VANILLA_PARITY.md",
-        "sha256": "d1e10d6cbeb4d3fbef3e9ccab0b8841f13a0bc76378bcb50087bdf258736fff2"
+        "path": "vending_bp/scripts/main.js",
+        "sha256": "3c71db07672b044aa89bdf0824f1dcc177600abb27fb056e758d42c9f941576e"
       },
       {
         "path": "vending_villagers_bp/blocks/machine_weapon_smith.json",
@@ -1740,10 +1416,6 @@
       {
         "path": "vending_villagers_bp/entities/trader_weapon_smith.json",
         "sha256": "31c1cd62f72013b556f133f5f2eb1c3ed837340fc434ef5aef1e0ee498f12406"
-      },
-      {
-        "path": "vending_bp/scripts/main.js",
-        "sha256": "3c71db07672b044aa89bdf0824f1dcc177600abb27fb056e758d42c9f941576e"
       }
     ],
     "featureId": "vm:machine_weapon_smith",
@@ -1753,12 +1425,8 @@
   {
     "evidence": [
       {
-        "path": "docs/INTERACTIONS.md",
-        "sha256": "ec29db847e8200557d2898c8d38688ee91043e2af4abb89d00ea2980225ba836"
-      },
-      {
-        "path": "docs/VANILLA_PARITY.md",
-        "sha256": "d1e10d6cbeb4d3fbef3e9ccab0b8841f13a0bc76378bcb50087bdf258736fff2"
+        "path": "vending_bp/scripts/main.js",
+        "sha256": "3c71db07672b044aa89bdf0824f1dcc177600abb27fb056e758d42c9f941576e"
       },
       {
         "path": "vending_villagers_bp/blocks/machine_weapon_smith.json",
@@ -1769,8 +1437,8 @@
         "sha256": "31c1cd62f72013b556f133f5f2eb1c3ed837340fc434ef5aef1e0ee498f12406"
       },
       {
-        "path": "vending_bp/scripts/main.js",
-        "sha256": "3c71db07672b044aa89bdf0824f1dcc177600abb27fb056e758d42c9f941576e"
+        "path": "vending_villagers_bp/loot_tables/blocks/machine_weapon_smith.json",
+        "sha256": "e57be7c32d78482a5776d75a5fd07bd96e5f254e50ec2025cb024f7e669d187e"
       }
     ],
     "featureId": "vm:machine_weapon_smith",
@@ -1780,20 +1448,16 @@
   {
     "evidence": [
       {
-        "path": "docs/INTERACTIONS.md",
-        "sha256": "ec29db847e8200557d2898c8d38688ee91043e2af4abb89d00ea2980225ba836"
-      },
-      {
-        "path": "docs/VANILLA_PARITY.md",
-        "sha256": "d1e10d6cbeb4d3fbef3e9ccab0b8841f13a0bc76378bcb50087bdf258736fff2"
-      },
-      {
         "path": "vending_villagers_bp/blocks/machine_weapon_smith.json",
         "sha256": "044a7bc9a1ebf984f7be4904d77c3c5cda260af238ecc87f462b296388ad9b4d"
       },
       {
         "path": "vending_villagers_bp/entities/trader_weapon_smith.json",
         "sha256": "31c1cd62f72013b556f133f5f2eb1c3ed837340fc434ef5aef1e0ee498f12406"
+      },
+      {
+        "path": "vending_villagers_bp/trading/vm/weapon_smith_cured.json",
+        "sha256": "2d304286e7f137122e2d66d2bd1d3b9840f50c09de117cccacc7422f1fb830fd"
       }
     ],
     "featureId": "vm:machine_weapon_smith",
@@ -1806,12 +1470,12 @@
     "text": "To place blocks or torches against the upper block, crouch while aiming at it (hold Sneak while flying in Creative), then stand up again to trade. If a click right after crouching does nothing, click again.",
     "evidence": [
       {
-        "path": "docs/INTERACTIONS.md",
-        "sha256": "ec29db847e8200557d2898c8d38688ee91043e2af4abb89d00ea2980225ba836"
+        "path": "vending_bp/scripts/build_mode.js",
+        "sha256": "71fd3b1d1010ca59caff0027bdf9e75c3fb92276f1a0b903bff40ce633a4cdae"
       },
       {
-        "path": "docs/VANILLA_PARITY.md",
-        "sha256": "d1e10d6cbeb4d3fbef3e9ccab0b8841f13a0bc76378bcb50087bdf258736fff2"
+        "path": "vending_bp/scripts/main.js",
+        "sha256": "3c71db07672b044aa89bdf0824f1dcc177600abb27fb056e758d42c9f941576e"
       },
       {
         "path": "vending_villagers_bp/blocks/machine_weapon_smith.json",
@@ -1820,23 +1484,11 @@
       {
         "path": "vending_villagers_bp/entities/trader_weapon_smith.json",
         "sha256": "31c1cd62f72013b556f133f5f2eb1c3ed837340fc434ef5aef1e0ee498f12406"
-      },
-      {
-        "path": "vending_bp/scripts/main.js",
-        "sha256": "3c71db07672b044aa89bdf0824f1dcc177600abb27fb056e758d42c9f941576e"
       }
     ]
   },
   {
     "evidence": [
-      {
-        "path": "docs/INTERACTIONS.md",
-        "sha256": "ec29db847e8200557d2898c8d38688ee91043e2af4abb89d00ea2980225ba836"
-      },
-      {
-        "path": "docs/VANILLA_PARITY.md",
-        "sha256": "d1e10d6cbeb4d3fbef3e9ccab0b8841f13a0bc76378bcb50087bdf258736fff2"
-      },
       {
         "path": "vending_wandering_bp/blocks/machine_wandering_trader.json",
         "sha256": "7b2ab5412f4dee9fa7d650819f097dc9980fb8f4f26800a8f474ceb5eeb163b0"
@@ -1844,6 +1496,10 @@
       {
         "path": "vending_wandering_bp/entities/trader_wandering_trader.json",
         "sha256": "954fa46973aeca3741eb8864e6947859b943042bd02ec327c6850c288ce0d368"
+      },
+      {
+        "path": "vending_wandering_bp/trading/vm/wandering_trader.json",
+        "sha256": "14e7fdef0f84084db37dea75d384502f5f294f90d3d54f9bfa8732f8be1748a1"
       }
     ],
     "featureId": "vm:machine_wandering_trader",
@@ -1853,12 +1509,8 @@
   {
     "evidence": [
       {
-        "path": "docs/INTERACTIONS.md",
-        "sha256": "ec29db847e8200557d2898c8d38688ee91043e2af4abb89d00ea2980225ba836"
-      },
-      {
-        "path": "docs/VANILLA_PARITY.md",
-        "sha256": "d1e10d6cbeb4d3fbef3e9ccab0b8841f13a0bc76378bcb50087bdf258736fff2"
+        "path": "vending_bp/scripts/main.js",
+        "sha256": "3c71db07672b044aa89bdf0824f1dcc177600abb27fb056e758d42c9f941576e"
       },
       {
         "path": "vending_wandering_bp/blocks/machine_wandering_trader.json",
@@ -1867,10 +1519,6 @@
       {
         "path": "vending_wandering_bp/entities/trader_wandering_trader.json",
         "sha256": "954fa46973aeca3741eb8864e6947859b943042bd02ec327c6850c288ce0d368"
-      },
-      {
-        "path": "vending_bp/scripts/main.js",
-        "sha256": "3c71db07672b044aa89bdf0824f1dcc177600abb27fb056e758d42c9f941576e"
       }
     ],
     "featureId": "vm:machine_wandering_trader",
@@ -1880,12 +1528,8 @@
   {
     "evidence": [
       {
-        "path": "docs/INTERACTIONS.md",
-        "sha256": "ec29db847e8200557d2898c8d38688ee91043e2af4abb89d00ea2980225ba836"
-      },
-      {
-        "path": "docs/VANILLA_PARITY.md",
-        "sha256": "d1e10d6cbeb4d3fbef3e9ccab0b8841f13a0bc76378bcb50087bdf258736fff2"
+        "path": "vending_bp/scripts/main.js",
+        "sha256": "3c71db07672b044aa89bdf0824f1dcc177600abb27fb056e758d42c9f941576e"
       },
       {
         "path": "vending_wandering_bp/blocks/machine_wandering_trader.json",
@@ -1896,8 +1540,8 @@
         "sha256": "954fa46973aeca3741eb8864e6947859b943042bd02ec327c6850c288ce0d368"
       },
       {
-        "path": "vending_bp/scripts/main.js",
-        "sha256": "3c71db07672b044aa89bdf0824f1dcc177600abb27fb056e758d42c9f941576e"
+        "path": "vending_wandering_bp/loot_tables/blocks/machine_wandering_trader.json",
+        "sha256": "1e0c77081df60a6cf35645020be72bc23c05f07e11e2469558cabe8cef2eaf8d"
       }
     ],
     "featureId": "vm:machine_wandering_trader",
@@ -1907,20 +1551,16 @@
   {
     "evidence": [
       {
-        "path": "docs/INTERACTIONS.md",
-        "sha256": "ec29db847e8200557d2898c8d38688ee91043e2af4abb89d00ea2980225ba836"
-      },
-      {
-        "path": "docs/VANILLA_PARITY.md",
-        "sha256": "d1e10d6cbeb4d3fbef3e9ccab0b8841f13a0bc76378bcb50087bdf258736fff2"
-      },
-      {
         "path": "vending_wandering_bp/blocks/machine_wandering_trader.json",
         "sha256": "7b2ab5412f4dee9fa7d650819f097dc9980fb8f4f26800a8f474ceb5eeb163b0"
       },
       {
         "path": "vending_wandering_bp/entities/trader_wandering_trader.json",
         "sha256": "954fa46973aeca3741eb8864e6947859b943042bd02ec327c6850c288ce0d368"
+      },
+      {
+        "path": "vending_wandering_bp/trading/vm/wandering_trader_cured.json",
+        "sha256": "5823b25dab64637a79a32b3f4fbce4a30ac21f87d9ce23973a17c615b1b9228b"
       }
     ],
     "featureId": "vm:machine_wandering_trader",
@@ -1933,12 +1573,12 @@
     "text": "To place blocks or torches against the upper block, crouch while aiming at it (hold Sneak while flying in Creative), then stand up again to trade. If a click right after crouching does nothing, click again.",
     "evidence": [
       {
-        "path": "docs/INTERACTIONS.md",
-        "sha256": "ec29db847e8200557d2898c8d38688ee91043e2af4abb89d00ea2980225ba836"
+        "path": "vending_bp/scripts/build_mode.js",
+        "sha256": "71fd3b1d1010ca59caff0027bdf9e75c3fb92276f1a0b903bff40ce633a4cdae"
       },
       {
-        "path": "docs/VANILLA_PARITY.md",
-        "sha256": "d1e10d6cbeb4d3fbef3e9ccab0b8841f13a0bc76378bcb50087bdf258736fff2"
+        "path": "vending_bp/scripts/main.js",
+        "sha256": "3c71db07672b044aa89bdf0824f1dcc177600abb27fb056e758d42c9f941576e"
       },
       {
         "path": "vending_wandering_bp/blocks/machine_wandering_trader.json",
@@ -1947,10 +1587,6 @@
       {
         "path": "vending_wandering_bp/entities/trader_wandering_trader.json",
         "sha256": "954fa46973aeca3741eb8864e6947859b943042bd02ec327c6850c288ce0d368"
-      },
-      {
-        "path": "vending_bp/scripts/main.js",
-        "sha256": "3c71db07672b044aa89bdf0824f1dcc177600abb27fb056e758d42c9f941576e"
       }
     ]
   }
