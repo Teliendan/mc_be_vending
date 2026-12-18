@@ -2,7 +2,7 @@
 
 Craftable machines that trade like villagers and the wandering trader, or sell shulker boxes and mob loot. No trading hall needed. Place one and trade with it like with a villager; its stock never runs out.
 
-> **Status: Stable.** Safe to play in your worlds. I may still add a few trades now and then. Download: [Releases page](https://github.com/Teliendan/mc_be_vending/releases).
+> **Status: Almost done.** Safe to play in your worlds. I may still add a few trades now and then. Download: [Releases page](https://github.com/Teliendan/mc_be_vending/releases).
 
 **Project page:** [teliendan.com](https://teliendan.com/mods/vending/?utm_source=github&utm_medium=referral&utm_campaign=profile&utm_content=readme) · **Wiki:** [every machine, recipe and trade](https://teliendan.com/wiki/vending/?utm_source=github&utm_medium=referral&utm_campaign=profile&utm_content=readme)
 
