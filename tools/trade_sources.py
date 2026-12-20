@@ -171,14 +171,19 @@ def load_trade_source(name, root=None, launchers=None, samples=None):
 
 def game_enchantments(root=None):
     """Enchantment IDs the game knows: the vanilla-data enum in the game's editor script (up to 1.26.65), else the
-    @minecraft/vanilla-data package of the tested game version (the 1.26.70 editor script is minified without it;
+    newest cached @minecraft/vanilla-data package not newer than the tested game (the 1.26.70 editor script is minified without it;
     `python -B tools/fetch_vanilla_data.py` caches the package under reference/vanilla-data/<version>)."""
     script = Path(root or VANILLA_PACKS) / 'editor' / 'scripts' / 'Main.js'
     ids = re.findall(r'MinecraftEnchantmentTypes\d*\["\w+"\] = "minecraft:(\w+)";', script.read_text(encoding='utf-8'))
     if ids:
         return sorted(set(ids))
-    version = json.loads(PIN.read_text(encoding='utf-8'))['testedGame']
-    enum = VANILLA_DATA / version / 'mojang-enchantment.d.ts'
+    # a hotfix (1.26.71) has no package of its own: the newest cached one not newer than the tested game
+    def triple(name):
+        return tuple(int(n) for n in name.split('.')) if re.fullmatch(r'\d+(\.\d+)*', name) else None
+    tested = triple(json.loads(PIN.read_text(encoding='utf-8'))['testedGame'])
+    cached = sorted((triple(d.name), d) for d in VANILLA_DATA.glob('*') if triple(d.name) and triple(d.name) <= tested
+                    and (d / 'mojang-enchantment.d.ts').exists()) if VANILLA_DATA.is_dir() else []
+    enum = cached[-1][1] / 'mojang-enchantment.d.ts' if cached else VANILLA_DATA / '.'.join(map(str, tested)) / 'mojang-enchantment.d.ts'
     if not enum.exists():
         raise ValueError(f'No enchantment list in {script} and no {enum}: run python -B tools/fetch_vanilla_data.py')
     ids = re.findall(r'= "minecraft:(\w+)"', enum.read_text(encoding='utf-8'))
