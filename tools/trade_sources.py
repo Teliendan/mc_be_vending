@@ -169,18 +169,36 @@ def load_trade_source(name, root=None, launchers=None, samples=None):
     raise ValueError(f'{newest} is binary and no readable {filename} exists (game or launcher installs).')
 
 
+def _release_line(version):
+    """1.26.71 -> (1, 26, 7): a release (x.y.z0) and its hotfixes (x.y.z1, x.y.z2) share a line."""
+    a, b, c = version
+    return a, b, c // 10
+
+
+def vanilla_data_dir(tested):
+    """The newest cached vanilla-data package not newer than the tested game and on its release line: a hotfix
+    (1.26.71) has no package of its own and uses its release's (1.26.70)."""
+    want = tuple(map(int, tested.split('.')))
+    cached = [tuple(map(int, d.name.split('.'))) for d in VANILLA_DATA.glob('*')
+              if re.fullmatch(r'\d+\.\d+\.\d+', d.name) and (d / 'mojang-enchantment.d.ts').exists()]
+    usable = [v for v in cached if v <= want and _release_line(v) == _release_line(want)]
+    return VANILLA_DATA / '.'.join(map(str, max(usable))) if usable else None
+
+
 def game_enchantments(root=None):
     """Enchantment IDs the game knows: the vanilla-data enum in the game's editor script (up to 1.26.65), else the
-    @minecraft/vanilla-data package of the tested game version (the 1.26.70 editor script is minified without it;
+    @minecraft/vanilla-data package of the tested game's release (the 1.26.70 editor script is minified without it;
     `python -B tools/fetch_vanilla_data.py` caches the package under reference/vanilla-data/<version>)."""
     script = Path(root or VANILLA_PACKS) / 'editor' / 'scripts' / 'Main.js'
     ids = re.findall(r'MinecraftEnchantmentTypes\d*\["\w+"\] = "minecraft:(\w+)";', script.read_text(encoding='utf-8'))
     if ids:
         return sorted(set(ids))
-    version = json.loads(PIN.read_text(encoding='utf-8'))['testedGame']
-    enum = VANILLA_DATA / version / 'mojang-enchantment.d.ts'
-    if not enum.exists():
-        raise ValueError(f'No enchantment list in {script} and no {enum}: run python -B tools/fetch_vanilla_data.py')
+    tested = json.loads(PIN.read_text(encoding='utf-8'))['testedGame']
+    data = vanilla_data_dir(tested)
+    if data is None:
+        raise ValueError(f'No enchantment list in {script} and no vanilla-data package for game {tested} under '
+                         f'{VANILLA_DATA}: run python -B tools/fetch_vanilla_data.py')
+    enum = data / 'mojang-enchantment.d.ts'
     ids = re.findall(r'= "minecraft:(\w+)"', enum.read_text(encoding='utf-8'))
     if not ids:
         raise ValueError(f'No enchantment list found in {enum}')
