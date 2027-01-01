@@ -4,7 +4,7 @@ Craftable machines that trade like villagers and the wandering trader, or sell s
 
 > **Status: Almost done.** Safe to play in your worlds. I may still add a few trades now and then. Download: [Releases page](https://github.com/Teliendan/mc_be_vending/releases).
 
-**Project page:** [teliendan.com](https://teliendan.com/mods/vending/?utm_source=github&utm_medium=referral&utm_campaign=profile&utm_content=readme) · **Wiki:** [every machine, recipe and trade](https://teliendan.com/wiki/vending/?utm_source=github&utm_medium=referral&utm_campaign=profile&utm_content=readme)
+**Project page:** [teliendan.com](https://teliendan.com/mods/vending/?utm_source=github&utm_medium=referral&utm_campaign=vending&utm_content=readme) · **Wiki:** [every machine, recipe and trade](https://teliendan.com/wiki/vending/?utm_source=github&utm_medium=referral&utm_campaign=vending&utm_content=readme)
 
 ## Features
 
@@ -25,7 +25,7 @@ Craftable machines that trade like villagers and the wandering trader, or sell s
 2. Open the file with Minecraft on Windows, Android or iPhone/iPad; it imports all the packs.
 3. In the world's Behavior Packs settings, turn on **Vending Machines — Core** plus the machine packs you want. Turning on Core also turns on the resource pack. Each machine pack needs Core, but none needs another.
 
-**Updating a world from before the December 2026 update?** The add-on's internal names changed then, so convert the world with the [world converter](https://teliendan.com/world-converter/?utm_source=github&utm_medium=referral&utm_campaign=profile&utm_content=readme) before you update; otherwise what the add-on added to it disappears.
+**Updating a world from before the December 2026 update?** The add-on's internal names changed then, so convert the world with the [world converter](https://teliendan.com/world-converter/?utm_source=github&utm_medium=referral&utm_campaign=vending&utm_content=readme) before you update; otherwise what the add-on added to it disappears.
 
 Xbox, PlayStation and Switch can't import add-on files directly, but console players can join a world that already has them.
 
@@ -40,16 +40,16 @@ Requirements: needs Minecraft Bedrock 1.26.70 or newer (tested on 1.26.70). No e
 
 ## Feedback
 
-Found a bug or have an idea? Tell me through the [report form](https://teliendan.com/contact/?project=vending&utm_source=github&utm_medium=referral&utm_campaign=profile&utm_content=readme#report).
+Found a bug or have an idea? Tell me through the [report form](https://teliendan.com/contact/?project=vending&utm_source=github&utm_medium=referral&utm_campaign=vending&utm_content=readme#report).
 
 ## Credits
 
-Made by [Teliendan](https://teliendan.com/?utm_source=github&utm_medium=referral&utm_campaign=profile&utm_content=readme).
+Made by [Teliendan](https://teliendan.com/?utm_source=github&utm_medium=referral&utm_campaign=vending&utm_content=readme).
 
 - Code written with AI coding agents, directed and tested by Teliendan.
 - The machine textures are drawn by scripts written for this mod. The goods in each display window are Minecraft's own item sprites.
 - Trades are generated from Minecraft's own villager and wandering trader trade data.
-- **Translations** into Czech, German, French, Polish, Spanish and Portuguese are made with AI and are not word for word. Anything Minecraft already names keeps the game's own word in your language, and new names follow vanilla patterns: the Fletcher Machine is *Automat výrobce šípů* in Czech, after the villager's own job name, *výrobce šípů*. The rest is written to read naturally. Corrections from native speakers are welcome through the [report form](https://teliendan.com/contact/?project=vending&type=translation&utm_source=github&utm_medium=referral&utm_campaign=profile&utm_content=readme#report).
+- **Translations** into Czech, German, French, Polish, Spanish and Portuguese are made with AI and are not word for word. Anything Minecraft already names keeps the game's own word in your language, and new names follow vanilla patterns: the Fletcher Machine is *Automat výrobce šípů* in Czech, after the villager's own job name, *výrobce šípů*. The rest is written to read naturally. Corrections from native speakers are welcome through the [report form](https://teliendan.com/contact/?project=vending&type=translation&utm_source=github&utm_medium=referral&utm_campaign=vending&utm_content=readme#report).
 
 ## Disclaimer
 
